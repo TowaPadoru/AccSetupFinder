@@ -542,6 +542,10 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 
 ## Open tasks
 
+- [f04c1340455e] Choose the target branch name.
+- [94d3db7f6064] Commit, stash, or discard the local changes.
+  - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+- [b016a45c8175] Complete branch tracking and remote HEAD setup.
 - [8a80a9b1eb66] Provide the GitHub repository URL.
   - linked: [0228e07e08bc] Ask for the GitHub repository URL before pushing.
 - [8c8db3fce0ce] Configure the remote, then commit and push acc.
@@ -759,13 +763,54 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
   - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
   - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [d106462d561f] Commit them
+- [17ae364d8a74] The project uses Git with a remote named origin.
+  - linked: [329c94548be0] git remote set-head origin -a
+  - linked: [7d33a65e2d05] The project is a Git repository.
+  - linked: [06a42bf89a8f] git fetch origin
+- [fb1fde44b596] Pulling origin/master with rebase failed because local changes were unstaged.
+  - linked: [4118f415e01f] git pull origin master --rebase
+- [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+  - linked: [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [a12e2caa32d2] .breezecode/brain.json
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+- [5d3fc84d86a3] .breezecode/brain.json: Project state or configuration data.
+  - linked: [a12e2caa32d2] .breezecode/brain.json
+  - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+- [2ea7ef23a136] .breezecode/brain.md: Project notes or working context.
+  - linked: [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+- [4118f415e01f] git pull origin master --rebase
+  - linked: [e278e62beb10] git branch -m master <BRANCH>
+  - linked: [c6300d316772] git branch -u origin/<BRANCH> <BRANCH>
+  - linked: [06a42bf89a8f] git fetch origin
+- [e278e62beb10] git branch -m master <BRANCH>
+  - linked: [c6300d316772] git branch -u origin/<BRANCH> <BRANCH>
+  - linked: [4118f415e01f] git pull origin master --rebase
+  - linked: [af296ecaa3b3] Existing history was pushed to the remote master branch.
+- [06a42bf89a8f] git fetch origin
+  - linked: [c6300d316772] git branch -u origin/<BRANCH> <BRANCH>
+  - linked: [4118f415e01f] git pull origin master --rebase
+  - linked: [329c94548be0] git remote set-head origin -a
+- [c6300d316772] git branch -u origin/<BRANCH> <BRANCH>
+  - linked: [e278e62beb10] git branch -m master <BRANCH>
+  - linked: [06a42bf89a8f] git fetch origin
+  - linked: [329c94548be0] git remote set-head origin -a
+- [329c94548be0] git remote set-head origin -a
+  - linked: [17ae364d8a74] The project uses Git with a remote named origin.
+  - linked: [c6300d316772] git branch -u origin/<BRANCH> <BRANCH>
+  - linked: [06a42bf89a8f] git fetch origin
 - [c84fcba591e7] Project repo is AccSetupFinder.
 - [af296ecaa3b3] Existing history was pushed to the remote master branch.
+  - linked: [e278e62beb10] git branch -m master <BRANCH>
 - [f876ed491663] Unrelated .breezecode changes remain uncommitted.
   - linked: [8b16aae23b6d] Preserve unrelated .breezecode changes.
 - [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
   - linked: [8c8db3fce0ce] Configure the remote, then commit and push acc.
 - [7d33a65e2d05] The project is a Git repository.
+  - linked: [17ae364d8a74] The project uses Git with a remote named origin.
 - [116772f2d419] The acc folder is tracked in Git.
   - linked: [ebb3f3c71fa2] The folder appears as Acc in Git paths.
   - linked: [ec4612ae499d] Project UI is in the Acc folder.
@@ -2309,6 +2354,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [c6c6129db4d9] C:/DemoVault/Demovault/hotcache.md: Updated project notes.
   - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
   - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+  - linked: [2ea7ef23a136] .breezecode/brain.md: Project notes or working context.
 - [1756081c7a7a] C:/DemoVault/Demovault/index.md: Updated vault index.
   - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
   - linked: [31e80d188b3d] C:/DemoVault/Demovault/index.md: Vault navigation and topic index.
@@ -2738,6 +2784,10 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [14144b504456] Demovault/log.md: Activity and research log.
   - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
   - linked: [31db2ee21bf2] Demovault/log.md: Research activity log.
+- [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
 - [27397f484c36] Acc/setup-media-data.js
   - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
   - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
@@ -2753,10 +2803,6 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [0664bb5ffb17] setup.html
   - linked: [db190477520b] setup.html: Setup details page markup.
   - linked: [f5503c6a4d3e] Test setup.html with the provided query string.
-- [e75b3ff6e53d] .breezecode/brain.md
-  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
-  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
-  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
 - [87ae9bb91434] Acc/setup-data.js
   - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
   - linked: [b1c99ba00ee5] Acc/setup-data.js: Setup-related data definitions.
@@ -2769,6 +2815,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [e4cdc3ed48b2] .agents/skills/caveman/SKILL.md
   - linked: [6426c83177d7] .agents/skills/caveman/SKILL.md: Caveman-style explanation guidance.
   - linked: [b90609ecb398] .agents/skills/caveman/SKILL.md: Defines the Caveman communication style.
+- [a12e2caa32d2] .breezecode/brain.json
+  - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+  - linked: [5d3fc84d86a3] .breezecode/brain.json: Project state or configuration data.
 - [e13948d55dad] Node.js
   - linked: [4d7e57e8f447] Browser automation and Node.js checks are available for debugging.
 - [62e3236b132e] data.js
