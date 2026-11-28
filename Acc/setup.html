@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#efede9">
+    <meta name="description" content="Assetto Corsa Competizione setup values.">
+    <title>Setup details · ACC Setup Finder</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="setup-data.js" defer></script>
+    <script src="setup-car-data.js" defer></script>
+    <script src="setup-photo-data.js" defer></script>
+    <script src="setup-media-data.js" defer></script>
+    <script src="setup.js" defer></script>
+  </head>
+  <body class="setup-page">
+    <a class="skip-link" href="#setup-category-nav">Skip to setup categories</a>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="ACC Setup Finder home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ACC <strong>SETUP FINDER</strong></span>
+      </a>
+      <nav class="home-nav" aria-label="Main navigation">
+        <a href="./index.html#setup-search">SETUPS</a>
+        <a href="./index.html#results-title">CARS &amp; TRACKS</a>
+        <a href="#setup-files">SETUP FILE</a>
+      </nav>
+      <a class="home-nav-cta" href="./index.html#setup-search">Browse setups <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="setup-detail-page">
+      <a class="back-link" href="./index.html">← Back to all GT3 setups</a>
+      <section id="setup-detail" aria-labelledby="setup-car">
+        <div class="setup-hero">
+          <div class="setup-hero-copy">
+            <p class="eyebrow">GT3 SETUP DETAILS</p>
+            <h1 id="setup-car">Loading setup…</h1>
+            <p id="setup-track" class="detail-track"></p>
+            <div class="detail-meta">
+              <span class="class-label">GT3</span>
+              <span id="setup-hotlap" class="time-label"></span>
+            </div>
+            <button id="detail-favorite" class="detail-favorite-button" type="button" aria-pressed="false">☆ Favorites</button>
+          </div>
+          <figure id="setup-hero-art" class="setup-hero-art" hidden>
+            <img id="setup-car-image" src="" alt="">
+            <figcaption>GT3 <span id="setup-image-caption">CAR PHOTO</span></figcaption>
+          </figure>
+          <div class="setup-session-picker">
+            <span>Setup type</span>
+            <div id="setup-mode-controls" class="setup-mode-controls" aria-label="Setup type"></div>
+          </div>
+        </div>
+
+        <p class="setup-data-note">Values are converted to in-game units where the car data supports it. Four-wheel values use FL, FR, RL, RR; camber and some controls remain slider steps.</p>
+        <nav id="setup-category-nav" class="setup-category-nav" aria-label="Setup categories"></nav>
+        <div id="setup-sections" class="setup-sections"></div>
+
+        <details id="setup-comparison" class="setup-comparison" hidden>
+          <summary><span>Compare setup types</span><small>Choose two versions to see what changed</small></summary>
+          <div class="setup-comparison-body">
+            <p class="comparison-note">Compare the available versions of this setup for the same car and track.</p>
+            <div class="comparison-controls">
+              <label>First setup<select id="comparison-first"></select></label>
+              <label>Second setup<select id="comparison-second"></select></label>
+            </div>
+            <p id="comparison-summary" class="comparison-summary" role="status" aria-live="polite"></p>
+            <div class="comparison-table-wrap">
+              <table class="comparison-table">
+                <thead><tr><th scope="col">Setting</th><th id="comparison-first-heading" scope="col"></th><th id="comparison-second-heading" scope="col"></th></tr></thead>
+                <tbody id="comparison-rows"></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <section id="setup-notes" class="setup-notes" hidden aria-labelledby="setup-notes-title">
+          <div class="setup-notes-heading">
+            <div>
+              <p class="eyebrow">PERSONAL NOTES</p>
+              <h2 id="setup-notes-title">My setup notes</h2>
+            </div>
+            <span id="setup-notes-status" role="status" aria-live="polite">Saved only in this browser</span>
+          </div>
+          <label for="setup-note-input">Notes for <span id="setup-note-mode">Race</span></label>
+          <textarea id="setup-note-input" maxlength="2000" placeholder="Fuel load, track conditions, or adjustments you want to remember…"></textarea>
+          <p class="setup-notes-footnote">Notes are stored in this browser and are not included in shared links or setup downloads.</p>
+        </section>
+
+        <section id="setup-files" class="setup-files" aria-labelledby="setup-files-title">
+          <p class="eyebrow">SETUP FILES</p>
+          <h2 id="setup-files-title">Download a setup</h2>
+          <p class="setup-files-copy">Get the original ACC setup data as a JSON file.</p>
+          <div id="setup-download-list" class="setup-download-list"></div>
+        </section>
+      </section>
+      <section id="setup-not-found" class="empty-state" hidden>
+        <span class="empty-number" aria-hidden="true">?</span>
+        <h2>Setup not found.</h2>
+        <p>Go back and choose a GT3 setup card.</p>
+        <a class="button button-primary back-button" href="./index.html">Back to all setups</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>ACC SETUP FINDER <span class="footer-divider">/</span> GT3 SETUP LIBRARY</span>
+      <span>Not affiliated with Kunos Simulazioni or 505 Games.</span>
+    </footer>
+  </body>
+</html>

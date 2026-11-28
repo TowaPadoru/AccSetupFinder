@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101412">
+    <meta name="description" content="Browse Assetto Corsa Competizione setup values by car and track.">
+    <title>ACC Setup Finder</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="setup-data.js" defer></script>
+    <script src="setup-media-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#results">Skip to setup results</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="ACC Setup Finder home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>ACC <strong>SETUP FINDER</strong></span>
+      </a>
+      <nav class="home-nav" aria-label="Main navigation">
+        <a href="#search-title">SETUPS</a>
+        <a href="#results-title">CARS &amp; TRACKS</a>
+        <a href="#about">ABOUT</a>
+      </nav>
+      <a class="home-nav-cta" href="#search-title">Find a setup <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="home-hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> COMMUNITY GT3 SETUP LIBRARY</p>
+          <h1 id="page-title">Find your setup.<br><span>Own the next lap.</span></h1>
+          <p class="intro-copy">The right car. The right circuit. A setup you can actually use. Find saved ACC setups for every kind of session.</p>
+          <a class="hero-button" href="#search-title">Explore setups <span aria-hidden="true">↗</span></a>
+          <div class="hero-proof"><span>BUILT FOR ACC DRIVERS</span><span aria-hidden="true">·</span><span>RACE / QUALI / WET</span></div>
+        </div>
+        <div class="hero-art" aria-label="GT3 cars on track">
+          <div class="hero-blue-panel" aria-hidden="true"></div>
+          <figure class="hero-car hero-car-main">
+            <img src="assets/cars/ferrari-296-gt3.jpg" alt="Ferrari 296 GT3 race car" fetchpriority="high">
+            <figcaption>01 <span>FERRARI 296 GT3</span></figcaption>
+          </figure>
+          <figure class="hero-car hero-car-secondary">
+            <img src="assets/cars/huracan-gt3.jpg" alt="Lamborghini Huracán GT3 on track" loading="eager">
+            <figcaption>02 <span>HURACÁN GT3</span></figcaption>
+          </figure>
+          <span class="hero-art-stamp" aria-hidden="true">ACC<br>GT3</span>
+        </div>
+        <div class="hero-index" aria-hidden="true"><span>01 — 03</span><i></i><span>SETUP LIBRARY</span></div>
+      </section>
+
+      <section id="setup-search" class="search-panel" aria-labelledby="search-title">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">01 / PICK YOUR COMBINATION</p>
+            <h2 id="search-title">Where are you racing?</h2>
+          </div>
+          <span class="panel-note">Car + track first</span>
+        </div>
+
+        <form id="search-form" class="search-form">
+          <div class="field">
+            <label for="car-filter">Car</label>
+            <select id="car-filter" name="car">
+              <option value="">All cars</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="track-filter">Track</label>
+            <select id="track-filter" name="track">
+              <option value="">All tracks</option>
+            </select>
+          </div>
+          <div class="field field-type">
+            <label for="type-filter">Setup type</label>
+            <select id="type-filter" name="type">
+              <option value="">Any type</option>
+              <option value="race">Race</option>
+              <option value="quali">Qualifying</option>
+              <option value="wet">Wet</option>
+            </select>
+          </div>
+          <div class="field field-sort">
+            <label for="sort-filter">Sort by</label>
+            <select id="sort-filter" name="sort">
+              <optgroup label="YouTube upload date">
+                <option value="newest" selected>Newest first</option>
+                <option value="oldest">Oldest first</option>
+              </optgroup>
+              <optgroup label="YouTube views">
+                <option value="most-viewed">Most viewed</option>
+                <option value="fewest-viewed">Fewest views</option>
+              </optgroup>
+            </select>
+          </div>
+          <button class="button button-primary" type="submit">Find setups <span aria-hidden="true">→</span></button>
+          <button class="button button-quiet" id="clear-filters" type="button">Clear</button>
+        </form>
+
+        <div class="coverage-strip" aria-label="Setup coverage">
+          <div><strong id="catalog-count">—</strong><span>GT3 setups loaded</span></div>
+          <div><strong id="gt3-car-count">—</strong><span>GT3 cars listed</span></div>
+          <div><strong>3</strong><span>setup types</span></div>
+          <p>YouTube view counts are a snapshot from Nov 28, 2026. Wet setups are available for some cars.</p>
+        </div>
+      </section>
+
+      <section id="results" class="results-section" aria-labelledby="results-title">
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">02 / MATCHING SETUPS</p>
+            <h2 id="results-title">GT3 setups</h2>
+          </div>
+          <div class="results-actions">
+            <button class="button button-quiet share-link-button" id="copy-search-link" type="button">Copy link</button>
+            <button class="button button-quiet favorites-filter" id="toggle-favorites" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Favorites <span class="favorites-count">(<span id="favorites-count">0</span>)</span></button>
+            <p id="result-count" class="result-count" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div id="setup-results" class="setup-list"></div>
+        <div id="empty-state" class="empty-state" role="status" hidden>
+          <span class="empty-number" aria-hidden="true">0</span>
+          <h3 id="empty-state-title">No setup listed for this car and track yet.</h3>
+          <p id="empty-state-copy">Choose another car or track to see the saved setup values available here.</p>
+          <button class="text-button" id="show-all" type="button">Show all setups <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section id="about" class="about-section" aria-labelledby="about-title">
+        <div class="about-contact">
+          <h2 id="about-title">ACC SETUP<br>FINDER</h2>
+          <p>A community library for Assetto Corsa Competizione GT3 setups.</p>
+          <p><strong>Phone:</strong> 000-000-0000<br><strong>Email:</strong> hello@example.invalid</p>
+          <small>Sample contact details only</small>
+        </div>
+        <div class="about-column">
+          <h3>EXPLORE</h3>
+          <a href="#search-title">Find a setup</a>
+          <a href="#results-title">Cars &amp; tracks</a>
+          <a href="#search-title">Race, qualifying &amp; wet</a>
+        </div>
+        <div class="about-column">
+          <h3>ABOUT THE LIBRARY</h3>
+          <p>Browse saved setups by car and circuit. Setup values are copied from creator files and kept with their source credits.</p>
+          <p>Use each setup as a starting point, then fine-tune it in game for your conditions and driving style.</p>
+        </div>
+        <div class="about-column">
+          <h3>PROJECT NOTES</h3>
+          <p>For Assetto Corsa Competizione drivers.</p>
+          <p>Not affiliated with Kunos Simulazioni or 505 Games.</p>
+          <a href="#site-footer">Photo &amp; media credits</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+      <span>ACC SETUP FINDER <span class="footer-divider">/</span> GT3 SETUP LIBRARY</span>
+      <span>Car photos: TTTNIS (CC0) · ACBE25 (CC BY-SA 4.0). Hotlap media: ACC Setups. Not affiliated with Kunos Simulazioni or 505 Games.</span>
+    </footer>
+    <noscript><p class="noscript">Enable JavaScript to filter the setup list.</p></noscript>
+  </body>
+</html>
