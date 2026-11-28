@@ -8,8 +8,54 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 
 - [eb77c14860a5] No code changes were made from the proposed ideas.
   - linked: [574124c56b64] No code changes have been made from the proposed feature list.
+- [21928c7c15d0] Narrow cards without changing internal bar lengths.
+- [9fa77d765e26] Restore full-row cards only on small screens.
+- [9b48121a7162] Commit and push completed CSS changes.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
+  - linked: [8c8db3fce0ce] Configure the remote, then commit and push acc.
+- [8b71c1918a79] Reduce card size only.
+- [2ca88755ca4d] Keep bar length and arrow size unchanged.
+- [302d34c0f351] Keep cards smaller while allowing bars to expand into remaining space.
+- [f4c60a766d40] Validate layout changes against the latest screenshots.
+- [ddfefddac327] Make cards shorter by reducing padding, gaps, and arrow size.
+- [609f26c574f7] Extend value bars horizontally.
+  - linked: [b59935b82da1] Value bars are controlled by CSS.
+  - linked: [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
+- [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [8614dbe3d5b8] Push the two local commits to origin/master.
+  - linked: [9b48121a7162] Commit and push completed CSS changes.
+  - linked: [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
+- [14221e1608a8] Add a root redirect so Pages works with root-branch deployments.
+  - linked: [64d61acd75d8] GitHub Pages needs index.html at the artifact root.
+- [b47b3ca32352] Keep GitHub Pages deployment configured through the existing workflow.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+  - linked: [4f4383278040] Verify the GitHub Pages deployment.
+  - linked: [277dd23256c8] Acc/index.html: Main page required by the GitHub Pages deployment.
+- [2a68e085207f] Codex is responsible for making project changes.
+- [dc6c8f9442f9] Deploy GitHub Pages from the Acc folder.
+  - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+  - linked: [a4a30a60fde1] Upload acc folder to github
+- [2afb6ceeea57] Use GitHub Actions for deployment.
+  - linked: [556dc2662196] Verify the GitHub Actions deployment succeeds.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+  - linked: [4f4383278040] Verify the GitHub Pages deployment.
+- [cd99493a22e1] Keep unrelated .breezecode changes out of deployment commits.
+  - linked: [8b16aae23b6d] Preserve unrelated .breezecode changes.
+  - linked: [f876ed491663] Unrelated .breezecode changes remain uncommitted.
+- [54a8610e33e0] Commit related brain-file changes together.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [9b48121a7162] Commit and push completed CSS changes.
+  - linked: [94d3db7f6064] Commit, stash, or discard the local changes.
+- [649baafb5552] Resolve conflicts by keeping the committed brain files.
+- [681251821196] Do not push changes unless explicitly requested.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [9b48121a7162] Commit and push completed CSS changes.
 - [8b16aae23b6d] Preserve unrelated .breezecode changes.
   - linked: [f876ed491663] Unrelated .breezecode changes remain uncommitted.
+  - linked: [cd99493a22e1] Keep unrelated .breezecode changes out of deployment commits.
 - [70624ba376fa] Push only the acc folder.
   - linked: [ec4612ae499d] Project UI is in the Acc folder.
   - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
@@ -49,8 +95,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [1bed56085791] Do not force YouTube to remain at 1080p.
 - [cca15a20a8b3] Reserve visible width for each corner value bar.
 - [176525862865] Keep all four corner cards in one row.
+  - linked: [2b79f0862491] Corner cards use four panels.
+  - linked: [0a0fd0e8b05a] Project contains four corner cards styled in Acc/styles.css.
   - linked: [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
-  - linked: [4b2582b1d126] Keep the search row from wrapping.
 - [3e8cecd2ea93] Match bar height with other setup controls.
   - linked: [94dc6458de03] Acc/setup.js: Setup controls and category ordering.
   - linked: [82dbe441f390] Setup UI includes comparison controls and setup files.
@@ -77,11 +124,13 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
   - linked: [b2cef80281ab] Acc/styles.css: Setup video fallback styling.
 - [1837f8f3596e] Corner bars should fill the card width.
+  - linked: [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
   - linked: [4d00a07e02eb] Corner bars should match the height of other value bars.
 - [4d00a07e02eb] Corner bars should match the height of other value bars.
-  - linked: [a8e416cbce5d] Corner value bars were squeezed out by arrow controls.
-  - linked: [aee9e92c7c5f] Acc/styles.css: Styles the setup-details interface and corner value bars.
-  - linked: [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
+  - linked: [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
+  - linked: [19f22b9b1cf3] Project UI includes cards with corner value bars.
 - [56c5db49f912] Add removable filter chips for selected filters.
   - linked: [a770e9f5c4c6] Implement removable filter chips after approval.
   - linked: [56c7906d126c] Add a Favorites filter control.
@@ -542,27 +591,58 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 
 ## Open tasks
 
+- [4f4383278040] Verify the GitHub Pages deployment.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+  - linked: [556dc2662196] Verify the GitHub Actions deployment succeeds.
+  - linked: [277dd23256c8] Acc/index.html: Main page required by the GitHub Pages deployment.
+- [01484c3d03af] Hard-refresh the deployed page to inspect changes.
+  - linked: [3d4d6ef1716c] Refresh the page with Ctrl+F5 to load the changes.
+  - linked: [fe44c1ecf4bc] Refresh the page, using Ctrl+F5 if needed.
+  - linked: [44a1b95fba92] Recheck the page with Ctrl+F5 after changes.
+- [abed2211752e] Verify the deployed site after GitHub Pages finishes rebuilding.
+  - linked: [4fbf0ec1e1b9] GitHub Pages currently returns 404 for the deployed site.
+  - linked: [4f4383278040] Verify the GitHub Pages deployment.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+- [cdb39caa6ff4] Verify the deployment includes Acc/index.html at the artifact root.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [c3e3e4b27865] Configure Git identity.
+- [556dc2662196] Verify the GitHub Actions deployment succeeds.
+  - linked: [2afb6ceeea57] Use GitHub Actions for deployment.
+  - linked: [4f4383278040] Verify the GitHub Pages deployment.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+- [134f00330510] Confirm the published URL works.
+  - linked: [d9a62fc14dc4] Deploy the Pages project and confirm its pages.dev URL.
+- [8614dbe3d5b8] Push the two local commits to origin/master.
+  - linked: [17f8c85c0f51] Local master is two commits ahead of origin/master.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [fb1fde44b596] Pulling origin/master with rebase failed because local changes were unstaged.
 - [f04c1340455e] Choose the target branch name.
 - [94d3db7f6064] Commit, stash, or discard the local changes.
   - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [9b48121a7162] Commit and push completed CSS changes.
 - [b016a45c8175] Complete branch tracking and remote HEAD setup.
 - [8a80a9b1eb66] Provide the GitHub repository URL.
   - linked: [0228e07e08bc] Ask for the GitHub repository URL before pushing.
+  - linked: [a651082d6060] Git remote is GitHub repository TowaPadoru/AccSetupFinder.
 - [8c8db3fce0ce] Configure the remote, then commit and push acc.
   - linked: [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
   - linked: [70624ba376fa] Push only the acc folder.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
 - [03099f890535] Deploy the site to Cloudflare Pages.
   - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
   - linked: [e53f362f517f] Demovault/raw/sources/*.html: Saved source-site pages for research.
-  - linked: [7bd3e68342e6] The site includes home and setup pages.
 - [e8499830b822] Configure the custom domain and DNS as needed.
   - linked: [57177631561a] Deploy Pages first, then configure the custom domain in Pages.
   - linked: [3f7844f3abda] Intended custom domain is accsetupfinder.com.
   - linked: [9dab5a41a135] The pages.dev URL works without custom DNS records.
 - [d9a62fc14dc4] Deploy the Pages project and confirm its pages.dev URL.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+  - linked: [134f00330510] Confirm the published URL works.
   - linked: [03099f890535] Deploy the site to Cloudflare Pages.
-  - linked: [200354131b79] Project deploys a Cloudflare Pages website.
-  - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
 - [cc1b30902fa3] Connect accsetupfinder.com through Workers & Pages → Custom domains.
   - linked: [3ff5d11bf46c] Connect accsetupfinder.com after deploying through Workers & Pages → Custom domains.
   - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
@@ -574,9 +654,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
   - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
 - [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+  - linked: [dc6c8f9442f9] Deploy GitHub Pages from the Acc folder.
   - linked: [03099f890535] Deploy the site to Cloudflare Pages.
   - linked: [46401aa1b3b5] Cloudflare Pages deployment should use Acc, not the whole workspace.
-  - linked: [ec4612ae499d] Project UI is in the Acc folder.
 - [f5503c6a4d3e] Test setup.html with the provided query string.
   - linked: [0664bb5ffb17] setup.html
   - linked: [db190477520b] setup.html: Setup details page markup.
@@ -719,9 +799,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [fd3f94b53d9e] Build the website.
   - linked: [b6aa7dc1ab60] Build the ACC Setup Finder website.
 - [22f748f1fbfb] Define setup-source aggregation and search behavior.
+  - linked: [6d1503b8b98c] Acc/setup.js: Setup page behavior.
   - linked: [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
   - linked: [33890e7725bb] Acc/setup.js: Setup rendering and comparison behavior.
-  - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
 - [221e4889efba] Validate the player need.
 - [225842f77d54] Build the one-track MVP.
   - linked: [2aa45a8bc80b] Start with a small one-track MVP.
@@ -743,6 +823,15 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [cf08afe4a124] Project folder is Breeze.
   - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
 - [50fe15753680] Not logged in · Please run /login
+- [a65634a2d2c1] Acc/index.html: Main page markup.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+  - linked: [ebec0907bf39] .github/workflows/pages.yml
+  - linked: [4f4383278040] Verify the GitHub Pages deployment.
+  - linked: [b47b3ca32352] Keep GitHub Pages deployment configured through the existing workflow.
+- [2fe814eb8626] Please inspect the attached files/folders.
 - [921673c9e801] Project folder is D:/Breeze.
   - linked: [455df49cbd2d] Project folder is D:\Breeze.
   - linked: [cf08afe4a124] Project folder is Breeze.
@@ -750,7 +839,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [873597e9251f] Developer communicates in Thai.
   - linked: [7e8f0470a93f] The developer communicates in Thai.
   - linked: [359acb669dbe] Developer communicates requests in Thai.
-  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+  - linked: [611b3896d6d4] Developer communicates in Thai and prefers concise visual feedback.
 - [5e9b00d134c0] Project is in D:/Breeze/Acc.
   - linked: [0f687048b442] The project is in D:\Breeze\Acc.
   - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
@@ -763,13 +852,170 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
   - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
   - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [0a0fd0e8b05a] Project contains four corner cards styled in Acc/styles.css.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [611b3896d6d4] Developer communicates in Thai and prefers concise visual feedback.
+  - linked: [873597e9251f] Developer communicates in Thai.
+  - linked: [7e8f0470a93f] The developer communicates in Thai.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [8f9a435af22b] Acc/styles.css: Styles corner cards, responsive layout, and internal bars.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [d18481ba971a] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\ba85d575-b36d-4aaf-b3f8-f48e00505bf0\image_20261128_212137.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [1c102b535a09] Project styling lives under the Acc folder.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+- [d8e3cf59027c] Changes are committed and pushed to GitHub on the master branch.
+  - linked: [af296ecaa3b3] Existing history was pushed to the remote master branch.
+  - linked: [e056b30d5a70] Latest change was committed and pushed to origin/master.
+  - linked: [e278e62beb10] git branch -m master <BRANCH>
+- [76dd692838f7] Acc/styles.css: Defines card, bar, and arrow styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [6ce43de78261] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\c4921387-dc23-4344-85ca-d31f54c299ae\image_20261128_212038.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [053e7910f7b3] ลดขนาด card ไม่ต้องปรับความยาวแล้ว
+- [19f22b9b1cf3] Project UI includes cards with corner value bars.
+  - linked: [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
+  - linked: [ddea2b964973] Project includes an Acc setup-details interface with FL, FR, RL, and RR corner value bars.
+- [b9a5629ca808] Bar visibility depends on maintaining a minimum width.
+- [e056b30d5a70] Latest change was committed and pushed to origin/master.
+  - linked: [d8e3cf59027c] Changes are committed and pushed to GitHub on the master branch.
+- [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [2574a5835455] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\f3d65916-a69f-414d-8965-115e2f271844\image_20261128_211845.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [4436f76d58f6] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\7d2646cd-3384-45fa-91d0-607124330a77\image_20261128_211833.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [076d719a16d3] Project UI files live under Acc.
+  - linked: [2af2735e65ae] Project files are under D:/Breeze/Acc.
+  - linked: [aca34f80c251] Project is in Acc/.
+  - linked: [1c102b535a09] Project styling lives under the Acc folder.
+- [2b79f0862491] Corner cards use four panels.
+  - linked: [176525862865] Keep all four corner cards in one row.
+  - linked: [0a0fd0e8b05a] Project contains four corner cards styled in Acc/styles.css.
+  - linked: [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
+- [b59935b82da1] Value bars are controlled by CSS.
+  - linked: [609f26c574f7] Extend value bars horizontally.
+  - linked: [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
+- [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [6b35b51ef9ef] Acc/app.js: Main page behavior.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [62ff8bb7c44c] Acc/setup.html: Setup page markup.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [6d1503b8b98c] Acc/setup.js: Setup page behavior.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [3e49eb1a3751] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\cb4bb96d-5fe2-4f83-a8fa-c6aae229ccdb\image_20261128_211630.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [3c1f9f3cc5c5] card ใหญ่เกินละก็ปรับขนาด bar ให้ยาวขึ้น
+- [f5f0857c94ef] Project is hosted on GitHub Pages at towapadoru.github.io/AccSetupFinder/.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+  - linked: [c84fcba591e7] Project repo is AccSetupFinder.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+- [ff2067b04dab] The main site entry point is located in the Acc/ directory.
+  - linked: [05a97a7aff0f] Main site entry point is Acc/index.html.
+  - linked: [7e3407eecc83] Acc/index.html: Main website entry point.
+  - linked: [1488aa1d7645] index.html: Root entry point that redirects visitors to Acc/.
+- [f5ff1ad06e92] GitHub CLI authentication was unavailable during troubleshooting.
+- [7e3407eecc83] Acc/index.html: Main website entry point.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [1488aa1d7645] index.html: Root entry point that redirects visitors to Acc/.
+  - linked: [7e0fd6e67fbf] index.html
+  - linked: [64d61acd75d8] GitHub Pages needs index.html at the artifact root.
+  - linked: [ff2067b04dab] The main site entry point is located in the Acc/ directory.
+- [4fbf0ec1e1b9] GitHub Pages currently returns 404 for the deployed site.
+  - linked: [abed2211752e] Verify the deployed site after GitHub Pages finishes rebuilding.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+- [364049ed0ef8] The project deploys from the Acc folder.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+- [64d61acd75d8] GitHub Pages needs index.html at the artifact root.
+  - linked: [7e0fd6e67fbf] index.html
+  - linked: [1488aa1d7645] index.html: Root entry point that redirects visitors to Acc/.
+  - linked: [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+- [277dd23256c8] Acc/index.html: Main page required by the GitHub Pages deployment.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [617f337755c0] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\aea50a66-7532-45d1-8601-249add07d463\image_20261128_211125.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [ccc15c195dd3] Project is a static site.
+  - linked: [d992955cc360] The project is a static website.
+  - linked: [5b38c8ab5a88] Project is a static site located in D:\Breeze\Acc.
+  - linked: [79e05397eb69] Acc/index.html: Static site entry page.
+- [05a97a7aff0f] Main site entry point is Acc/index.html.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [a651082d6060] Git remote is GitHub repository TowaPadoru/AccSetupFinder.
+  - linked: [7d33a65e2d05] The project is a Git repository.
+  - linked: [fb37f1941926] No GitHub remote is configured.
+  - linked: [6c79aa1847ad] git config --global user.email "amarith.c@gmail.com" git config --global user.name "TowaPadoru"
+- [79e05397eb69] Acc/index.html: Static site entry page.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [2703a753cc86] deploy ด้วย github pages ให้หน่อย
+  - linked: [dc6c8f9442f9] Deploy GitHub Pages from the Acc folder.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+  - linked: [64d61acd75d8] GitHub Pages needs index.html at the artifact root.
+- [17f8c85c0f51] Local master is two commits ahead of origin/master.
+  - linked: [8614dbe3d5b8] Push the two local commits to origin/master.
+  - linked: [fb1fde44b596] Pulling origin/master with rebase failed because local changes were unstaged.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+- [653d6734a472] The rebase completed successfully.
+- [4461bc375c36] .breezecode/brain.json: Project brain context in JSON.
+  - linked: [a12e2caa32d2] .breezecode/brain.json
+  - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+  - linked: [5d3fc84d86a3] .breezecode/brain.json: Project state or configuration data.
+- [a1b912a6be97] .breezecode/brain.md: Project brain context in Markdown.
+  - linked: [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
 - [d106462d561f] Commit them
 - [17ae364d8a74] The project uses Git with a remote named origin.
   - linked: [329c94548be0] git remote set-head origin -a
   - linked: [7d33a65e2d05] The project is a Git repository.
   - linked: [06a42bf89a8f] git fetch origin
 - [fb1fde44b596] Pulling origin/master with rebase failed because local changes were unstaged.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
   - linked: [4118f415e01f] git pull origin master --rebase
+  - linked: [17f8c85c0f51] Local master is two commits ahead of origin/master.
 - [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
   - linked: [e75b3ff6e53d] .breezecode/brain.md
   - linked: [a12e2caa32d2] .breezecode/brain.json
@@ -777,7 +1023,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [5d3fc84d86a3] .breezecode/brain.json: Project state or configuration data.
   - linked: [a12e2caa32d2] .breezecode/brain.json
   - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
-  - linked: [2875cfb45674] Project manages car and track setup data.
+  - linked: [4461bc375c36] .breezecode/brain.json: Project brain context in JSON.
 - [2ea7ef23a136] .breezecode/brain.md: Project notes or working context.
   - linked: [e75b3ff6e53d] .breezecode/brain.md
   - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
@@ -803,13 +1049,19 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [c6300d316772] git branch -u origin/<BRANCH> <BRANCH>
   - linked: [06a42bf89a8f] git fetch origin
 - [c84fcba591e7] Project repo is AccSetupFinder.
+  - linked: [f5f0857c94ef] Project is hosted on GitHub Pages at towapadoru.github.io/AccSetupFinder/.
 - [af296ecaa3b3] Existing history was pushed to the remote master branch.
+  - linked: [d8e3cf59027c] Changes are committed and pushed to GitHub on the master branch.
   - linked: [e278e62beb10] git branch -m master <BRANCH>
 - [f876ed491663] Unrelated .breezecode changes remain uncommitted.
   - linked: [8b16aae23b6d] Preserve unrelated .breezecode changes.
+  - linked: [cd99493a22e1] Keep unrelated .breezecode changes out of deployment commits.
 - [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
   - linked: [8c8db3fce0ce] Configure the remote, then commit and push acc.
+  - linked: [8eceadc3b9a8] Commit changes and push to origin/master.
+  - linked: [9b48121a7162] Commit and push completed CSS changes.
 - [7d33a65e2d05] The project is a Git repository.
+  - linked: [a651082d6060] Git remote is GitHub repository TowaPadoru/AccSetupFinder.
   - linked: [17ae364d8a74] The project uses Git with a remote named origin.
 - [116772f2d419] The acc folder is tracked in Git.
   - linked: [ebb3f3c71fa2] The folder appears as Acc in Git paths.
@@ -820,6 +1072,8 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [ec4612ae499d] Project UI is in the Acc folder.
   - linked: [70624ba376fa] Push only the acc folder.
 - [fb37f1941926] No GitHub remote is configured.
+  - linked: [a651082d6060] Git remote is GitHub repository TowaPadoru/AccSetupFinder.
+  - linked: [b47b3ca32352] Keep GitHub Pages deployment configured through the existing workflow.
 - [62427f6d1903] Acc/assets/cars/aston-v8-2019.jpg: Aston V8 car asset.
   - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
   - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
@@ -846,8 +1100,8 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
 - [a4a30a60fde1] Upload acc folder to github
   - linked: [0dcd52cbdd2d] Upload only the Acc folder, not the whole workspace.
+  - linked: [dc6c8f9442f9] Deploy GitHub Pages from the Acc folder.
   - linked: [ec4612ae499d] Project UI is in the Acc folder.
-  - linked: [70624ba376fa] Push only the acc folder.
 - [1fd15819414a] Project-specific details were not provided.
   - linked: [e61472d25a53] Project includes an ACC setup details page.
   - linked: [01f4e7aab136] Project includes an ACC setup-details page.
@@ -856,6 +1110,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [6c79aa1847ad] git config --global user.email "amarith.c@gmail.com" git config --global user.name "TowaPadoru"
 - [6c79aa1847ad] git config --global user.email "amarith.c@gmail.com" git config --global user.name "TowaPadoru"
   - linked: [eb94aa387449] Run git config --global user.email "amarith.c@gmail.com" git config --global user.name "Towa"
+  - linked: [a651082d6060] Git remote is GitHub repository TowaPadoru/AccSetupFinder.
 - [6db52317f3f7] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\672c9045-f81f-4415-9ab5-900eb501b87c\image_20261128_203131.png]
   - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
   - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
@@ -868,7 +1123,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [46401aa1b3b5] Cloudflare Pages deployment should use Acc, not the whole workspace.
   - linked: [0dcd52cbdd2d] Upload only the Acc folder, not the whole workspace.
   - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
-  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
 - [a696fc6fb160] Acc/index.html: Main site page.
   - linked: [0d6f7ea0c569] Acc/index.html
   - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
@@ -885,7 +1140,6 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
   - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
   - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
-- [2fe814eb8626] Please inspect the attached files/folders.
 - [200354131b79] Project deploys a Cloudflare Pages website.
   - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
   - linked: [b9ac942dce80] Project is the Aren website.
@@ -917,8 +1171,8 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [faabf9ffc374] ถ้าฉันกด Favorites แล้วเปลี่ยนคอมจะเห็นเหมือนเดิมไหม
 - [d992955cc360] The project is a static website.
   - linked: [b9ac942dce80] Project is the Aren website.
+  - linked: [ccc15c195dd3] Project is a static site.
   - linked: [dd091047d28c] Project is an ACC Setup Finder website.
-  - linked: [200354131b79] Project deploys a Cloudflare Pages website.
 - [8ebe7bda35b3] The developer wants to publish it for free.
   - linked: [2331b115e78c] how can i publish this for free
 - [5d24ec87e337] Breeze Preview showed a YouTube embed error.
@@ -956,8 +1210,8 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [ddea2b964973] Project includes an Acc setup-details interface with FL, FR, RL, and RR corner value bars.
 - [a8e416cbce5d] Corner value bars were squeezed out by arrow controls.
   - linked: [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
-  - linked: [4d00a07e02eb] Corner bars should match the height of other value bars.
-  - linked: [aa1fc01031ec] Acc/setup.js: Defines the corner-value controls and displayed wheel data.
+  - linked: [4a32ef1db3ba] Acc/styles.css: Styles corner cards and value bars.
+  - linked: [54aa7016ddb6] Acc/styles.css: Styles cards and corner value bars.
 - [94dc62b8c4a3] Developer prefers terse, screenshot-driven fix requests.
 - [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
   - linked: [7cc7c8a1493d] Acc/styles.css
@@ -1069,8 +1323,10 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [359acb669dbe] Developer communicates requests in Thai.
   - linked: [873597e9251f] Developer communicates in Thai.
   - linked: [7e8f0470a93f] The developer communicates in Thai.
-  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+  - linked: [611b3896d6d4] Developer communicates in Thai and prefers concise visual feedback.
 - [1cf1f718eeb8] Visual consistency across value bars is important.
+  - linked: [b59935b82da1] Value bars are controlled by CSS.
+  - linked: [609f26c574f7] Extend value bars horizontally.
 - [aee9e92c7c5f] Acc/styles.css: Styles the setup-details interface and corner value bars.
   - linked: [7cc7c8a1493d] Acc/styles.css
   - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
@@ -1124,7 +1380,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [7e8f0470a93f] The developer communicates in Thai.
   - linked: [873597e9251f] Developer communicates in Thai.
   - linked: [359acb669dbe] Developer communicates requests in Thai.
-  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+  - linked: [611b3896d6d4] Developer communicates in Thai and prefers concise visual feedback.
 - [e14613168fab] อธิบาย ข้อ 9 และ 10
 - [1e90c6244c33] Acc is a GT3 setup catalog.
   - linked: [8e6bff4a83ae] Project is an ACC GT3 setup catalog and filter.
@@ -1455,7 +1711,7 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [ec4612ae499d] Project UI is in the Acc folder.
   - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
   - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
-  - linked: [aca34f80c251] Project is in Acc/.
+  - linked: [364049ed0ef8] The project deploys from the Acc folder.
 - [b71759ef8b3e] Developer requests targeted visual styling changes.
   - linked: [626996c44876] Acc/styles.css: Layout and visual styling.
   - linked: [1c3b8b04fd72] C:/DemoVault/acc-setup-finder/styles.css: Phone-friendly visual styling.
@@ -1468,10 +1724,6 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [7cc7c8a1493d] Acc/styles.css
   - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
   - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
-- [a65634a2d2c1] Acc/index.html: Main page markup.
-  - linked: [0d6f7ea0c569] Acc/index.html
-  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
-  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
 - [219db50be5d9] .breezecode/brain.md: Project notes and context.
   - linked: [e75b3ff6e53d] .breezecode/brain.md
   - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
@@ -1483,9 +1735,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [fa9527645931] change font color
   - linked: [d5fe89185661] Change a color and style to look same with our website
 - [1688b9050944] Project includes wheel-corner values: FL, FR, RL, and RR.
+  - linked: [19f22b9b1cf3] Project UI includes cards with corner value bars.
   - linked: [05625f47a1b2] Wheel values use FL, FR, RL, and RR positions.
   - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
-  - linked: [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
 - [6dc77cb2afd5] Wheel values retain their real data and position labels.
   - linked: [05625f47a1b2] Wheel values use FL, FR, RL, and RR positions.
 - [aa1fc01031ec] Acc/setup.js: Defines the corner-value controls and displayed wheel data.
@@ -1502,8 +1754,8 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [01f4e7aab136] Project includes an ACC setup-details page.
 - [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
   - linked: [29ff15fc43aa] Acc/setup.js: Four-corner setup control behavior and values.
+  - linked: [2b79f0862491] Corner cards use four panels.
   - linked: [1688b9050944] Project includes wheel-corner values: FL, FR, RL, and RR.
-  - linked: [adfd056e4de3] Prioritize readable values that fit the layout.
 - [94dc6458de03] Acc/setup.js: Setup controls and category ordering.
   - linked: [cd8cdbf017f9] Acc/setup.js
   - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
@@ -1564,21 +1816,21 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [baaa09be50d7] Acc/styles.css: Shared theme and layout styles.
   - linked: [3ec13b24b5c7] Acc/styles.css: Styling for the About section and related page elements.
 - [833c2673af22] D:\Breeze\Acc\app.js: Home page behavior.
+  - linked: [6b35b51ef9ef] Acc/app.js: Main page behavior.
+  - linked: [6d1503b8b98c] Acc/setup.js: Setup page behavior.
   - linked: [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
-  - linked: [62dc698d11e9] D:\Breeze\Acc\index.html: Home page markup.
-  - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
 - [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
+  - linked: [6d1503b8b98c] Acc/setup.js: Setup page behavior.
   - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
   - linked: [b90caf13a597] Acc/setup.html: Setup page.
-  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
 - [62dc698d11e9] D:\Breeze\Acc\index.html: Home page markup.
   - linked: [a65634a2d2c1] Acc/index.html: Main page markup.
+  - linked: [62ff8bb7c44c] Acc/setup.html: Setup page markup.
   - linked: [2f9512d5163d] D:/Breeze/Acc/index.html: Main page markup.
-  - linked: [4b3f77434841] D:/Breeze/Acc/setup.html: Setup page markup.
 - [d08abe493a0a] D:\Breeze\Acc\setup.html: Setup page markup.
+  - linked: [62ff8bb7c44c] Acc/setup.html: Setup page markup.
   - linked: [4b3f77434841] D:/Breeze/Acc/setup.html: Setup page markup.
   - linked: [db190477520b] setup.html: Setup details page markup.
-  - linked: [b90caf13a597] Acc/setup.html: Setup page.
 - [4c5713d163db] เปลี่ยนกลับไป theme เดิม
 - [d7b1e8462dbd] split css js
 - [2af2735e65ae] Project files are under D:/Breeze/Acc.
@@ -1598,9 +1850,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [12e3a06ad359] Acc/index.html: Main page.
   - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
 - [4b3f77434841] D:/Breeze/Acc/setup.html: Setup page markup.
+  - linked: [62ff8bb7c44c] Acc/setup.html: Setup page markup.
   - linked: [d08abe493a0a] D:\Breeze\Acc\setup.html: Setup page markup.
   - linked: [db190477520b] setup.html: Setup details page markup.
-  - linked: [b90caf13a597] Acc/setup.html: Setup page.
 - [87094d831311] change all theme to moonlit asteroid #000c40 → #607d8b with gradient
   - linked: [d2e0da20b25e] Use a moonlit asteroid theme with gradient #000c40 to #607d8b.
   - linked: [d04781a3dc63] Adopted the Moonlit Asteroid theme.
@@ -1910,9 +2162,9 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [1aa967540f99] D:/Breeze/Acc/app.js: Homepage animation behavior.
   - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
 - [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
+  - linked: [6d1503b8b98c] Acc/setup.js: Setup page behavior.
   - linked: [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
   - linked: [b90caf13a597] Acc/setup.html: Setup page.
-  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
 - [9d081e8fe414] D:/Breeze/Acc/styles.css: Motion, hover effects, and reduced-motion styles.
   - linked: [802ff186d9ab] Motion supports prefers-reduced-motion.
 - [5ce78fccc76d] ลองหา animation สวยๆมาใส่ในเว็บ
@@ -2719,6 +2971,8 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [d0607bdea73e] Explain what each listed agent skill can do.
 - [cf29cb35e6fd] The project is a source-grounded second brain.
   - linked: [1992f87574e0] Project is a source-grounded study wiki named LearnThis Vault.
+  - linked: [4461bc375c36] .breezecode/brain.json: Project brain context in JSON.
+  - linked: [a1b912a6be97] .breezecode/brain.md: Project brain context in Markdown.
 - [c4e4c28bf070] It contains study notes and stock-market learning.
   - linked: [31c9d2ad981e] It covers school subjects, A-Level preparation, and stock-market learning.
 - [69914974b562] What you learn from this
@@ -2772,6 +3026,10 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
   - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
   - linked: [4d9ab6b18a42] Demovault/hotcache.md: Recent concept cache.
+- [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
 - [1f2bfbba942e] Acc/data.js
   - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
   - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
@@ -2784,10 +3042,6 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [14144b504456] Demovault/log.md: Activity and research log.
   - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
   - linked: [31db2ee21bf2] Demovault/log.md: Research activity log.
-- [e75b3ff6e53d] .breezecode/brain.md
-  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
-  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
-  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
 - [27397f484c36] Acc/setup-media-data.js
   - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
   - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
@@ -2800,6 +3054,15 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
   - linked: [a5fe00c17cfc] Acc/ASSET-CREDITS.md: Image sources, licenses, and attribution.
   - linked: [346e154e079d] Acc/ASSET-CREDITS.md: Asset and video attribution.
   - linked: [c41d5c1e5392] Acc/ASSET-CREDITS.md: Image sources, creators, and licenses.
+- [ebec0907bf39] .github/workflows/pages.yml
+  - linked: [19cbcd4eeef3] .github/workflows/pages.yml: GitHub Pages deployment workflow.
+- [7e0fd6e67fbf] index.html
+  - linked: [64d61acd75d8] GitHub Pages needs index.html at the artifact root.
+  - linked: [1488aa1d7645] index.html: Root entry point that redirects visitors to Acc/.
+- [a12e2caa32d2] .breezecode/brain.json
+  - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
+  - linked: [5d3fc84d86a3] .breezecode/brain.json: Project state or configuration data.
+  - linked: [4461bc375c36] .breezecode/brain.json: Project brain context in JSON.
 - [0664bb5ffb17] setup.html
   - linked: [db190477520b] setup.html: Setup details page markup.
   - linked: [f5503c6a4d3e] Test setup.html with the provided query string.
@@ -2815,9 +3078,6 @@ Agents: read this for context. With Breeze's tools, add memories with second_bra
 - [e4cdc3ed48b2] .agents/skills/caveman/SKILL.md
   - linked: [6426c83177d7] .agents/skills/caveman/SKILL.md: Caveman-style explanation guidance.
   - linked: [b90609ecb398] .agents/skills/caveman/SKILL.md: Defines the Caveman communication style.
-- [a12e2caa32d2] .breezecode/brain.json
-  - linked: [3733bdb3b7e2] .breezecode/brain.json and .breezecode/brain.md contain local changes.
-  - linked: [5d3fc84d86a3] .breezecode/brain.json: Project state or configuration data.
 - [e13948d55dad] Node.js
   - linked: [4d7e57e8f447] Browser automation and Node.js checks are available for debugging.
 - [62e3236b132e] data.js
