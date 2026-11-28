@@ -1,0 +1,2820 @@
+# Second brain
+
+What Breeze Code remembers about this project from earlier chats: facts, decisions and why, open tasks, and what files are for.
+Each memory has an id in [brackets]; "linked" lists the memories it connects to. Breeze Code rewrites this file, so edits here are lost.
+Agents: read this for context. With Breeze's tools, add memories with second_brain_remember instead of editing this file.
+
+## Decisions
+
+- [eb77c14860a5] No code changes were made from the proposed ideas.
+  - linked: [574124c56b64] No code changes have been made from the proposed feature list.
+- [8b16aae23b6d] Preserve unrelated .breezecode changes.
+  - linked: [f876ed491663] Unrelated .breezecode changes remain uncommitted.
+- [70624ba376fa] Push only the acc folder.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+- [0228e07e08bc] Ask for the GitHub repository URL before pushing.
+  - linked: [8a80a9b1eb66] Provide the GitHub repository URL.
+- [15dedafbad40] Git global identity was set to the developer’s preferred name and email.
+- [3ff5d11bf46c] Connect accsetupfinder.com after deploying through Workers & Pages → Custom domains.
+  - linked: [cc1b30902fa3] Connect accsetupfinder.com through Workers & Pages → Custom domains.
+  - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+- [57177631561a] Deploy Pages first, then configure the custom domain in Pages.
+  - linked: [e8499830b822] Configure the custom domain and DNS as needed.
+  - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
+  - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+- [4985e7cf9671] Let Cloudflare Pages create the required DNS record.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+- [40dc906a826c] Do not guess or manually add a CNAME before domain setup.
+  - linked: [fd76bea94e5e] Do not add the CNAME manually before domain setup.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+- [23b71e9dbf41] Cross-device Favorites require user accounts or export/import.
+- [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+  - linked: [cc1b30902fa3] Connect accsetupfinder.com through Workers & Pages → Custom domains.
+  - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
+  - linked: [3ff5d11bf46c] Connect accsetupfinder.com after deploying through Workers & Pages → Custom domains.
+- [fd76bea94e5e] Do not add the CNAME manually before domain setup.
+  - linked: [40dc906a826c] Do not guess or manually add a CNAME before domain setup.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+  - linked: [2b6531fb63f9] Add a Setup Files section below Setup Details.
+- [f4fbcd686a40] Use Cloudflare Pages Direct Upload for free hosting.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+- [0dcd52cbdd2d] Upload only the Acc folder, not the whole workspace.
+  - linked: [a4a30a60fde1] Upload acc folder to github
+  - linked: [46401aa1b3b5] Cloudflare Pages deployment should use Acc, not the whole workspace.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+- [807bb98b099b] Use Git integration instead if automatic publishing is needed.
+- [c8b3490f26e6] Use a standard 16:9 video frame to avoid stretching and softness.
+- [1bed56085791] Do not force YouTube to remain at 1080p.
+- [cca15a20a8b3] Reserve visible width for each corner value bar.
+- [176525862865] Keep all four corner cards in one row.
+  - linked: [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
+  - linked: [4b2582b1d126] Keep the search row from wrapping.
+- [3e8cecd2ea93] Match bar height with other setup controls.
+  - linked: [94dc6458de03] Acc/setup.js: Setup controls and category ordering.
+  - linked: [82dbe441f390] Setup UI includes comparison controls and setup files.
+  - linked: [2192577d31b4] Acc/app.js: Controls setup results visibility and animations.
+- [3d94274324c3] Show a video thumbnail and “Watch on YouTube” link on player errors.
+  - linked: [181e695e97cc] Keep an “Open YouTube” link for the original video.
+- [4ebdb2923237] Show the fallback if playback is not ready within 12 seconds.
+- [54db8e377654] Pass the page origin to YouTube when available.
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+- [b8201072bd1b] Watch setup videos in a browser; use YouTube directly if the embedded player fails.
+  - linked: [6f1e9fe4a062] Acc/setup.html: Setup page containing the embedded YouTube player.
+  - linked: [2ccefa3f8d16] Use YouTube hotlap videos matched by setup ID.
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+- [9fe33083fb99] The control label changed from “Save setup” to “Favorites.”
+  - linked: [23034c81e8d2] The setup UI has a save/favorite control with a filled-star saved state.
+  - linked: [c3a5e152ea2b] Acc/styles.css: Control-panel and setup-control styling.
+  - linked: [100ce00c422e] Favorites can filter the setup list.
+- [a197dae2c2d8] Show the mapped YouTube video in each setup page’s hero area.
+  - linked: [238cc6d67a8c] Acc/styles.css: Styles the setup hero video area.
+  - linked: [0df96dddd5b2] change this pic to the youtube video of that each setup
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+- [530fbde82abb] Keep the car photo as fallback when no video is mapped.
+  - linked: [4ae9c75cc97f] Acc/setup-photo-data.js: Car photo mappings.
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+  - linked: [b2cef80281ab] Acc/styles.css: Setup video fallback styling.
+- [1837f8f3596e] Corner bars should fill the card width.
+  - linked: [4d00a07e02eb] Corner bars should match the height of other value bars.
+- [4d00a07e02eb] Corner bars should match the height of other value bars.
+  - linked: [a8e416cbce5d] Corner value bars were squeezed out by arrow controls.
+  - linked: [aee9e92c7c5f] Acc/styles.css: Styles the setup-details interface and corner value bars.
+  - linked: [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
+- [56c5db49f912] Add removable filter chips for selected filters.
+  - linked: [a770e9f5c4c6] Implement removable filter chips after approval.
+  - linked: [56c7906d126c] Add a Favorites filter control.
+- [c030121a3f6c] Keep date and latest-view changes pending developer review.
+  - linked: [ad094a9abc8f] Await approval of date and latest-view changes.
+  - linked: [c2a427cfb351] Review date and view-count changes before starting the next task.
+  - linked: [98335d02abe5] Changes for item 8 require developer review before new work.
+- [9c4b144055b2] Prioritize automatic YouTube metadata updates.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+- [8ad01ac8476c] Add validation before publishing setup data.
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+  - linked: [8738581534ee] setup-data.js: Stores raw setup data.
+- [4c951c625b11] Exporting favorites was skipped.
+- [98335d02abe5] Changes for item 8 require developer review before new work.
+  - linked: [db09cd553444] Review the changes for item 8.
+  - linked: [a1d8d5fa46a6] Developer must review item 3.
+  - linked: [e60abde85bda] Developer review and confirmation.
+- [0622a9f3cc14] Remove “Recently added.”
+- [638bf7507efa] Show YouTube publish dates and view counts on every setup card.
+  - linked: [3e4f45aac4dd] YouTube metadata includes publication dates and view counts.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [c699914fdf80] Acc/setup-media-data.js: setup videos, dates, and view snapshots.
+- [178598fb11a2] Use “Newest first,” “Oldest first,” “Most viewed,” and “Fewest views.”
+- [e6cedab1ccb3] Use YouTube publication dates for YouTube-sourced clips.
+  - linked: [914e2efd08ad] 50 YouTube-linked clips have publication dates.
+  - linked: [b90d4b0bddc7] For YouTube clips, use the YouTube publication date.
+  - linked: [3e4f45aac4dd] YouTube metadata includes publication dates and view counts.
+- [2db7a041a6a3] Sort Recently added by actual YouTube publication date.
+  - linked: [b90d4b0bddc7] For YouTube clips, use the YouTube publication date.
+- [48a4c7aa3b72] Show publication dates on setup cards.
+  - linked: [87494227d99e] Setup cards are rendered from Acc/app.js.
+  - linked: [638bf7507efa] Show YouTube publish dates and view counts on every setup card.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+- [af279e8ba72d] Pause for developer review before starting the next idea.
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [a45f13179892] Developer prefers reviewing each completed idea before starting the next.
+- [60fc8cd82aa6] Proceed directly with item 8.
+- [b90d4b0bddc7] For YouTube clips, use the YouTube publication date.
+  - linked: [914e2efd08ad] 50 YouTube-linked clips have publication dates.
+  - linked: [e6cedab1ccb3] Use YouTube publication dates for YouTube-sourced clips.
+  - linked: [2db7a041a6a3] Sort Recently added by actual YouTube publication date.
+- [c813f0a28487] Show source-provided setup conditions and track temperature; use “ไม่ระบุ” when unavailable.
+- [6aeae86c45cb] Suggest similar setups when no exact result exists, showing the available item count.
+- [de72fa8a61eb] Feature 4 will show setups in a car-by-track matrix.
+  - linked: [d66a9b091c3e] Show car-track coverage clearly.
+  - linked: [375c246d2454] It helps users find setups by car, track, and session.
+  - linked: [8a5088d387c1] Project helps ACC players find setups by car and track.
+- [8c5b9592659b] Clicking a setup cell will filter the related list.
+  - linked: [100ce00c422e] Favorites can filter the setup list.
+  - linked: [e75313c70f3e] Acc/app.js: Existing filter and setup-list functionality.
+  - linked: [b1c99ba00ee5] Acc/setup-data.js: Setup-related data definitions.
+- [d8ca48a94e56] Implemented idea 3 before starting idea 4.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+  - linked: [a45f13179892] Developer prefers reviewing each completed idea before starting the next.
+- [396af2a3724f] Verify changes before continuing to the next item.
+  - linked: [db09cd553444] Review the changes for item 8.
+  - linked: [98335d02abe5] Changes for item 8 require developer review before new work.
+- [b29a937311e4] Search filters sync to the URL for shareable result links.
+  - linked: [074869bb66e5] Acc/app.js: Syncs search filters with the URL and handles link copying.
+- [251b14326e51] Added a Copy link button for sharing filtered searches.
+  - linked: [607e6cb19895] Acc/index.html: Contains search controls and the Copy link button.
+- [e276bab9e36a] Make “Compare setup types” visually prominent as a blue button.
+- [4b2ace7f4bad] Place the comparison button above “Setup Files”.
+  - linked: [c13efdd2bd79] Acc/styles.css: Setup page styling, including comparison button appearance.
+  - linked: [33890e7725bb] Acc/setup.js: Setup rendering and comparison behavior.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+- [0572e43170a5] Add setup-type comparison showing only differing values.
+- [6da728518580] Complete one feature, then pause for developer review and confirmation.
+  - linked: [e60abde85bda] Developer review and confirmation.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+  - linked: [128e7f7973b3] Await developer confirmation of item 3 before starting the next feature.
+- [ab3e1ff25ee8] Feature 1 was implemented successfully.
+- [7bb498f48105] Setup comparison was recommended as the next feature.
+  - linked: [33890e7725bb] Acc/setup.js: Setup rendering and comparison behavior.
+  - linked: [82dbe441f390] Setup UI includes comparison controls and setup files.
+  - linked: [46560ad21f55] Choose the next feature to implement.
+- [1771bce8952c] Move Favorites beside the result count.
+- [6fb51096a23c] Style Favorites as a small capsule button.
+- [4b2582b1d126] Keep the search row from wrapping.
+  - linked: [176525862865] Keep all four corner cards in one row.
+- [727eee32f3b8] Use a star button on each setup card.
+  - linked: [45ad601b2616] Acc/styles.css: Setup card, favorite button, and filter styling.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+  - linked: [6a24d5ea7177] D:\Breeze\Acc\app.js: Setup card rendering and interactions.
+- [56c7906d126c] Add a Favorites filter control.
+  - linked: [100ce00c422e] Favorites can filter the setup list.
+  - linked: [9fe33083fb99] The control label changed from “Save setup” to “Favorites.”
+  - linked: [56c5db49f912] Add removable filter chips for selected filters.
+- [f42d4c92d0ab] Store favorites locally per browser.
+  - linked: [5661780a782e] Favorites persist in the browser.
+  - linked: [cfd7a161d880] Favorites are stored locally in the browser and do not sync across computers.
+  - linked: [03a1f504663c] Verify favorites behavior in the browser.
+- [fd9721651442] Replace sample phone and email with a simple feedback form.
+  - linked: [4c2514417f65] Use a parent-approved project email or feedback form instead.
+- [3d144cb6b96d] Check the About section on a phone.
+- [98621e95a29c] Consider Favorites stored in the browser as the next feature.
+  - linked: [cfd7a161d880] Favorites are stored locally in the browser and do not sync across computers.
+  - linked: [5661780a782e] Favorites persist in the browser.
+  - linked: [03a1f504663c] Verify favorites behavior in the browser.
+- [af52e1a63e45] Keep the four-column layout while matching the site’s colors and style.
+  - linked: [640eda0a8ae5] Project includes an About section with a four-column layout.
+- [ee5ae889bae8] About styling uses a charcoal background, red headings and accents, and four compact columns.
+- [d42371ccb967] The layout reflows for smaller screens.
+  - linked: [42f2f3c27b57] Layout supports desktop and mobile screens.
+- [485b0416e88e] Contact details remain clearly marked as sample placeholders.
+  - linked: [c31ec6b4a215] Sample contact details may appear real to visitors.
+- [a83b2fcfa896] Use clearly fictional, non-contactable phone numbers and email addresses.
+  - linked: [775aec53ed73] Do not publish personal phone numbers or email addresses.
+- [775aec53ed73] Do not publish personal phone numbers or email addresses.
+  - linked: [a83b2fcfa896] Use clearly fictional, non-contactable phone numbers and email addresses.
+  - linked: [8db9595c06aa] Personal phone and email details are excluded from the website.
+- [4c2514417f65] Use a parent-approved project email or feedback form instead.
+  - linked: [fd9721651442] Replace sample phone and email with a simple feedback form.
+- [8db9595c06aa] Personal phone and email details are excluded from the website.
+  - linked: [775aec53ed73] Do not publish personal phone numbers or email addresses.
+- [44ec90879207] The About link points directly to the About section.
+- [cb09997249c0] Setup guidance and creator-credit notes are included.
+  - linked: [602086819134] Host setup files only with creator permission.
+  - linked: [d1d41a591f92] Notes appear after saving a setup.
+- [791c3c62b263] Use blue #1764ed for the badge circle and “ACC GT3” text.
+  - linked: [2c27b8f4a165] Hero badge “ACC GT3” text uses dark blue for readability on a light background.
+  - linked: [ffddeb9576f3] Change an circle an the text to blue
+  - linked: [0cc620799801] Project includes an ACC GT3 badge with a circular outline and text.
+- [2c27b8f4a165] Hero badge “ACC GT3” text uses dark blue for readability on a light background.
+  - linked: [791c3c62b263] Use blue #1764ed for the badge circle and “ACC GT3” text.
+  - linked: [0cc620799801] Project includes an ACC GT3 badge with a circular outline and text.
+- [030a4a4b83b9] Match all corner-value fields to a unified panel design.
+  - linked: [6c5579623f0e] Acc/styles.css: Styles the unified corner-value panels.
+  - linked: [4d00a07e02eb] Corner bars should match the height of other value bars.
+- [68946101ce1e] Use blue bars and decorative arrows for each field.
+- [493d6a7255bd] Match control-panel styling across all setup categories.
+  - linked: [c3a5e152ea2b] Acc/styles.css: Control-panel and setup-control styling.
+- [8ffd252eab63] Include Tyres, Electronics, Fuel & Strategy, Mechanical Grip, Dampers, and Aero.
+  - linked: [56b4521ee204] Setup categories are Tyres, Electronics, Fuel & Strategy, Mechanical Grip, Dampers, and Aero.
+  - linked: [9aec5913c67c] Setup Details uses Tyres, Electronics, and Fuel & Strategy categories.
+- [b38cde15a73a] Match Electronics styling to the existing cream-and-blue web theme.
+- [def8c72a1c10] Preserve value rows, arrows, and level indicators.
+- [26ca5530a9c6] Use rounded cards, blue level bars, and remove black borders and red bars.
+  - linked: [cb5d5f45a39c] Use black borders, layered outlines, centered headings, and red bars.
+- [f0972ad0082f] Match the Electronics section to the provided reference panel.
+- [4d251bf3aaca] Preserve existing setup data and interactions.
+  - linked: [a2457176bd5b] Preserve setup search, cards, and existing data below the hero.
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+- [cb5d5f45a39c] Use black borders, layered outlines, centered headings, and red bars.
+  - linked: [26ca5530a9c6] Use rounded cards, blue level bars, and remove black borders and red bars.
+- [e00433b7d304] Restored the original light Aren theme.
+  - linked: [61c1baee0e70] Restored the homepage’s previous theme.
+- [0442aea58c0a] Kept car images and three cards per row.
+  - linked: [736af6bf5b12] Setup list layout uses three cards per row.
+  - linked: [15635144c70e] Treat three-cards-per-row as unrelated to the detail-page loading issue.
+- [db30cf74bb77] Kept the Setup details changes, including removing Drivetrain.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [d04781a3dc63] Adopted the Moonlit Asteroid theme.
+  - linked: [d2e0da20b25e] Use a moonlit asteroid theme with gradient #000c40 to #607d8b.
+  - linked: [87094d831311] change all theme to moonlit asteroid #000c40 → #607d8b with gradient
+- [a5b48c09dfdb] Gradient runs from #000c40 to #607d8b.
+  - linked: [d2e0da20b25e] Use a moonlit asteroid theme with gradient #000c40 to #607d8b.
+  - linked: [87094d831311] change all theme to moonlit asteroid #000c40 → #607d8b with gradient
+- [04f5896bcaa4] Updated backgrounds, cards, panels, text, buttons, and accents.
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [2eeb9f08f72e] Use cream backgrounds, dark blue text, blue navigation, and matching blue buttons.
+- [151ada933b45] Remove Drivetrain content from the Mechanical Grip card.
+  - linked: [2d6803ffa589] Mechanical Grip
+- [c030b4ced5b8] Preserve all other setup-details sections.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [35b529765437] Acc/setup.html: Setup Details page structure.
+- [334308380d35] Debug setup-page script loading and data rendering.
+  - linked: [43b4d712d99d] Acc/index.html: Defines the setup page structure and script loading.
+  - linked: [d6b4d3310299] setup.js: Setup details page logic and rendering.
+  - linked: [ced6a03047f5] Acc/app.js: Setup data, rendering, favorites, and filtering logic.
+- [15635144c70e] Treat three-cards-per-row as unrelated to the detail-page loading issue.
+  - linked: [0442aea58c0a] Kept car images and three cards per row.
+  - linked: [736af6bf5b12] Setup list layout uses three cards per row.
+- [56418910431a] Verify scripts with direct HTTP requests and syntax checks.
+- [c0ee947a91b9] Change the setup-card layout to three columns on large screens.
+  - linked: [bdd09aa58b80] D:\Breeze\Acc\styles.css: Styles responsive GT3 setup-card layout.
+  - linked: [382b58e19880] GT3 setup cards use responsive layout: 3 per row on large screens, 2 on tablets, 1 on mobile.
+- [1ead6048af25] Match setup hero photos to each car model.
+  - linked: [a0de2753bf43] Setup uses real car photos as large hero images.
+  - linked: [6a0acb0de5d8] Correct car labels using the actual setup file car model.
+  - linked: [1e560033f57f] Show car images only when they match the vehicle model.
+- [24b4e79b5eb5] Keep photo credits and license details in the project.
+  - linked: [1fd15819414a] Project-specific details were not provided.
+- [e1fe07bb97f0] Accept close year or body-kit matches when exact models are unavailable.
+- [6f7f41c932e0] Show the car image at the top of Setup Details.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [d674a14265b4] Try high-resolution images first, then fall back automatically.
+- [f54fdeb2ce37] Categories should switch card content directly instead of scrolling.
+- [d0e3ab8d5e9b] Category controls should look and behave like tabs.
+  - linked: [94dc6458de03] Acc/setup.js: Setup controls and category ordering.
+  - linked: [fca891edcb95] D:/Breeze/Acc/styles.css: Styles category tabs and card transitions.
+- [b696b16df122] Load 1280px thumbnails first for sharper images.
+- [51500f42eab6] Fall back to sddefault or hqdefault when needed.
+- [13ae00cc13dc] Preserve existing content and layout.
+  - linked: [4d251bf3aaca] Preserve existing setup data and interactions.
+  - linked: [a2bdef7d8ed5] Preserve existing card navigation behavior.
+- [95999687a5f5] Reverted the recently started carousel work.
+- [61c1baee0e70] Restored the homepage’s previous theme.
+  - linked: [e00433b7d304] Restored the original light Aren theme.
+- [d1c8b7224d66] Removed the newly added GT3 side-profile SVG.
+  - linked: [4003f0e582a6] Use a locally created SVG GT3 side profile.
+  - linked: [a52daf3d8adf] Acc/assets/cars/gt3-side-profile.svg: Local GT3 side-profile car artwork.
+- [38c6c6d87984] Replace superbikes with an Assetto Corsa Competizione GT3 car.
+  - linked: [4b07945428f9] Assetto Corsa Competizione research is stored in the vault.
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+  - linked: [81317781ecd5] Demovault/wiki/sources/Assetto Corsa Competizione Official Game Pages.md: Official game sources.
+- [d2e0da20b25e] Use a moonlit asteroid theme with gradient #000c40 to #607d8b.
+  - linked: [87094d831311] change all theme to moonlit asteroid #000c40 → #607d8b with gradient
+  - linked: [d04781a3dc63] Adopted the Moonlit Asteroid theme.
+  - linked: [a5b48c09dfdb] Gradient runs from #000c40 to #607d8b.
+- [4003f0e582a6] Use a locally created SVG GT3 side profile.
+  - linked: [d1c8b7224d66] Removed the newly added GT3 side-profile SVG.
+  - linked: [a52daf3d8adf] Acc/assets/cars/gt3-side-profile.svg: Local GT3 side-profile car artwork.
+- [a2457176bd5b] Preserve setup search, cards, and existing data below the hero.
+  - linked: [6663e3d1b81b] Preserve existing filters and setup listings below the hero section.
+  - linked: [4d251bf3aaca] Preserve existing setup data and interactions.
+  - linked: [6f9998b19ef0] Acc/index.html: Setup cards and search/filter controls.
+- [1608326e0054] Keep the results section visible by default.
+  - linked: [16e1e9008274] Keep uncertainty visible in notes.
+- [4f4df568a7eb] Animate the setup heading and cards separately.
+  - linked: [87494227d99e] Setup cards are rendered from Acc/app.js.
+  - linked: [5cbe6f37c0d5] The app contains 50 setup cards.
+  - linked: [7c01bb29ca15] Setup cards summarize configurations.
+- [2ccefa3f8d16] Use YouTube hotlap videos matched by setup ID.
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+  - linked: [2330636b9fb3] Setup page embeds matching YouTube videos.
+  - linked: [864d0b823d26] Setup pages embed YouTube videos when opened with a valid setup ID.
+- [8a60ab1f441f] Use video thumbnails as card header images.
+  - linked: [c37243fc067b] Images come from hotlap video thumbnails.
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+  - linked: [fb3303a6a054] Video thumbnails remain used for existing cards.
+- [a2bdef7d8ed5] Preserve existing card navigation behavior.
+  - linked: [13ae00cc13dc] Preserve existing content and layout.
+  - linked: [4d251bf3aaca] Preserve existing setup data and interactions.
+- [96f351fac3f3] Document media attribution in ASSET-CREDITS.md.
+  - linked: [83dde7aa94f8] ASSET-CREDITS.md
+- [92721dce93c1] Use subtle, smooth animations instead of flashy effects.
+- [fe9f2eabc7e8] Reveal content on scroll and stagger card appearances.
+- [0d218276bd60] Add light hover feedback to buttons and setup categories.
+- [996bf26624fa] Use Aren.com-inspired styling across all pages.
+- [2eeb9f08f72e] Use cream backgrounds, dark blue text, blue navigation, and matching blue buttons.
+  - linked: [04f5896bcaa4] Updated backgrounds, cards, panels, text, buttons, and accents.
+  - linked: [e116864f7a6d] Site palette uses cream, dark teal, and blue.
+- [1e560033f57f] Show car images only when they match the vehicle model.
+  - linked: [1ead6048af25] Match setup hero photos to each car model.
+- [758f64f01a4f] Use Ferrari 296 GT3 and Lamborghini Huracán GT3 images from Wikimedia Commons.
+  - linked: [58efc10f946a] Wikimedia Commons provides licensed source images.
+- [6663e3d1b81b] Preserve existing filters and setup listings below the hero section.
+  - linked: [a2457176bd5b] Preserve setup search, cards, and existing data below the hero.
+  - linked: [2b6531fb63f9] Add a Setup Files section below Setup Details.
+  - linked: [4d251bf3aaca] Preserve existing setup data and interactions.
+- [b3af33e90acf] Record image licenses and attribution in a credits file.
+  - linked: [a5fe00c17cfc] Acc/ASSET-CREDITS.md: Image sources, licenses, and attribution.
+  - linked: [c41d5c1e5392] Acc/ASSET-CREDITS.md: Image sources, creators, and licenses.
+- [e59ac1d20f74] Hide Rod Length from the setup details view.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [35b529765437] Acc/setup.html: Setup Details page structure.
+- [18d2b1cdf461] Keep raw setup data unchanged in downloads.
+  - linked: [8738581534ee] setup-data.js: Stores raw setup data.
+  - linked: [fc683bb134d8] Keep original material unchanged in raw/.
+  - linked: [5057977d2abc] Setup filters and setup downloads must keep working.
+- [adfd056e4de3] Prioritize readable values that fit the layout.
+  - linked: [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
+- [df7209d9410d] Convert supported setup values to in-game units in Setup Details.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+  - linked: [fe0dcb59c49c] Some setup values are internal data, not direct in-game settings.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [7b156afa80a7] Keep downloaded JSON values unchanged.
+  - linked: [fc683bb134d8] Keep original material unchanged in raw/.
+  - linked: [bfa015ae4fa4] Keep the JSON setup download button.
+- [098482f6d18f] Use car-specific ACC data for conversions.
+  - linked: [dd331f4ae93c] Acc/setup-car-data.js: Car-specific ACC conversion data.
+  - linked: [a7423c46aa15] ACC setup files store some values as car-specific slider steps.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+- [4549f4b1fb52] Use a sticky black category bar with red active-state styling.
+- [69949b7d62d1] Category clicks scroll to matching sections and update the active category.
+- [e33cf230b4d8] Display FL, FR, RL, and RR wheel values in separate fields.
+  - linked: [05625f47a1b2] Wheel values use FL, FR, RL, and RR positions.
+  - linked: [1688b9050944] Project includes wheel-corner values: FL, FR, RL, and RR.
+- [bfa015ae4fa4] Keep the JSON setup download button.
+  - linked: [0130d396a392] Acc/setup.js: Generates and downloads setup JSON files.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+  - linked: [727eee32f3b8] Use a star button on each setup card.
+- [2b6531fb63f9] Add a Setup Files section below Setup Details.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [6663e3d1b81b] Preserve existing filters and setup listings below the hero section.
+- [eee4728e3dba] Show download buttons only for setup variants with data.
+  - linked: [147c1df71b94] Acc/styles.css: Styles the Setup Files section and download buttons.
+  - linked: [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+  - linked: [dbea1efadd34] Setup data supports Race, Qualifying, and Wet variants.
+- [0f4e98b9cbe9] Use temporary-file handling that keeps files available until downloads finish.
+- [92aa8d650a62] Show only Basic and Advanced setup values.
+  - linked: [113e9f4cc621] Acc/setup.js: Converts and displays setup values.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+  - linked: [c8cae325e69e] Show pure setup values without YouTube, Drive, iframe, or source links.
+- [0643aacc4a60] Hide car name and internal track metadata.
+  - linked: [f0a68398a265] the car name is not true and not have all car in gt3
+- [abdb3bd39629] Group setup values into clearer sections with less visual nesting.
+- [f3d7a7013a5a] Clicking a card opens its dedicated setup page.
+  - linked: [f0fd1b212694] Clicking elsewhere on a card opens setup details.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+  - linked: [1132635ed757] Clicking a car name opens or closes that car’s setup.
+- [2dfa0b371a71] Setup details default to Race.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [35b529765437] Acc/setup.html: Setup Details page structure.
+- [d526e6fa0a49] Qualifying and Wet views use page buttons.
+- [ba79fa7d2078] Cards no longer expand inline.
+  - linked: [c38bab1dcec5] Car setup cards can expand and collapse inline.
+  - linked: [18999c389886] Videos can play inline inside setup cards.
+- [1132635ed757] Clicking a car name opens or closes that car’s setup.
+  - linked: [f3d7a7013a5a] Clicking a card opens its dedicated setup page.
+  - linked: [f0fd1b212694] Clicking elsewhere on a card opens setup details.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+- [dd1ba2dc38f7] “Setup links” wording was changed to “setups.”
+  - linked: [a014521e06f2] Acc/app.js: Renders setup cards and navigation links.
+  - linked: [1e39c6e6f449] app.js: Main app navigation and setup links.
+  - linked: [8ce793043df4] Embed only YouTube links from setup data.
+- [2424106002b3] Setup data is shown without external URLs.
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+  - linked: [8738581534ee] setup-data.js: Stores raw setup data.
+- [fa3bac5eb94e] Remove the stale carName() call from app.js.
+  - linked: [17ef2d38a5de] app.js
+  - linked: [a780046e0177] The setup-loss fix remains in app.js.
+  - linked: [1e39c6e6f449] app.js: Main app navigation and setup links.
+- [fe44c1ecf4bc] Refresh the page, using Ctrl+F5 if needed.
+  - linked: [3d4d6ef1716c] Refresh the page with Ctrl+F5 to load the changes.
+  - linked: [e6282e1c56ef] Refresh the page with Ctrl+F5 to load updated thumbnails.
+  - linked: [44a1b95fba92] Recheck the page with Ctrl+F5 after changes.
+- [c8cae325e69e] Show pure setup values without YouTube, Drive, iframe, or source links.
+  - linked: [8ce793043df4] Embed only YouTube links from setup data.
+  - linked: [92aa8d650a62] Show only Basic and Advanced setup values.
+- [6a0acb0de5d8] Correct car labels using the actual setup file car model.
+  - linked: [1ead6048af25] Match setup hero photos to each car model.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+- [388136048243] Display Race, Qualifying, and Wet setup selectors.
+  - linked: [2d0014fb2ece] D:\Breeze\Acc\setup-data.js: Extracted Race, Qualifying, and Wet setup values.
+  - linked: [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+  - linked: [dbea1efadd34] Setup data supports Race, Qualifying, and Wet variants.
+- [7d9a591c0081] Remove the unused Safe filter and Sources button.
+- [2cd80d47bff6] Verify setup values before adding them; do not guess missing settings.
+  - linked: [c9bc33800466] Setup values are not transcribed into written settings lists.
+  - linked: [8368c73955bf] Verify the setup values and dropdown choices appear after refreshing.
+  - linked: [fe0dcb59c49c] Some setup values are internal data, not direct in-game settings.
+- [1e10fb7b9eca] Add a “Watch setup here” button.
+  - linked: [727eee32f3b8] Use a star button on each setup card.
+  - linked: [8e529456f1cb] Acc/setup.html: Setup page structure and button placement.
+  - linked: [2b6531fb63f9] Add a Setup Files section below Setup Details.
+- [181e695e97cc] Keep an “Open YouTube” link for the original video.
+  - linked: [3d94274324c3] Show a video thumbnail and “Watch on YouTube” link on player errors.
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+- [8ce793043df4] Embed only YouTube links from setup data.
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+  - linked: [eace2b5fb7a2] Existing setup data includes YouTube video mappings.
+- [e0834b5e240a] Use full official ACC names for Bentley and Nissan entries.
+- [7d9c747e239e] Show all 31 GT3 cars, including those without setup records.
+  - linked: [edd83248ea6c] It contains 49 GT3 setup records.
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+- [1296eb81410c] Exclude the Porsche 935 GT2 entry from GT3 results.
+- [b53e151d94ed] Keep setup and GT3 car counts separate.
+  - linked: [4a26a3c8f43a] Project is a GT3 car setup webpage.
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+- [da06ed53f9c4] Transfer only .html, .js, and .css files.
+  - linked: [2d6db0e7550e] tranfer .html .js .css to Acc folder in breeze code
+- [44652ec79025] Leave README and other files in the original folder.
+- [70025a76d687] Prioritize phone-friendly car and track filters.
+  - linked: [1c3b8b04fd72] C:/DemoVault/acc-setup-finder/styles.css: Phone-friendly visual styling.
+- [8f7d8958d89b] Show setup type, author, lap time, and source link.
+- [f2e63c11ea55] Use only verified records with clear car, track, and source data.
+  - linked: [c341621679e0] Setup data is grouped by car and track.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+- [e4b8f53d8288] Correct type detection requires populated icons.
+- [6edb336a22fd] Use frontend UI, API design, and security skills.
+  - linked: [ed7989a280e5] .agents/skills/api-and-interface-design/SKILL.md: API and interface design guidance.
+- [4071ccc98cd7] Download only skills and references needed for this website.
+- [f7efa78cb07d] Keep accessibility and security checklists locally.
+  - linked: [a6ffa000d114] Apply accessibility and security guidance.
+- [a606350cfbe4] Record research and changes in Demovault.
+  - linked: [c770b23f4af7] Project is a DemoVault research knowledge base.
+  - linked: [7ea33036b164] Developer uses agents for research and repository changes.
+- [1c4536fec3b5] Combine public setup sources into one searchable experience.
+  - linked: [6354d51437f7] Public setup sources include accsetups.com, Bump Draft Racing, and Racing-Setups.com.
+- [d66a9b091c3e] Show car-track coverage clearly.
+  - linked: [de72fa8a61eb] Feature 4 will show setups in a car-by-track matrix.
+  - linked: [8a2560d2240b] Cards show video thumbnails, car, track, and creator information.
+  - linked: [f3c97dffd379] Project includes car and track search.
+- [719fc7aecea3] Link back to setup creators.
+  - linked: [201356975809] Acc/app.js: setup rendering, sorting, and copied-link state.
+  - linked: [a73f6cde9bbf] no you watch and put in the web not put the link or url for me just the pure setup
+- [602086819134] Host setup files only with creator permission.
+  - linked: [460cf622fa8f] Setup links point to creator sources, not hosted files.
+  - linked: [cb09997249c0] Setup guidance and creator-credit notes are included.
+- [2aa45a8bc80b] Start with a small one-track MVP.
+  - linked: [225842f77d54] Build the one-track MVP.
+- [9b636d358e1a] Explain the reason behind every setup change.
+  - linked: [0df96dddd5b2] change this pic to the youtube video of that each setup
+- [f2fbec12092c] Apply trust rules to setup recommendations.
+- [87c6a76106a9] Save fetched webpages under raw/sources.
+  - linked: [a14e744cdbc3] Demovault/raw/sources/: Archived fetched webpages.
+- [3b0ca245d385] Update index.md, log.md, and hotcache.md after research.
+  - linked: [759656a59ed6] index.md
+  - linked: [8d2d92877c97] log.md
+  - linked: [8652255007db] hotcache.md
+- [c010331da40c] Keep separate analysis and source-note pages.
+  - linked: [62c8682f71cf] Keep raw source files untouched.
+- [c05b289785df] Leave files in Demovault/raw/ unchanged.
+  - linked: [fc683bb134d8] Keep original material unchanged in raw/.
+  - linked: [bccc158372f6] Demovault/raw/: Original source material.
+  - linked: [18d2b1cdf461] Keep raw setup data unchanged in downloads.
+- [61ef53acea28] Use the index and citations when navigating or adding knowledge.
+  - linked: [fbf3f2541e2b] Update the index and log when adding knowledge.
+  - linked: [957da04e0a9a] Demovault/index.md: Project knowledge index.
+- [16e1e9008274] Keep uncertainty visible in notes.
+  - linked: [0b470e925bac] Preserve uncertainty in notes.
+  - linked: [1608326e0054] Keep the results section visible by default.
+- [fbf3f2541e2b] Update the index and log when adding knowledge.
+  - linked: [61ef53acea28] Use the index and citations when navigating or adding knowledge.
+  - linked: [957da04e0a9a] Demovault/index.md: Project knowledge index.
+- [e43564193eb8] Use one agent for implementation changes.
+  - linked: [41a2fa8db02d] DeepSeek CLI (Harness) is the agent expected to make changes.
+- [fc683bb134d8] Keep original material unchanged in raw/.
+  - linked: [bccc158372f6] Demovault/raw/: Original source material.
+  - linked: [18d2b1cdf461] Keep raw setup data unchanged in downloads.
+  - linked: [62c8682f71cf] Keep raw source files untouched.
+- [fbdcc5e10c8a] Build linked notes in wiki/.
+  - linked: [61390c456fc3] Cite wiki notes and source files when answering.
+- [0b470e925bac] Preserve uncertainty in notes.
+  - linked: [16e1e9008274] Keep uncertainty visible in notes.
+- [f769b24185c3] Read the cache and index before answering vault questions.
+  - linked: [320e97ddd548] Read the cache before answering.
+  - linked: [52dfa3f7fd3e] Refresh the vault cache.
+  - linked: [1756081c7a7a] C:/DemoVault/Demovault/index.md: Updated vault index.
+- [1c4a15cc4561] Use the Caveman skill for concise replies.
+  - linked: [a1d9915c17f4] Download all folder read all folder and file and explain me with caveman skill
+- [320e97ddd548] Read the cache before answering.
+  - linked: [f769b24185c3] Read the cache and index before answering vault questions.
+- [62c8682f71cf] Keep raw source files untouched.
+  - linked: [fc683bb134d8] Keep original material unchanged in raw/.
+  - linked: [bccc158372f6] Demovault/raw/: Original source material.
+  - linked: [c010331da40c] Keep separate analysis and source-note pages.
+- [61390c456fc3] Cite wiki notes and source files when answering.
+  - linked: [fbdcc5e10c8a] Build linked notes in wiki/.
+  - linked: [ca8b3b3ef40b] Demovault/wiki/sources/Agent Skills for ACC Setup Finder.md: Skill source notes.
+
+## Open tasks
+
+- [8a80a9b1eb66] Provide the GitHub repository URL.
+  - linked: [0228e07e08bc] Ask for the GitHub repository URL before pushing.
+- [8c8db3fce0ce] Configure the remote, then commit and push acc.
+  - linked: [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
+  - linked: [70624ba376fa] Push only the acc folder.
+- [03099f890535] Deploy the site to Cloudflare Pages.
+  - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+  - linked: [e53f362f517f] Demovault/raw/sources/*.html: Saved source-site pages for research.
+  - linked: [7bd3e68342e6] The site includes home and setup pages.
+- [e8499830b822] Configure the custom domain and DNS as needed.
+  - linked: [57177631561a] Deploy Pages first, then configure the custom domain in Pages.
+  - linked: [3f7844f3abda] Intended custom domain is accsetupfinder.com.
+  - linked: [9dab5a41a135] The pages.dev URL works without custom DNS records.
+- [d9a62fc14dc4] Deploy the Pages project and confirm its pages.dev URL.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+  - linked: [200354131b79] Project deploys a Cloudflare Pages website.
+  - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+- [cc1b30902fa3] Connect accsetupfinder.com through Workers & Pages → Custom domains.
+  - linked: [3ff5d11bf46c] Connect accsetupfinder.com after deploying through Workers & Pages → Custom domains.
+  - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+- [ac5e26c05ea9] Verify Cloudflare nameservers and DNS activation.
+  - linked: [bd94c47a2818] Verify nameservers point to Cloudflare before using the custom domain.
+- [c88f3805b9e2] Decide whether to add account-based Favorites sync or backup/import.
+- [bd94c47a2818] Verify nameservers point to Cloudflare before using the custom domain.
+  - linked: [ac5e26c05ea9] Verify Cloudflare nameservers and DNS activation.
+  - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
+  - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+- [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+  - linked: [46401aa1b3b5] Cloudflare Pages deployment should use Acc, not the whole workspace.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+- [f5503c6a4d3e] Test setup.html with the provided query string.
+  - linked: [0664bb5ffb17] setup.html
+  - linked: [db190477520b] setup.html: Setup details page markup.
+- [6abac7140b58] Verify that the video works after hosting.
+- [39f025b0d2f5] Verify inline playback in Breeze Preview when referrer data is unavailable.
+- [c2a427cfb351] Review date and view-count changes before starting the next task.
+  - linked: [c030121a3f6c] Keep date and latest-view changes pending developer review.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+  - linked: [ad094a9abc8f] Await approval of date and latest-view changes.
+- [ad094a9abc8f] Await approval of date and latest-view changes.
+  - linked: [c030121a3f6c] Keep date and latest-view changes pending developer review.
+  - linked: [c2a427cfb351] Review date and view-count changes before starting the next task.
+- [a770e9f5c4c6] Implement removable filter chips after approval.
+  - linked: [56c5db49f912] Add removable filter chips for selected filters.
+- [e824d2c32361] Handle deleted, private, or unavailable YouTube videos clearly.
+- [8f5ca9a07495] Show active filters as removable badges.
+- [6a3b5b11f2c7] Collapse filters on mobile.
+- [72718c7f9f87] Make car and circuit names searchable links.
+  - linked: [6377a2a17f88] Search supports filtering by car and circuit.
+- [4bab6a4787d1] Persist setup comparisons in shareable URLs.
+- [e4b1570c6856] Add compact and detailed card display modes.
+- [da5ff49bff70] Show YouTube data status and last verification date.
+- [14c658378818] Add clear load-error messages with retry controls.
+- [3e455472c2ab] Review proposal item 8: clearly show which setup types, such as Wet or Qualifying, are unavailable.
+  - linked: [5a632303279a] Setup types include Race and Qualifying.
+- [db09cd553444] Review the changes for item 8.
+  - linked: [98335d02abe5] Changes for item 8 require developer review before new work.
+  - linked: [a1d8d5fa46a6] Developer must review item 3.
+  - linked: [396af2a3724f] Verify changes before continuing to the next item.
+- [6cc352a79b74] Consider adding installable web-app support as item 10.
+- [406a4581ae7b] Await developer confirmation before the next change.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [128e7f7973b3] Await developer confirmation of item 3 before starting the next feature.
+  - linked: [e60abde85bda] Developer review and confirmation.
+- [e60abde85bda] Developer review and confirmation.
+  - linked: [6da728518580] Complete one feature, then pause for developer review and confirmation.
+  - linked: [a1d8d5fa46a6] Developer must review item 3.
+  - linked: [fcec2e1e5241] Developer confirmation is needed before implementing idea 4.
+- [ec6ea1a97037] Chris must confirm item 3 before the next feature starts.
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+  - linked: [128e7f7973b3] Await developer confirmation of item 3 before starting the next feature.
+- [128e7f7973b3] Await developer confirmation of item 3 before starting the next feature.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [406a4581ae7b] Await developer confirmation before the next change.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+- [5133af4699db] Add setup dates before enabling “Newest” sorting.
+  - linked: [28795d4fbfb6] “Newest” sorting requires an added date field for each setup.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+- [a1d8d5fa46a6] Developer must review item 3.
+  - linked: [639a3b01bb53] Developer must review idea 2 and approve starting item 3.
+  - linked: [98335d02abe5] Changes for item 8 require developer review before new work.
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+- [c39bce905fb6] Feature 4 has not started.
+- [fcec2e1e5241] Developer confirmation is needed before implementing idea 4.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [e60abde85bda] Developer review and confirmation.
+  - linked: [406a4581ae7b] Await developer confirmation before the next change.
+- [639a3b01bb53] Developer must review idea 2 and approve starting item 3.
+  - linked: [a1d8d5fa46a6] Developer must review item 3.
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+- [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [128e7f7973b3] Await developer confirmation of item 3 before starting the next feature.
+  - linked: [406a4581ae7b] Await developer confirmation before the next change.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+- [9e1cb36b2552] Developer must review and confirm before the next idea.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+  - linked: [639a3b01bb53] Developer must review idea 2 and approve starting item 3.
+  - linked: [a1d8d5fa46a6] Developer must review item 3.
+- [3319b275b1e2] Continue remaining requested ideas after confirmation.
+- [46560ad21f55] Choose the next feature to implement.
+  - linked: [7bb498f48105] Setup comparison was recommended as the next feature.
+  - linked: [98621e95a29c] Consider Favorites stored in the browser as the next feature.
+- [03a1f504663c] Verify favorites behavior in the browser.
+  - linked: [5661780a782e] Favorites persist in the browser.
+  - linked: [f42d4c92d0ab] Store favorites locally per browser.
+  - linked: [98621e95a29c] Consider Favorites stored in the browser as the next feature.
+- [9f1195b4a054] Add an approved contact method to the site.
+  - linked: [967322466512] The site has an About section with contact details.
+- [a5498e7d848e] Identify why setup details remain on the loading screen.
+  - linked: [e643eabaa056] Setup details page can remain stuck on “Loading setup…”.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [a9b41241e7cd] Confirm setup data, photos, buttons, and values render after the fix.
+  - linked: [eee4728e3dba] Show download buttons only for setup variants with data.
+  - linked: [fe0dcb59c49c] Some setup values are internal data, not direct in-game settings.
+  - linked: [1379abe9e2ce] Electronics settings read values from existing setup data.
+- [44a1b95fba92] Recheck the page with Ctrl+F5 after changes.
+  - linked: [3d4d6ef1716c] Refresh the page with Ctrl+F5 to load the changes.
+  - linked: [fe44c1ecf4bc] Refresh the page, using Ctrl+F5 if needed.
+  - linked: [e6282e1c56ef] Refresh the page with Ctrl+F5 to load updated thumbnails.
+- [5840f9496642] None recorded.
+- [c80b6715f1d6] Refresh with Ctrl+F5 and verify the image display.
+  - linked: [fe44c1ecf4bc] Refresh the page, using Ctrl+F5 if needed.
+  - linked: [3d4d6ef1716c] Refresh the page with Ctrl+F5 to load the changes.
+- [e6282e1c56ef] Refresh the page with Ctrl+F5 to load updated thumbnails.
+  - linked: [3d4d6ef1716c] Refresh the page with Ctrl+F5 to load the changes.
+  - linked: [fe44c1ecf4bc] Refresh the page, using Ctrl+F5 if needed.
+  - linked: [44a1b95fba92] Recheck the page with Ctrl+F5 after changes.
+- [28ce6e34f3ec] Finish integrating the GT3 asset into the carousel.
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+  - linked: [2ec6c0ab2fd9] Acc/assets/cars/bentley-continental-gt3.jpg: Bentley Continental GT3 asset.
+- [a4c9e30d134e] Apply the new theme across the full page.
+  - linked: [1f7a2afdc3b7] D:\Breeze\Acc\styles.css: Shared page styling and theme.
+- [a1726bc40406] Verify animation, responsiveness, accessibility, and interactions.
+- [3d4d6ef1716c] Refresh the page with Ctrl+F5 to load the changes.
+  - linked: [e6282e1c56ef] Refresh the page with Ctrl+F5 to load updated thumbnails.
+  - linked: [fe44c1ecf4bc] Refresh the page, using Ctrl+F5 if needed.
+  - linked: [44a1b95fba92] Recheck the page with Ctrl+F5 after changes.
+- [e5cbb02b4ef4] Perform visual QA for homepage and setup-page animations.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [51ca106c460f] Acc/setup.html: Setup page structure.
+- [f62e89bb5479] Verify setup navigation underline positioning.
+  - linked: [a014521e06f2] Acc/app.js: Renders setup cards and navigation links.
+  - linked: [1e39c6e6f449] app.js: Main app navigation and setup links.
+- [e31cd5bf1d7d] Verify mobile layout and final CSS details.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [095f66d30021] Mobile-friendly layout matters.
+- [8368c73955bf] Verify the setup values and dropdown choices appear after refreshing.
+  - linked: [2cd80d47bff6] Verify setup values before adding them; do not guess missing settings.
+- [7dc454c72b21] Perform a final visual browser review of the updated setup cards.
+  - linked: [e5cbb02b4ef4] Perform visual QA for homepage and setup-page animations.
+- [c9bc33800466] Setup values are not transcribed into written settings lists.
+  - linked: [2cd80d47bff6] Verify setup values before adding them; do not guess missing settings.
+  - linked: [fe0dcb59c49c] Some setup values are internal data, not direct in-game settings.
+  - linked: [1379abe9e2ce] Electronics settings read values from existing setup data.
+- [8ef139df2df6] Run the site and perform browser-based validation.
+- [5260f8f1551e] Add live search or broader source coverage.
+- [e4908ec7398a] Consider backend support and setup-file uploads.
+- [b6aa7dc1ab60] Build the ACC Setup Finder website.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [9009542c240c] Project is called ACC Setup Finder.
+- [7cc437a646d2] Define and implement its API.
+- [a6ffa000d114] Apply accessibility and security guidance.
+  - linked: [55fcdba72e32] .agents/skills/security-and-hardening/SKILL.md: Security implementation guidance.
+  - linked: [f7efa78cb07d] Keep accessibility and security checklists locally.
+- [fd3f94b53d9e] Build the website.
+  - linked: [b6aa7dc1ab60] Build the ACC Setup Finder website.
+- [22f748f1fbfb] Define setup-source aggregation and search behavior.
+  - linked: [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
+  - linked: [33890e7725bb] Acc/setup.js: Setup rendering and comparison behavior.
+  - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
+- [221e4889efba] Validate the player need.
+- [225842f77d54] Build the one-track MVP.
+  - linked: [2aa45a8bc80b] Start with a small one-track MVP.
+- [066b2fb6ccfd] Monitor future ACC support and update schedule changes.
+- [52dfa3f7fd3e] Refresh the vault cache.
+  - linked: [f769b24185c3] Read the cache and index before answering vault questions.
+- [eac8ea52cc7f] Review OCR-derived content against original PDFs when needed.
+  - linked: [f911976dd5fa] OCR content may contain errors; verify against original PDFs.
+- [d0607bdea73e] Explain what each listed agent skill can do.
+  - linked: [a27e1bed18ad] Learn all this agent and explain me what each can do
+  - linked: [a1d9915c17f4] Download all folder read all folder and file and explain me with caveman skill
+- [322f3d45cebd] None identified.
+- [e17f9fd899fc] No specific task is currently pending.
+
+## Facts
+
+- [455df49cbd2d] Project folder is D:\Breeze.
+  - linked: [921673c9e801] Project folder is D:/Breeze.
+  - linked: [cf08afe4a124] Project folder is Breeze.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+- [50fe15753680] Not logged in · Please run /login
+- [921673c9e801] Project folder is D:/Breeze.
+  - linked: [455df49cbd2d] Project folder is D:\Breeze.
+  - linked: [cf08afe4a124] Project folder is Breeze.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+- [873597e9251f] Developer communicates in Thai.
+  - linked: [7e8f0470a93f] The developer communicates in Thai.
+  - linked: [359acb669dbe] Developer communicates requests in Thai.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+- [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+  - linked: [7af98dbc2e91] Project includes an ACC setup detail page.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+- [35f782302fd4] [Attached folder: C:/DemoVault]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [c84fcba591e7] Project repo is AccSetupFinder.
+- [af296ecaa3b3] Existing history was pushed to the remote master branch.
+- [f876ed491663] Unrelated .breezecode changes remain uncommitted.
+  - linked: [8b16aae23b6d] Preserve unrelated .breezecode changes.
+- [fcd2e16449b8] commit and push https://github.com/TowaPadoru/AccSetupFinder.git
+  - linked: [8c8db3fce0ce] Configure the remote, then commit and push acc.
+- [7d33a65e2d05] The project is a Git repository.
+- [116772f2d419] The acc folder is tracked in Git.
+  - linked: [ebb3f3c71fa2] The folder appears as Acc in Git paths.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [70624ba376fa] Push only the acc folder.
+- [ebb3f3c71fa2] The folder appears as Acc in Git paths.
+  - linked: [116772f2d419] The acc folder is tracked in Git.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [70624ba376fa] Push only the acc folder.
+- [fb37f1941926] No GitHub remote is configured.
+- [62427f6d1903] Acc/assets/cars/aston-v8-2019.jpg: Aston V8 car asset.
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+  - linked: [6c2f01508dfc] Acc/assets/cars/audi-r8-evo2.jpg: Audi R8 Evo2 car asset.
+- [6c2f01508dfc] Acc/assets/cars/audi-r8-evo2.jpg: Audi R8 Evo2 car asset.
+  - linked: [62427f6d1903] Acc/assets/cars/aston-v8-2019.jpg: Aston V8 car asset.
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+- [2ec6c0ab2fd9] Acc/assets/cars/bentley-continental-gt3.jpg: Bentley Continental GT3 asset.
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+  - linked: [28ce6e34f3ec] Finish integrating the GT3 asset into the carousel.
+- [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+  - linked: [62427f6d1903] Acc/assets/cars/aston-v8-2019.jpg: Aston V8 car asset.
+  - linked: [f0a68398a265] the car name is not true and not have all car in gt3
+- [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [328ade8f740d] Acc/assets/cars/ferrari-488-evo.jpg: Ferrari 488 Evo car asset.
+  - linked: [62427f6d1903] Acc/assets/cars/aston-v8-2019.jpg: Aston V8 car asset.
+- [328ade8f740d] Acc/assets/cars/ferrari-488-evo.jpg: Ferrari 488 Evo car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+  - linked: [62427f6d1903] Acc/assets/cars/aston-v8-2019.jpg: Aston V8 car asset.
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+- [a4a30a60fde1] Upload acc folder to github
+  - linked: [0dcd52cbdd2d] Upload only the Acc folder, not the whole workspace.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [70624ba376fa] Push only the acc folder.
+- [1fd15819414a] Project-specific details were not provided.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+  - linked: [60597a78a196] Project contains an ACC setup-details interface.
+- [eb94aa387449] Run git config --global user.email "amarith.c@gmail.com" git config --global user.name "Towa"
+  - linked: [6c79aa1847ad] git config --global user.email "amarith.c@gmail.com" git config --global user.name "TowaPadoru"
+- [6c79aa1847ad] git config --global user.email "amarith.c@gmail.com" git config --global user.name "TowaPadoru"
+  - linked: [eb94aa387449] Run git config --global user.email "amarith.c@gmail.com" git config --global user.name "Towa"
+- [6db52317f3f7] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\672c9045-f81f-4415-9ab5-900eb501b87c\image_20261128_203131.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [5b38c8ab5a88] Project is a static site located in D:\Breeze\Acc.
+  - linked: [be31c8b8e99e] Project is the ACC site in D:/Breeze/Acc.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+- [2d128b27de28] No build step is required.
+- [46401aa1b3b5] Cloudflare Pages deployment should use Acc, not the whole workspace.
+  - linked: [0dcd52cbdd2d] Upload only the Acc folder, not the whole workspace.
+  - linked: [0b8af44debd3] Deploy the Acc folder to Cloudflare Pages.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+- [a696fc6fb160] Acc/index.html: Main site page.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [b90caf13a597] Acc/setup.html: Setup page.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [06f54ddea698] Acc/assets/: Static site assets, including car images.
+  - linked: [79802cb95eb8] Car images are stored locally under Acc/assets/cars/.
+  - linked: [5b38c8ab5a88] Project is a static site located in D:\Breeze\Acc.
+  - linked: [120ae03b4520] Acc/assets/cars/: Downloaded car photographs.
+- [6f0f5e945a72] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\6677080e-18ec-473a-a7b8-406ccd16f61a\image_20261128_201729.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [2fe814eb8626] Please inspect the attached files/folders.
+- [200354131b79] Project deploys a Cloudflare Pages website.
+  - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
+  - linked: [b9ac942dce80] Project is the Aren website.
+  - linked: [d992955cc360] The project is a static website.
+- [3f7844f3abda] Intended custom domain is accsetupfinder.com.
+  - linked: [e8499830b822] Configure the custom domain and DNS as needed.
+  - linked: [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
+  - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+- [9dab5a41a135] The pages.dev URL works without custom DNS records.
+  - linked: [08e19973df04] Dns records
+  - linked: [7eae8d40dede] Without DNS records, Cloudflare is unable to activate your site. It’s best if you set up your DNS records now.
+  - linked: [e8499830b822] Configure the custom domain and DNS as needed.
+- [7eae8d40dede] Without DNS records, Cloudflare is unable to activate your site. It’s best if you set up your DNS records now.
+  - linked: [9dab5a41a135] The pages.dev URL works without custom DNS records.
+- [cfd7a161d880] Favorites are stored locally in the browser and do not sync across computers.
+  - linked: [f42d4c92d0ab] Store favorites locally per browser.
+  - linked: [98621e95a29c] Consider Favorites stored in the browser as the next feature.
+  - linked: [5661780a782e] Favorites persist in the browser.
+- [9a4d22e1e54e] The project uses Cloudflare Pages and may use accsetupfinder.com as a custom domain.
+  - linked: [5bff5544d555] Connect the custom domain through Cloudflare Pages Custom domains.
+  - linked: [200354131b79] Project deploys a Cloudflare Pages website.
+  - linked: [bd94c47a2818] Verify nameservers point to Cloudflare before using the custom domain.
+- [72b0f44359e5] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\847a4dc4-ca0d-46d1-9ef7-62f3749350fb\image_20261128_201258.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [08e19973df04] Dns records
+  - linked: [9dab5a41a135] The pages.dev URL works without custom DNS records.
+- [faabf9ffc374] ถ้าฉันกด Favorites แล้วเปลี่ยนคอมจะเห็นเหมือนเดิมไหม
+- [d992955cc360] The project is a static website.
+  - linked: [b9ac942dce80] Project is the Aren website.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [200354131b79] Project deploys a Cloudflare Pages website.
+- [8ebe7bda35b3] The developer wants to publish it for free.
+  - linked: [2331b115e78c] how can i publish this for free
+- [5d24ec87e337] Breeze Preview showed a YouTube embed error.
+- [e3be4e7a0324] D:\Breeze\Acc\index.html: Main site page.
+  - linked: [a696fc6fb160] Acc/index.html: Main site page.
+  - linked: [12e3a06ad359] Acc/index.html: Main page.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [09cbb338830e] D:\Breeze\Acc\setup.html: Setup page used to test video playback.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+  - linked: [8754d4a37b1e] Acc/setup.js: Creates and configures the setup-page video player.
+  - linked: [1c90232d5cf6] Acc/styles.css: Styles the video frame and setup-page layout.
+- [2331b115e78c] how can i publish this for free
+  - linked: [8ebe7bda35b3] The developer wants to publish it for free.
+- [7f05435628c6] Setup page embeds YouTube videos.
+  - linked: [2330636b9fb3] Setup page embeds matching YouTube videos.
+  - linked: [2ccefa3f8d16] Use YouTube hotlap videos matched by setup ID.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+- [c08b5e34163d] YouTube playback quality depends on viewing conditions.
+- [8754d4a37b1e] Acc/setup.js: Creates and configures the setup-page video player.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [1c90232d5cf6] Acc/styles.css: Styles the video frame and setup-page layout.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [0fd2aa7c4b0b] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\a6c6ea3a-8451-40d1-a8c1-323a27af5a51\image_20261128_195628.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [0c2326a79d7c] fix the video quality
+- [0c22f694e4fa] Acc contains a four-corner setup interface with FL, FR, RL, and RR controls.
+  - linked: [60597a78a196] Project contains an ACC setup-details interface.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [ddea2b964973] Project includes an Acc setup-details interface with FL, FR, RL, and RR corner value bars.
+- [a8e416cbce5d] Corner value bars were squeezed out by arrow controls.
+  - linked: [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
+  - linked: [4d00a07e02eb] Corner bars should match the height of other value bars.
+  - linked: [aa1fc01031ec] Acc/setup.js: Defines the corner-value controls and displayed wheel data.
+- [94dc62b8c4a3] Developer prefers terse, screenshot-driven fix requests.
+- [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [29ff15fc43aa] Acc/setup.js: Four-corner setup control behavior and values.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [28e9e6036705] Acc/setup.html: Setup interface markup.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+  - linked: [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+- [db7db65e6764] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\ba1bb2bf-b658-46f9-9750-fa2f021f979c\image_20261128_195304.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [513c2a59164c] fix this
+- [cf08afe4a124] Project folder is Breeze.
+  - linked: [455df49cbd2d] Project folder is D:\Breeze.
+  - linked: [921673c9e801] Project folder is D:/Breeze.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+- [2330636b9fb3] Setup page embeds matching YouTube videos.
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+  - linked: [2ccefa3f8d16] Use YouTube hotlap videos matched by setup ID.
+  - linked: [6f1e9fe4a062] Acc/setup.html: Setup page containing the embedded YouTube player.
+- [97323e954774] YouTube Error 153 occurs when embedded players lack a referrer.
+- [0398d6198dd3] Acc/setup.js: YouTube player initialization and fallback behavior.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [b2cef80281ab] Acc/styles.css: Setup video fallback styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [4a69e446816f] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\354c588a-045b-4499-be5b-35b74f4d3261\image_20261128_194920.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [5d7e06e0e3fc] i meant to fix this
+- [864d0b823d26] Setup pages embed YouTube videos when opened with a valid setup ID.
+  - linked: [8ce793043df4] Embed only YouTube links from setup data.
+  - linked: [2ccefa3f8d16] Use YouTube hotlap videos matched by setup ID.
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+- [2ca7fc8ae549] Breeze Preview can render project pages but cannot pass a setup ID to the preview screenshot.
+  - linked: [205772a963e5] Project is an ACC GT3 setup website in D:\Breeze\Acc.
+- [eb137093e713] Computer Use can open YouTube in a browser but does not add playback inside Breeze chat.
+- [6f1e9fe4a062] Acc/setup.html: Setup page containing the embedded YouTube player.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [5270b3b057c8] find a skill or anything to let me can see youtube video in Breeze
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+- [23034c81e8d2] The setup UI has a save/favorite control with a filled-star saved state.
+  - linked: [3a670c1ff09e] Acc/setup.js: Handles favorite selection and filled-star state.
+  - linked: [9fe33083fb99] The control label changed from “Save setup” to “Favorites.”
+- [b9ac0b002e1e] Acc/setup.html: Defines the setup page and favorite button label.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [3a670c1ff09e] Acc/setup.js: Handles favorite selection and filled-star state.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [5851a97a0046] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\810222a6-764b-413b-b531-db315679a48c\image_20261128_194632.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [c9e80da86276] change this word to Favorites
+- [a62a80ce8523] Project contains setup detail pages under Acc.
+  - linked: [60597a78a196] Project contains an ACC setup-details interface.
+  - linked: [7af98dbc2e91] Project includes an ACC setup detail page.
+  - linked: [3da640792954] Project is an ACC setup viewer.
+- [5ba5770aa963] Lexus RC F GT3 at Paul Ricard corresponds to setup 14477.
+  - linked: [1e90c6244c33] Acc is a GT3 setup catalog.
+  - linked: [edd83248ea6c] It contains 49 GT3 setup records.
+- [eace2b5fb7a2] Existing setup data includes YouTube video mappings.
+  - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [0df96dddd5b2] change this pic to the youtube video of that each setup
+  - linked: [8ce793043df4] Embed only YouTube links from setup data.
+- [dec69f427f67] Acc/setup.js: Selects and renders setup hero media.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [55b367bb1944] Acc/setup.html: Defines the setup hero markup.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [238cc6d67a8c] Acc/styles.css: Styles the setup hero video area.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [6d3adb2b6a63] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\9d9c1411-d0ba-467e-af4c-85c6856e14e0\image_20261128_194244.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [0df96dddd5b2] change this pic to the youtube video of that each setup
+  - linked: [8c887b07b9e3] Setup cards contain YouTube video URLs.
+  - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [eace2b5fb7a2] Existing setup data includes YouTube video mappings.
+- [ddea2b964973] Project includes an Acc setup-details interface with FL, FR, RL, and RR corner value bars.
+  - linked: [aee9e92c7c5f] Acc/styles.css: Styles the setup-details interface and corner value bars.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+- [359acb669dbe] Developer communicates requests in Thai.
+  - linked: [873597e9251f] Developer communicates in Thai.
+  - linked: [7e8f0470a93f] The developer communicates in Thai.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [1cf1f718eeb8] Visual consistency across value bars is important.
+- [aee9e92c7c5f] Acc/styles.css: Styles the setup-details interface and corner value bars.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [dab77dffd5e5] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\5b426a77-e6ef-4a3e-9db0-ad84a8ac9fc5\image_20261128_162346.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [6d919cc72f7d] ปรับ bar load ของ fl fr rl rr ให้เหมือนอันอื่นๆ
+- [939170476c3b] Project handles racing setup search, details, comparisons, favorites, videos, and downloads.
+  - linked: [a07ee7b7868f] Project displays racing-game setup data linked to YouTube videos.
+- [864a7e65263f] Developer prefers incremental UX improvement ideas.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+  - linked: [3d853c625fed] Developer prefers concise, scoped file operations.
+  - linked: [11b3c53acb3f] Developer prefers understanding each agent’s capabilities.
+- [5d7928b44fae] ขออัก 10
+- [b225e08500d1] Project UX focuses on making setups easier to find and read.
+  - linked: [8a5088d387c1] Project helps ACC players find setups by car and track.
+- [7c262a146e8d] Developer prefers improving user experience over adding data-maintenance work.
+- [a07ee7b7868f] Project displays racing-game setup data linked to YouTube videos.
+  - linked: [8ce793043df4] Embed only YouTube links from setup data.
+  - linked: [2ccefa3f8d16] Use YouTube hotlap videos matched by setup ID.
+  - linked: [7f05435628c6] Setup page embeds YouTube videos.
+- [5e6c793c5085] Developer values practical, user-focused frontend and data-management improvements.
+- [6377a2a17f88] Search supports filtering by car and circuit.
+  - linked: [b22d96b249d8] C:/DemoVault/acc-setup-finder/app.js: Search, filtering, and result rendering.
+  - linked: [f3c97dffd379] Project includes car and track search.
+  - linked: [72718c7f9f87] Make car and circuit names searchable links.
+- [5a632303279a] Setup types include Race and Qualifying.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+  - linked: [2d0014fb2ece] D:\Breeze\Acc\setup-data.js: Extracted Race, Qualifying, and Wet setup values.
+  - linked: [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+- [3e4f45aac4dd] YouTube metadata includes publication dates and view counts.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [638bf7507efa] Show YouTube publish dates and view counts on every setup card.
+  - linked: [914e2efd08ad] 50 YouTube-linked clips have publication dates.
+- [1f96de7fb68e] ข้ออีก 10 ที่มีประโยชน์จริงๆ ไม่ว่าจะเป็น frontend หรือ feature ต่างๆ
+- [16fe5f7ea85c] Project: ACC Setup Finder for finding and viewing Assetto Corsa Competizione setups.
+  - linked: [a7103c75b9b1] Project includes an Assetto Corsa Competizione setup browser under Acc.
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+  - linked: [faed71a656ac] ACC Setup Coach targets track-specific Assetto Corsa Competizione setups.
+- [3115243a0b53] Proposed features cover search, filtering, setup details, unit conversion, fuel tools, accessibility, and JSON handling.
+- [574124c56b64] No code changes have been made from the proposed feature list.
+  - linked: [eb77c14860a5] No code changes were made from the proposed ideas.
+- [8940d7510a0e] ข้อไอเดียเพิ่มอีก 30 และอธิบายอย่างละเอียด
+- [9009542c240c] Project is called ACC Setup Finder.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [88a154b4aa30] Project is an ACC setup finder with filters and setup listings.
+- [e3eaabe5b486] It helps users view saved setup information.
+- [7e8f0470a93f] The developer communicates in Thai.
+  - linked: [873597e9251f] Developer communicates in Thai.
+  - linked: [359acb669dbe] Developer communicates requests in Thai.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [e14613168fab] อธิบาย ข้อ 9 และ 10
+- [1e90c6244c33] Acc is a GT3 setup catalog.
+  - linked: [8e6bff4a83ae] Project is an ACC GT3 setup catalog and filter.
+  - linked: [205772a963e5] Project is an ACC GT3 setup website in D:\Breeze\Acc.
+  - linked: [3da640792954] Project is an ACC setup viewer.
+- [b276c91ccf38] YouTube view counts are snapshots dated 2026-11-28.
+  - linked: [3e4f45aac4dd] YouTube metadata includes publication dates and view counts.
+  - linked: [638bf7507efa] Show YouTube publish dates and view counts on every setup card.
+  - linked: [c699914fdf80] Acc/setup-media-data.js: setup videos, dates, and view snapshots.
+- [502d3ea5301b] Sorting choices persist in copied links.
+- [98f0004dc8e1] Acc/index.html: page structure and sorting controls.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [201356975809] Acc/app.js: setup rendering, sorting, and copied-link state.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [12411437d3cc] Acc/styles.css: catalog and metadata styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [c699914fdf80] Acc/setup-media-data.js: setup videos, dates, and view snapshots.
+  - linked: [27397f484c36] Acc/setup-media-data.js
+  - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+- [ea1b7a019caf] put day add to every GT3 setups and just let it have a view number delete Recently added and put in the PICK YOUR COMBINATION example Date New Old or select from view Most or Lowest use the word better than mine
+- [aca34f80c251] Project is in Acc/.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+- [914e2efd08ad] 50 YouTube-linked clips have publication dates.
+  - linked: [e6cedab1ccb3] Use YouTube publication dates for YouTube-sourced clips.
+  - linked: [b90d4b0bddc7] For YouTube clips, use the YouTube publication date.
+  - linked: [3e4f45aac4dd] YouTube metadata includes publication dates and view counts.
+- [26dc8454c541] Recently added displays the 3 newest setups.
+  - linked: [bf6dee12610d] The project has a task to show recently added setups on the homepage.
+- [75794736cc9a] Acc/index.html: Recently added section markup.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [5f842813f537] Acc/app.js: Recent setup selection and rendering.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [15fd90465501] Acc/styles.css: Recently added and card styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [27397f484c36] Acc/setup-media-data.js
+  - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [c699914fdf80] Acc/setup-media-data.js: setup videos, dates, and view snapshots.
+- [bf6dee12610d] The project has a task to show recently added setups on the homepage.
+  - linked: [26dc8454c541] Recently added displays the 3 newest setups.
+- [de71c9e6b213] Setup addition dates are required for correct “latest” ordering.
+- [8ed513173d5b] ข้ามไปทําข้อ 8 ถ้าวันที่หากเป็นคลิปที่นํามาจาก youtube ให้ยึดวันที่ youtube
+- [aa7e6a4540ce] อธิบายข้อ 6
+- [e872f352f1fa] Developer prefers explanations in Thai.
+  - linked: [323e60940600] Developer wants explanations before coding.
+  - linked: [873597e9251f] Developer communicates in Thai.
+  - linked: [7e8f0470a93f] The developer communicates in Thai.
+- [8e80994eb889] Item 5 covers sorting and grouping setups by car, track, and session type.
+  - linked: [375c246d2454] It helps users find setups by car, track, and session.
+  - linked: [de72fa8a61eb] Feature 4 will show setups in a car-by-track matrix.
+- [28795d4fbfb6] “Newest” sorting requires an added date field for each setup.
+  - linked: [5133af4699db] Add setup dates before enabling “Newest” sorting.
+- [00777de935e1] อธิบายข้อ 5 ให้ฟังหน่อย
+  - linked: [826aeee5d0a0] อธิบายข้อ 4 ให้ฟังหน่อย
+- [2875cfb45674] Project manages car and track setup data.
+  - linked: [c341621679e0] Setup data is grouped by car and track.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+- [826aeee5d0a0] อธิบายข้อ 4 ให้ฟังหน่อย
+  - linked: [00777de935e1] อธิบายข้อ 5 ให้ฟังหน่อย
+- [7af98dbc2e91] Project includes an ACC setup detail page.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+- [16551f566323] Setup notes are stored only in the current browser.
+  - linked: [25648655c04b] Acc/setup.js: Setup saving, mode-specific notes, and browser storage.
+  - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+  - linked: [d1d41a591f92] Notes appear after saving a setup.
+- [27fcd9799642] Notes are separated by Race, Qualifying, and Wet modes.
+  - linked: [7c8cdb637ea9] Race, Qualifying, and Wet modes are selected near the car title.
+  - linked: [266f6e8bb8f0] Snapshot includes 50 race, 11 qualifying, and 10 wet tags.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+- [d1d41a591f92] Notes appear after saving a setup.
+  - linked: [25648655c04b] Acc/setup.js: Setup saving, mode-specific notes, and browser storage.
+  - linked: [514c0e796a84] Acc/setup.html: Setup detail page and notes interface.
+  - linked: [16551f566323] Setup notes are stored only in the current browser.
+- [514c0e796a84] Acc/setup.html: Setup detail page and notes interface.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [25648655c04b] Acc/setup.js: Setup saving, mode-specific notes, and browser storage.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [6114e666067b] Acc/styles.css: Styling for setup notes and detail-page elements.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [38711d7e2d2c] Project is located at D:\Breeze.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [455df49cbd2d] Project folder is D:\Breeze.
+- [0f9a2f1bb459] The Acc folder contains the web app.
+  - linked: [ff3ab56264d0] Project is a web app in the D:\Breeze\Acc folder.
+  - linked: [42124522893a] Project folder includes an Acc web interface.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+- [a45f13179892] Developer prefers reviewing each completed idea before starting the next.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+  - linked: [af279e8ba72d] Pause for developer review before starting the next idea.
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+- [074869bb66e5] Acc/app.js: Syncs search filters with the URL and handles link copying.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [607e6cb19895] Acc/index.html: Contains search controls and the Copy link button.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [5ff72a1608c0] Acc/styles.css: Styles the updated search interface.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [82dbe441f390] Setup UI includes comparison controls and setup files.
+  - linked: [d8ef3237d99e] Acc/setup.html: Setup detail page structure and comparison controls.
+  - linked: [94dc6458de03] Acc/setup.js: Setup controls and category ordering.
+  - linked: [33890e7725bb] Acc/setup.js: Setup rendering and comparison behavior.
+- [8e529456f1cb] Acc/setup.html: Setup page structure and button placement.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [c13efdd2bd79] Acc/styles.css: Setup page styling, including comparison button appearance.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [ec85c80c85c6] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\04169046-a4fe-4f9c-b613-2f2e748bc025\image_20261128_153538.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [851b0f902c1c] ปุ่มไม่เด่นเลย แทบจะไม่รู้ว่ากดได้ และขยับเอาไว้ด้านบน setup files
+- [a7103c75b9b1] Project includes an Assetto Corsa Competizione setup browser under Acc.
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+  - linked: [16fe5f7ea85c] Project: ACC Setup Finder for finding and viewing Assetto Corsa Competizione setups.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+- [c341621679e0] Setup data is grouped by car and track.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+- [095f66d30021] Mobile-friendly layout matters.
+  - linked: [42f2f3c27b57] Layout supports desktop and mobile screens.
+  - linked: [e31cd5bf1d7d] Verify mobile layout and final CSS details.
+- [d8ef3237d99e] Acc/setup.html: Setup detail page structure and comparison controls.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [33890e7725bb] Acc/setup.js: Setup rendering and comparison behavior.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [fc18bc510990] Acc/styles.css: Setup page and responsive comparison styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [befaef6a980e] Acc/data.js: Setup dataset.
+  - linked: [1f2bfbba942e] Acc/data.js
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+- [b1c99ba00ee5] Acc/setup-data.js: Setup-related data definitions.
+  - linked: [87ae9bb91434] Acc/setup-data.js
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+- [28a498297235] do all except 9 ทําทีละอันเสร็จแล้วให้ฉันตรวจและConfirmก่อนไปอันต่อไป
+- [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [9009542c240c] Project is called ACC Setup Finder.
+  - linked: [88a154b4aa30] Project is an ACC setup finder with filters and setup listings.
+- [375c246d2454] It helps users find setups by car, track, and session.
+  - linked: [8a5088d387c1] Project helps ACC players find setups by car and track.
+  - linked: [8e80994eb889] Item 5 covers sorting and grouping setups by car, track, and session type.
+  - linked: [de72fa8a61eb] Feature 4 will show setups in a car-by-track matrix.
+- [237559590022] give me 10 idea to do next
+  - linked: [64016aa8de1b] i mean the idea to do next
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+- [42124522893a] Project folder includes an Acc web interface.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [ff3ab56264d0] Project is a web app in the D:\Breeze\Acc folder.
+- [dd18c34ef8ee] Developer prefers cleaner, less cluttered layouts.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [e8efab802fc2] Acc/index.html: Search, results, and Favorites markup.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [626996c44876] Acc/styles.css: Layout and visual styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [5a90123fe5f1] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\345c417d-c445-4f2b-a9c9-6b34c6d5dceb\image_20261128_152612.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [87494227d99e] Setup cards are rendered from Acc/app.js.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [5661780a782e] Favorites persist in the browser.
+  - linked: [03a1f504663c] Verify favorites behavior in the browser.
+  - linked: [f42d4c92d0ab] Store favorites locally per browser.
+  - linked: [98621e95a29c] Consider Favorites stored in the browser as the next feature.
+- [100ce00c422e] Favorites can filter the setup list.
+  - linked: [e75313c70f3e] Acc/app.js: Existing filter and setup-list functionality.
+  - linked: [8c5b9592659b] Clicking a setup cell will filter the related list.
+  - linked: [56c7906d126c] Add a Favorites filter control.
+- [ced6a03047f5] Acc/app.js: Setup data, rendering, favorites, and filtering logic.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [6f9998b19ef0] Acc/index.html: Setup cards and search/filter controls.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [45ad601b2616] Acc/styles.css: Setup card, favorite button, and filter styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [3e743b2d6041] lets do it
+- [f3c97dffd379] Project includes car and track search.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+  - linked: [8a5088d387c1] Project helps ACC players find setups by car and track.
+  - linked: [7669f711e8e3] Project includes a setup detail page for racing car configurations.
+- [97cb858669be] The About section uses columns.
+- [c31ec6b4a215] Sample contact details may appear real to visitors.
+  - linked: [485b0416e88e] Contact details remain clearly marked as sample placeholders.
+  - linked: [967322466512] The site has an About section with contact details.
+  - linked: [357ff69b8dc4] nah let my contact appear on section about
+- [64016aa8de1b] i mean the idea to do next
+  - linked: [237559590022] give me 10 idea to do next
+  - linked: [9e1cb36b2552] Developer must review and confirm before the next idea.
+  - linked: [03b5fda4d5d3] Await developer confirmation before starting the next idea.
+- [eb6d659b3b74] What do you think to do next
+- [640eda0a8ae5] Project includes an About section with a four-column layout.
+  - linked: [7cbcca7e85f2] Project includes an About section with demo contact details.
+  - linked: [098f50ac4cb3] Project has an About section.
+  - linked: [af52e1a63e45] Keep the four-column layout while matching the site’s colors and style.
+- [e116864f7a6d] Site palette uses cream, dark teal, and blue.
+  - linked: [2eeb9f08f72e] Use cream backgrounds, dark blue text, blue navigation, and matching blue buttons.
+- [7e56ee3fb596] /D:/Breeze/Acc/styles.css: Styles the About section and site appearance.
+  - linked: [1158b5755578] Acc/styles.css: Site styling, including responsive About-section styles.
+  - linked: [afc880165293] Acc/index.html: Site markup, including the About section.
+  - linked: [967322466512] The site has an About section with contact details.
+- [d5fe89185661] Change a color and style to look same with our website
+  - linked: [fa9527645931] change font color
+- [967322466512] The site has an About section with contact details.
+  - linked: [7cbcca7e85f2] Project includes an About section with demo contact details.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [afc880165293] Acc/index.html: Site markup, including the About section.
+- [afc880165293] Acc/index.html: Site markup, including the About section.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [1158b5755578] Acc/styles.css: Site styling, including responsive About-section styles.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [efb94b74134f] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\09aa6404-0ee0-405a-9fa7-142ecb147daa\image_20261128_151804.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [79f7bcb5d038] make a style like this
+- [7cbcca7e85f2] Project includes an About section with demo contact details.
+  - linked: [967322466512] The site has an About section with contact details.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+- [b00e3dd6d3fc] Acc/index.html: Main page containing the About section and demo contact information.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [c7787aa319a6] Ok งั้นใส่เลขและเบอร์โทร กับ email มั่วๆลงไป
+- [098f50ac4cb3] Project has an About section.
+  - linked: [7cbcca7e85f2] Project includes an About section with demo contact details.
+  - linked: [640eda0a8ae5] Project includes an About section with a four-column layout.
+- [437d62f1da90] The developer is a teen.
+- [357ff69b8dc4] nah let my contact appear on section about
+  - linked: [967322466512] The site has an About section with contact details.
+  - linked: [7cbcca7e85f2] Project includes an About section with demo contact details.
+  - linked: [c31ec6b4a215] Sample contact details may appear real to visitors.
+- [c6d0148600af] Um where my contact
+- [ff3ab56264d0] Project is a web app in the D:\Breeze\Acc folder.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+  - linked: [0f9a2f1bb459] The Acc folder contains the web app.
+- [b3704be3737b] The app has a home page with an About section and site footer.
+  - linked: [a696fc6fb160] Acc/index.html: Main site page.
+  - linked: [e3be4e7a0324] D:\Breeze\Acc\index.html: Main site page.
+  - linked: [833c2673af22] D:\Breeze\Acc\app.js: Home page behavior.
+- [b1c299e342b9] The developer prefers concise About content with useful project details.
+  - linked: [3d853c625fed] Developer prefers concise, scoped file operations.
+  - linked: [2282524d2e46] Developer prefers concise, separated detail pages.
+  - linked: [01b5665b9a26] Developer prefers concise, source-cited, instruction-following work.
+- [5c3377cce475] Acc/index.html: Main page markup, including the About section and navigation link.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [3ec13b24b5c7] Acc/styles.css: Styling for the About section and related page elements.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [856a1e26908b] in the about add Phone:0970387802 Email:amarith.c@gmail.com and other up to your opinion
+- [0cc620799801] Project includes an ACC GT3 badge with a circular outline and text.
+  - linked: [791c3c62b263] Use blue #1764ed for the badge circle and “ACC GT3” text.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+- [ebb3d8e82773] Acc/styles.css: Styles the ACC GT3 badge and site colors.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [e0c7fe7ce03b] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0674478f-1e93-449b-ae13-da32dc928aed\image_20261128_151050.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [ffddeb9576f3] Change an circle an the text to blue
+  - linked: [791c3c62b263] Use blue #1764ed for the badge circle and “ACC GT3” text.
+- [ec4612ae499d] Project UI is in the Acc folder.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+  - linked: [aca34f80c251] Project is in Acc/.
+- [b71759ef8b3e] Developer requests targeted visual styling changes.
+  - linked: [626996c44876] Acc/styles.css: Layout and visual styling.
+  - linked: [1c3b8b04fd72] C:/DemoVault/acc-setup-finder/styles.css: Phone-friendly visual styling.
+  - linked: [359acb669dbe] Developer communicates requests in Thai.
+- [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+- [9d60778260dc] Acc/styles.css: Main styling, including hero badge colors.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [a65634a2d2c1] Acc/index.html: Main page markup.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+- [9878f9337791] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\2f48956f-b26d-407b-9127-7731f6d31b78\image_20261128_150919.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [fa9527645931] change font color
+  - linked: [d5fe89185661] Change a color and style to look same with our website
+- [1688b9050944] Project includes wheel-corner values: FL, FR, RL, and RR.
+  - linked: [05625f47a1b2] Wheel values use FL, FR, RL, and RR positions.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+  - linked: [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
+- [6dc77cb2afd5] Wheel values retain their real data and position labels.
+  - linked: [05625f47a1b2] Wheel values use FL, FR, RL, and RR positions.
+- [aa1fc01031ec] Acc/setup.js: Defines the corner-value controls and displayed wheel data.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [6c5579623f0e] Acc/styles.css: Styles the unified corner-value panels.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+- [61dc797ae2f1] Four-corner values use FL/FR/RL/RR layout.
+  - linked: [29ff15fc43aa] Acc/setup.js: Four-corner setup control behavior and values.
+  - linked: [1688b9050944] Project includes wheel-corner values: FL, FR, RL, and RR.
+  - linked: [adfd056e4de3] Prioritize readable values that fit the layout.
+- [94dc6458de03] Acc/setup.js: Setup controls and category ordering.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [c3a5e152ea2b] Acc/styles.css: Control-panel and setup-control styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [0e505d3d77b4] make it with all Tyres
+- [3897b6bef9b0] Fuel & Strategy
+  - linked: [9aec5913c67c] Setup Details uses Tyres, Electronics, and Fuel & Strategy categories.
+- [2d6803ffa589] Mechanical Grip
+  - linked: [151ada933b45] Remove Drivetrain content from the Mechanical Grip card.
+- [aefac8041d68] Project is a web interface with Setup sections and an Electronics panel.
+  - linked: [ed9456749a25] D:/Breeze/Acc/styles.css: Styles the web interface, including the Electronics panel.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [60597a78a196] Project contains an ACC setup-details interface.
+- [ed9456749a25] D:/Breeze/Acc/styles.css: Styles the web interface, including the Electronics panel.
+  - linked: [aefac8041d68] Project is a web interface with Setup sections and an Electronics panel.
+  - linked: [5ff72a1608c0] Acc/styles.css: Styles the updated search interface.
+- [4bd91931709e] ปรับ style ให้เข้ากับ web
+- [be31c8b8e99e] Project is the ACC site in D:/Breeze/Acc.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [5b38c8ab5a88] Project is a static site located in D:\Breeze\Acc.
+- [1379abe9e2ce] Electronics settings read values from existing setup data.
+  - linked: [fe0dcb59c49c] Some setup values are internal data, not direct in-game settings.
+  - linked: [4d251bf3aaca] Preserve existing setup data and interactions.
+  - linked: [be2b39000527] D:/Breeze/Acc/setup.js: Stores setup data and renders settings.
+- [e3145afc9ade] Arrow graphics are decorative.
+- [be2b39000527] D:/Breeze/Acc/setup.js: Stores setup data and renders settings.
+  - linked: [8738581534ee] setup-data.js: Stores raw setup data.
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+- [b355d853d9fb] D:/Breeze/Acc/styles.css: Defines the ACC site and Electronics panel styling.
+  - linked: [c3a5e152ea2b] Acc/styles.css: Control-panel and setup-control styling.
+  - linked: [be31c8b8e99e] Project is the ACC site in D:/Breeze/Acc.
+- [a63d6fcc288f] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\072e4840-233c-4716-9f92-3f2bbac7fb68\image_20261128_030148.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [11ec8d0c7e65] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\6ebdece3-6191-40fd-b473-897cc54e6951\image_20261128_030153.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [9c874e875040] make it look likes this
+- [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+- [f802d426e1d7] CSS and JavaScript are kept in separate external files.
+- [bb196b66f954] The home and setup pages share the project’s visual design.
+  - linked: [7bd3e68342e6] The site includes home and setup pages.
+  - linked: [a62a80ce8523] Project contains setup detail pages under Acc.
+  - linked: [17c697561d55] The project has two HTML pages: the main page and Setup Details.
+- [1f7a2afdc3b7] D:\Breeze\Acc\styles.css: Shared page styling and theme.
+  - linked: [ce3663c13cbe] D:\Breeze\Acc\styles.css: Web page styling.
+  - linked: [baaa09be50d7] Acc/styles.css: Shared theme and layout styles.
+  - linked: [3ec13b24b5c7] Acc/styles.css: Styling for the About section and related page elements.
+- [833c2673af22] D:\Breeze\Acc\app.js: Home page behavior.
+  - linked: [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
+  - linked: [62dc698d11e9] D:\Breeze\Acc\index.html: Home page markup.
+  - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
+- [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
+  - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [62dc698d11e9] D:\Breeze\Acc\index.html: Home page markup.
+  - linked: [a65634a2d2c1] Acc/index.html: Main page markup.
+  - linked: [2f9512d5163d] D:/Breeze/Acc/index.html: Main page markup.
+  - linked: [4b3f77434841] D:/Breeze/Acc/setup.html: Setup page markup.
+- [d08abe493a0a] D:\Breeze\Acc\setup.html: Setup page markup.
+  - linked: [4b3f77434841] D:/Breeze/Acc/setup.html: Setup page markup.
+  - linked: [db190477520b] setup.html: Setup details page markup.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+- [4c5713d163db] เปลี่ยนกลับไป theme เดิม
+- [d7b1e8462dbd] split css js
+- [2af2735e65ae] Project files are under D:/Breeze/Acc.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+- [7bd3e68342e6] The site includes home and setup pages.
+  - linked: [bb196b66f954] The home and setup pages share the project’s visual design.
+  - linked: [82dbe441f390] Setup UI includes comparison controls and setup files.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+- [78e518d948de] D:/Breeze/Acc/styles.css: Site-wide theme and layout styles.
+  - linked: [baaa09be50d7] Acc/styles.css: Shared theme and layout styles.
+  - linked: [7e56ee3fb596] /D:/Breeze/Acc/styles.css: Styles the About section and site appearance.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [2f9512d5163d] D:/Breeze/Acc/index.html: Main page markup.
+  - linked: [a65634a2d2c1] Acc/index.html: Main page markup.
+  - linked: [12e3a06ad359] Acc/index.html: Main page.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [4b3f77434841] D:/Breeze/Acc/setup.html: Setup page markup.
+  - linked: [d08abe493a0a] D:\Breeze\Acc\setup.html: Setup page markup.
+  - linked: [db190477520b] setup.html: Setup details page markup.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+- [87094d831311] change all theme to moonlit asteroid #000c40 → #607d8b with gradient
+  - linked: [d2e0da20b25e] Use a moonlit asteroid theme with gradient #000c40 to #607d8b.
+  - linked: [d04781a3dc63] Adopted the Moonlit Asteroid theme.
+  - linked: [a5b48c09dfdb] Gradient runs from #000c40 to #607d8b.
+- [60597a78a196] Project contains an ACC setup-details interface.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+- [e16328580118] D:/Breeze/Acc/setup.js: Implements the setup-details interface.
+  - linked: [60597a78a196] Project contains an ACC setup-details interface.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [28e9e6036705] Acc/setup.html: Setup interface markup.
+- [d8bbbf7949a1] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\a94c35d9-16af-49b6-ace3-98c6c12cf857\image_20261128_025414.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [fb9993b51789] เอา Drivetrain ออก
+- [2bfe5695e47a] Project is a local car setup web app served at 127.0.0.1:2026.
+  - linked: [4a26a3c8f43a] Project is a GT3 car setup webpage.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+  - linked: [ff3ab56264d0] Project is a web app in the D:\Breeze\Acc folder.
+- [e643eabaa056] Setup details page can remain stuck on “Loading setup…”.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [a5498e7d848e] Identify why setup details remain on the loading screen.
+  - linked: [35b529765437] Acc/setup.html: Setup Details page structure.
+- [736af6bf5b12] Setup list layout uses three cards per row.
+  - linked: [0442aea58c0a] Kept car images and three cards per row.
+  - linked: [382b58e19880] GT3 setup cards use responsive layout: 3 per row on large screens, 2 on tablets, 1 on mobile.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [f8e3dbc6dfa7] Setup records use IDs such as accsetups-14476.
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+  - linked: [84701c9a6d0d] C:/DemoVault/acc-setup-finder/data.js: Local catalog of 50 setup records.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+- [4d7e57e8f447] Browser automation and Node.js checks are available for debugging.
+  - linked: [e13948d55dad] Node.js
+- [27a53ae0e593] data.js: Main application data, including setup references.
+  - linked: [62e3236b132e] data.js
+  - linked: [153c6eecc5a7] D:\Breeze\Acc\data.js: Application data.
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+- [8cbfe00e41d8] setup-data.js: Setup detail records.
+  - linked: [7dc71268c1a6] setup-data.js
+  - linked: [8738581534ee] setup-data.js: Stores raw setup data.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+- [7a90e8131650] setup-car-data.js: Car data used by setup details.
+  - linked: [c3980881079d] setup-car-data.js
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+  - linked: [c341621679e0] Setup data is grouped by car and track.
+- [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+  - linked: [a9e303fc525f] setup-photo-data.js
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+  - linked: [f67af0dd06a3] Acc/setup.js: Setup rendering and car-photo selection.
+- [db190477520b] setup.html: Setup details page markup.
+  - linked: [0664bb5ffb17] setup.html
+  - linked: [f5503c6a4d3e] Test setup.html with the provided query string.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [d6b4d3310299] setup.js: Setup details page logic and rendering.
+  - linked: [092cce7fd209] setup.js
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [35b529765437] Acc/setup.html: Setup Details page structure.
+- [1e39c6e6f449] app.js: Main app navigation and setup links.
+  - linked: [17ef2d38a5de] app.js
+  - linked: [fa3bac5eb94e] Remove the stale carName() call from app.js.
+  - linked: [a780046e0177] The setup-loss fix remains in app.js.
+- [aa25bd62bcdd] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\701c8425-f3ec-4466-8041-d92173c36430\image_20261128_024836.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [d5ea7c3cb8e6] what is this
+- [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [455df49cbd2d] Project folder is D:\Breeze.
+- [382b58e19880] GT3 setup cards use responsive layout: 3 per row on large screens, 2 on tablets, 1 on mobile.
+  - linked: [736af6bf5b12] Setup list layout uses three cards per row.
+  - linked: [bdd09aa58b80] D:\Breeze\Acc\styles.css: Styles responsive GT3 setup-card layout.
+  - linked: [0923a97b5f49] Layout must remain responsive from mobile to wide screens.
+- [bdd09aa58b80] D:\Breeze\Acc\styles.css: Styles responsive GT3 setup-card layout.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+  - linked: [1c90232d5cf6] Acc/styles.css: Styles the video frame and setup-page layout.
+  - linked: [382b58e19880] GT3 setup cards use responsive layout: 3 per row on large screens, 2 on tablets, 1 on mobile.
+- [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [455df49cbd2d] Project folder is D:\Breeze.
+- [a0de2753bf43] Setup uses real car photos as large hero images.
+  - linked: [1ead6048af25] Match setup hero photos to each car model.
+  - linked: [d6bee1dac909] Hero, car images, content, cards, buttons, and setup tabs use motion.
+- [fb3303a6a054] Video thumbnails remain used for existing cards.
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+  - linked: [8a2560d2240b] Cards show video thumbnails, car, track, and creator information.
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+- [d13b48491c00] Car photos cover 15 GT3 models.
+  - linked: [f0a68398a265] the car name is not true and not have all car in gt3
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+- [58efc10f946a] Wikimedia Commons provides licensed source images.
+  - linked: [758f64f01a4f] Use Ferrari 296 GT3 and Lamborghini Huracán GT3 images from Wikimedia Commons.
+- [51ca106c460f] Acc/setup.html: Setup page structure.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [f67af0dd06a3] Acc/setup.js: Setup rendering and car-photo selection.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [4ae9c75cc97f] Acc/setup-photo-data.js: Car photo mappings.
+  - linked: [450d5df1155f] Acc/setup-photo-data.js
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+  - linked: [f67af0dd06a3] Acc/setup.js: Setup rendering and car-photo selection.
+- [a20b93be06ac] Acc/styles.css: Setup hero-image styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [c41d5c1e5392] Acc/ASSET-CREDITS.md: Image sources, creators, and licenses.
+  - linked: [07efc78f4710] Acc/ASSET-CREDITS.md
+  - linked: [a5fe00c17cfc] Acc/ASSET-CREDITS.md: Image sources, licenses, and attribution.
+  - linked: [346e154e079d] Acc/ASSET-CREDITS.md: Asset and video attribution.
+- [120ae03b4520] Acc/assets/cars/: Downloaded car photographs.
+  - linked: [79802cb95eb8] Car images are stored locally under Acc/assets/cars/.
+  - linked: [06f54ddea698] Acc/assets/: Static site assets, including car images.
+- [d087f570bcaa] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\e5942738-4a33-4a84-9cda-a4470822b377\image_20261128_023007.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [94c18b2151eb] ปรับเป็นแถวละ 3
+- [deb421632e9c] เอารูปรถจริงๆมาใส่ไม่ใช่ปกคริป ใส่อันใหญ่ๆเลย
+- [01f4e7aab136] Project includes an ACC setup-details page.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [7af98dbc2e91] Project includes an ACC setup detail page.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+- [48fecd041714] Setup media is selected by car and track.
+  - linked: [398da9ffa029] Download files are generated from the currently selected car and track setup.
+  - linked: [c341621679e0] Setup data is grouped by car and track.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+- [c37243fc067b] Images come from hotlap video thumbnails.
+  - linked: [8a60ab1f441f] Use video thumbnails as card header images.
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+  - linked: [fb3303a6a054] Video thumbnails remain used for existing cards.
+- [35b529765437] Acc/setup.html: Setup Details page structure.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [b0e055c369a5] Acc/setup.js: Setup media selection and image fallback logic.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [f675b1589a84] หน้า Setup หารูปรถมาใส่ด้านบน
+- [9aec5913c67c] Setup Details uses Tyres, Electronics, and Fuel & Strategy categories.
+  - linked: [56b4521ee204] Setup categories are Tyres, Electronics, Fuel & Strategy, Mechanical Grip, Dampers, and Aero.
+  - linked: [8ffd252eab63] Include Tyres, Electronics, Fuel & Strategy, Mechanical Grip, Dampers, and Aero.
+  - linked: [3897b6bef9b0] Fuel & Strategy
+- [11eb98263ea1] Tyres combines Tyre Settings and Alignment in one card.
+- [7687f2b291f8] D:/Breeze/Acc/setup.js: Handles category selection and setup card rendering.
+  - linked: [5f842813f537] Acc/app.js: Recent setup selection and rendering.
+  - linked: [6a24d5ea7177] D:\Breeze\Acc\app.js: Setup card rendering and interactions.
+  - linked: [f67af0dd06a3] Acc/setup.js: Setup rendering and car-photo selection.
+- [fca891edcb95] D:/Breeze/Acc/styles.css: Styles category tabs and card transitions.
+  - linked: [d0e3ab8d5e9b] Category controls should look and behave like tabs.
+- [81caeac7023f] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\a6ba773a-4bb2-4545-807f-01bc9791b4d2\image_20261128_022247.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [66ffd0d24890] ไม่ใช่เลื่อนลงแต่กด tyres แล้วเป็นcard นึง electronics แล้วก็เปลี่ยน card
+- [e59f8e6e0f57] Video cards use YouTube thumbnails.
+  - linked: [fb3303a6a054] Video thumbnails remain used for existing cards.
+  - linked: [8c887b07b9e3] Setup cards contain YouTube video URLs.
+  - linked: [8a2560d2240b] Cards show video thumbnails, car, track, and creator information.
+- [1c1becee7c43] D:/Breeze/Acc/app.js: Thumbnail loading and fallback logic.
+  - linked: [b0e055c369a5] Acc/setup.js: Setup media selection and image fallback logic.
+- [fb8583d65eff] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\cc33c946-94f1-47d0-80ad-91aa4bafab52\image_20261128_022059.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [a780046e0177] The setup-loss fix remains in app.js.
+  - linked: [17ef2d38a5de] app.js
+  - linked: [fa3bac5eb94e] Remove the stale carName() call from app.js.
+  - linked: [1e39c6e6f449] app.js: Main app navigation and setup links.
+- [0b913307bccf] D:/Breeze/Acc/app.js: Contains the setup-loss fix.
+  - linked: [a780046e0177] The setup-loss fix remains in app.js.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+  - linked: [93852f6b7083] The sample contains 50 setup records.
+- [a9d7247e388f] D:/Breeze/Acc/index.html: Homepage markup and styling.
+  - linked: [662af48c4840] Acc/styles.css: Homepage styling and responsive layout.
+- [57d08c4d226e] ย้อนcode กลับไปตอนที่แก้ setup หาย
+  - linked: [bd6db1ecdcdf] setup หาย
+- [b934fdc30c5b] Project is an ACC Setup Finder hero carousel.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [9009542c240c] Project is called ACC Setup Finder.
+- [4a9fa8c12a5a] Carousel uses one WebGL canvas and vanilla JavaScript.
+- [935daa59f8d9] GT3 car changes are driven by one continuous progress value.
+- [0923a97b5f49] Layout must remain responsive from mobile to wide screens.
+  - linked: [42f2f3c27b57] Layout supports desktop and mobile screens.
+  - linked: [382b58e19880] GT3 setup cards use responsive layout: 3 per row on large screens, 2 on tablets, 1 on mobile.
+- [1a25dc7ba59e] Acc/index.html: Main page and hero carousel implementation.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [a52daf3d8adf] Acc/assets/cars/gt3-side-profile.svg: Local GT3 side-profile car artwork.
+  - linked: [4003f0e582a6] Use a locally created SVG GT3 side profile.
+  - linked: [d1c8b7224d66] Removed the newly added GT3 side-profile SVG.
+  - linked: [f0a68398a265] the car name is not true and not have all car in gt3
+- [60f0d0150532] # HalvenMotos — Superbike Paint Carousel Hero: exact recreation prompt
+- [351a7879ad44] Build a single-file, one-screen hero for a fictional superbike maker called **HalvenMotos**. A huge white word, **RIDE OUT**, stands behind one large, sharp motorcycle in exact side profile.
+- [58d00db8525b] Two smaller copies of the same bike in other paints peek in from the left and right edges, blurred and higher up. The whole page is painted in the colour of the bike in the centre: deep at the top, saturated behind the word, very pale at the floor.
+- [2961ed703f8e] Every 2 seconds, on an arrow click, or on a drag, the row slides one step: the next bike grows, drops to the ground line and sharpens, the old one shrinks, rises and blurs, and the room changes colour, all on one progress value. A translucent spec row sits along the bottom.
+- [9eace11b3c79] The word, dots, nav, arrows and spec row never move during a change.
+- [0265c9b92958] Use plain HTML, CSS and vanilla JavaScript, one WebGL canvas for the bikes, and the Web Animations API for the load-in. Use no libraries. Everything below is taken from the finished source; follow it value for value.
+- [2ec9d43e1290] Contents: 1 assets · 2 fonts · 3 page and colours · 4 stacking and markup · 5 responsive tiers and geometry · 6 word · 7 background and dots · 8 nav · 9 arrows · 10 spec row · 11 bike textures · 12 renderer · 13 carousel maths · 14 timing and easing · 15 autoplay · 16 arrows behaviour · 17 drag · 1…
+- [5285899d1aa4] ## 1. Assets
+- [bf3eb88d3bd9] There is exactly one image on the page: a 3840 × 2160 transparent PNG sheet holding the same motorcycle four times in a 2 × 2 grid, facing right, in four paints.
+- [665d16018db4] | Item | Exact value |
+- [9af68fa7f50f] | Source URL | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261122_131809_0c1477f1-f13a-4b07-84e4-6ad1f33c15c5.png |
+  - linked: [766dec29fc28] | Fallback | If the WebP URL fails to load, load the source PNG URL. |
+- [4756d86d376e] | URL to load (WebP, about 1.2 MB, keeps transparency) | https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261122_131809_0c1477f1-f13a-4b07-84e4-6ad1f33c15c5.png&w=3840&q=85 |
+  - linked: [766dec29fc28] | Fallback | If the WebP URL fails to load, load the source PNG URL. |
+- [766dec29fc28] | Fallback | If the WebP URL fails to load, load the source PNG URL. |
+  - linked: [4756d86d376e] | URL to load (WebP, about 1.2 MB, keeps transparency) | https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%
+  - linked: [9af68fa7f50f] | Source URL | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261122_131809_0c1477f1-f13a-4b
+- [3ac6e466d7ca] | Loading | A JavaScript Image with crossOrigin set to "anonymous" (both hosts send Access-Control-Allow-Origin: *), so it can be read on a canvas and uploaded to WebGL. |
+- [7fc5509bb04c] | Preconnect | https://images.higgs.ai, with crossorigin. |
+- [abef7fbbeba9] Bike bounds on the sheet, in 3840 × 2160 sheet pixels. If the decoded image has another width, multiply every number by decoded width ÷ 3840 when sampling.
+- [899085dd9e1f] | Slide | Paint name | Page colour | Left | Top | Right | Bottom |
+- [4515472d62fc] | 0 (first shown) | Magenta satin | #782956 | 92 | 122 | 1749 | 992 |
+- [19935953c0b9] | 1 | Deep sapphire | #033878 | 1972 | 121 | 3636 | 996 |
+- [2cd8fb4f9c48] | 2 | Cocoa copper | #593429 | 91 | 1113 | 1748 | 1992 |
+- [33c2eea3da1c] | 3 | Violet pearl | #5b44a7 | 1970 | 1111 | 3636 | 1991 |
+- [2453ec420c27] The generated sheet carries two small stray marks on each tank. They are painted out at load (method in section 11). Each mark is a line segment in sheet pixels with a half-width:
+- [924e302b2164] | Slide | Main mark: x0, y0 → x1, y1 | Half-width | Faint mark: x0, y0 → x1, y1 | Half-width |
+- [d3708df3843c] | 0 | 1041, 265.5 → 1120, 294.5 | 7.5 | 1053, 255 → 1109, 275.5 | 3.6 |
+- [5528eb6f90a3] | 1 | 2921, 266 → 3002, 294.5 | 7.5 | 2940, 257.5 → 2984, 275 | 3.6 |
+- [f90cf870ec93] | 2 | 1035, 1258.5 → 1118, 1288.5 | 7.5 | 1058, 1249.5 → 1114, 1271.5 | 3.6 |
+- [a5aabf3cd4d6] | 3 | 2921, 1260.5 → 3002, 1289 | 7.5 | 2939, 1252 → 2995, 1272.5 | 3.6 |
+- [0a1660027439] All icons are inline SVG (path data in sections 8, 9 and 10). There are no videos.
+- [49532b546adf] ## 2. Fonts
+- [6b70412fd656] | Family | File | Weights | Loading |
+- [c5e42d39b8eb] | Albert Sans (variable, latin subset) | https://fonts.gstatic.com/s/albertsans/v4/i7dOIFdwYjGaAMFtZd_QA1ZbYFc.woff2 | font-weight range 400 to 600 | One @font-face, format woff2, font-display swap. Preload it, or embed it as base64. |
+- [78572c4deb73] The Google Fonts stylesheet for the same family is https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..600&display
+- [b2cdadb605a8] Setup results were hidden because a tall animated group failed the viewport visibility check.
+  - linked: [2192577d31b4] Acc/app.js: Controls setup results visibility and animations.
+- [2192577d31b4] Acc/app.js: Controls setup results visibility and animations.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [9994f9b23690] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\a9887ede-ee85-4046-a6c0-43b8b7d8ad73\image_20261128_020615.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [bd6db1ecdcdf] setup หาย
+  - linked: [57d08c4d226e] ย้อนcode กลับไปตอนที่แก้ setup หาย
+- [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+  - linked: [a7103c75b9b1] Project includes an Assetto Corsa Competizione setup browser under Acc.
+  - linked: [16fe5f7ea85c] Project: ACC Setup Finder for finding and viewing Assetto Corsa Competizione setups.
+  - linked: [4b07945428f9] Assetto Corsa Competizione research is stored in the vault.
+- [5cbe6f37c0d5] The app contains 50 setup cards.
+  - linked: [87494227d99e] Setup cards are rendered from Acc/app.js.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+  - linked: [93852f6b7083] The sample contains 50 setup records.
+- [a6d95cce5ea4] Each setup has a matching hotlap video from ACC Setups.
+  - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [b2cef80281ab] Acc/styles.css: Setup video fallback styling.
+  - linked: [3da640792954] Project is an ACC setup viewer.
+- [8a2560d2240b] Cards show video thumbnails, car, track, and creator information.
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+  - linked: [d66a9b091c3e] Show car-track coverage clearly.
+  - linked: [fb3303a6a054] Video thumbnails remain used for existing cards.
+- [deb20452cd4c] Clicking Watch hotlap plays the video in the page.
+- [f0fd1b212694] Clicking elsewhere on a card opens setup details.
+  - linked: [f3d7a7013a5a] Clicking a card opens its dedicated setup page.
+  - linked: [1132635ed757] Clicking a car name opens or closes that car’s setup.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [fdc898e841e0] Acc/app.js: Card rendering, media display, and video interactions.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [0a444d51f3d2] Acc/index.html: App structure and media data loading.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [cb944a06cde9] Acc/styles.css: Card thumbnail and media layout styling.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [5b28f465854e] Acc/data.js: Setup entry data.
+  - linked: [1f2bfbba942e] Acc/data.js
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+- [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [27397f484c36] Acc/setup-media-data.js
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [c699914fdf80] Acc/setup-media-data.js: setup videos, dates, and view snapshots.
+- [346e154e079d] Acc/ASSET-CREDITS.md: Asset and video attribution.
+  - linked: [07efc78f4710] Acc/ASSET-CREDITS.md
+  - linked: [a5fe00c17cfc] Acc/ASSET-CREDITS.md: Image sources, licenses, and attribution.
+  - linked: [c41d5c1e5392] Acc/ASSET-CREDITS.md: Image sources, creators, and licenses.
+- [cd3c7b541e2b] หาวีดิโอมาใส่ และรูปภาพมาใส่ด้านบน card
+- [b9ac942dce80] Project is the Aren website.
+  - linked: [d992955cc360] The project is a static website.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [200354131b79] Project deploys a Cloudflare Pages website.
+- [802ff186d9ab] Motion supports prefers-reduced-motion.
+  - linked: [9d081e8fe414] D:/Breeze/Acc/styles.css: Motion, hover effects, and reduced-motion styles.
+- [d6bee1dac909] Hero, car images, content, cards, buttons, and setup tabs use motion.
+  - linked: [a0de2753bf43] Setup uses real car photos as large hero images.
+  - linked: [c38bab1dcec5] Car setup cards can expand and collapse inline.
+  - linked: [1ead6048af25] Match setup hero photos to each car model.
+- [1aa967540f99] D:/Breeze/Acc/app.js: Homepage animation behavior.
+  - linked: [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
+- [9b6596f9ce78] D:/Breeze/Acc/setup.js: Setup-page animation behavior.
+  - linked: [8d7d84340084] D:\Breeze\Acc\setup.js: Setup page behavior.
+  - linked: [b90caf13a597] Acc/setup.html: Setup page.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [9d081e8fe414] D:/Breeze/Acc/styles.css: Motion, hover effects, and reduced-motion styles.
+  - linked: [802ff186d9ab] Motion supports prefers-reduced-motion.
+- [5ce78fccc76d] ลองหา animation สวยๆมาใส่ในเว็บ
+- [17c697561d55] The project has two HTML pages: the main page and Setup Details.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+  - linked: [6b376713f8db] Acc/setup.html: Setup Details page.
+- [5057977d2abc] Setup filters and setup downloads must keep working.
+  - linked: [18d2b1cdf461] Keep raw setup data unchanged in downloads.
+  - linked: [0130d396a392] Acc/setup.js: Generates and downloads setup JSON files.
+- [12e3a06ad359] Acc/index.html: Main page.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [6b376713f8db] Acc/setup.html: Setup Details page.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [baaa09be50d7] Acc/styles.css: Shared theme and layout styles.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [d23dfaeb54f9] Acc/setup.js: Setup Details behavior, filtering, downloads, and vehicle imagery.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [232c964d3f07] https://www.aren.com/ ใช้ลิงค์เพื่อนี้นํา Web Style มาใช้งาน และแก้ไขหน้า html ทั้งหมดให้เป็น theme นี้
+- [88a154b4aa30] Project is an ACC setup finder with filters and setup listings.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [9009542c240c] Project is called ACC Setup Finder.
+- [78d8a25d4c9d] Homepage uses a light editorial style with motorsport imagery.
+- [79802cb95eb8] Car images are stored locally under Acc/assets/cars/.
+  - linked: [120ae03b4520] Acc/assets/cars/: Downloaded car photographs.
+  - linked: [06f54ddea698] Acc/assets/: Static site assets, including car images.
+- [7294c4f7f71a] Acc/index.html: Homepage structure and hero content.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [662af48c4840] Acc/styles.css: Homepage styling and responsive layout.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [e75313c70f3e] Acc/app.js: Existing filter and setup-list functionality.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [de121b482eac] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari hero image.
+  - linked: [702c15a54914] Acc/assets/cars/huracan-gt3.jpg: Lamborghini hero image.
+  - linked: [a20b93be06ac] Acc/styles.css: Setup hero-image styling.
+- [702c15a54914] Acc/assets/cars/huracan-gt3.jpg: Lamborghini hero image.
+  - linked: [de121b482eac] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari hero image.
+  - linked: [a20b93be06ac] Acc/styles.css: Setup hero-image styling.
+- [a5fe00c17cfc] Acc/ASSET-CREDITS.md: Image sources, licenses, and attribution.
+  - linked: [07efc78f4710] Acc/ASSET-CREDITS.md
+  - linked: [346e154e079d] Acc/ASSET-CREDITS.md: Asset and video attribution.
+  - linked: [c41d5c1e5392] Acc/ASSET-CREDITS.md: Image sources, creators, and licenses.
+- [74a45f965977] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\faa2afa6-2643-452d-ab96-3becef48fff0\image_20261128_013412.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [ca8ff2c9d8f7] อยากได้หน้าเว็บ Style แบบนี้ แล้วเอารูปรถมาใส่แทน
+- [2f99e44c7ff7] Project includes an ACC setup viewer.
+  - linked: [3da640792954] Project is an ACC setup viewer.
+  - linked: [cdb802cd3319] Project includes an ACC setup interface.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+- [fe0dcb59c49c] Some setup values are internal data, not direct in-game settings.
+  - linked: [1379abe9e2ce] Electronics settings read values from existing setup data.
+  - linked: [be2b39000527] D:/Breeze/Acc/setup.js: Stores setup data and renders settings.
+  - linked: [c9bc33800466] Setup values are not transcribed into written settings lists.
+- [237f64373198] Ride Height should use front/rear values.
+- [06f2c25f41df] Downloaded JSON must retain complete original data.
+- [3fcb7b954f36] Acc/setup.js: Renders setup details and formats Ride Height.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [09a2cf677a15] styles.css: Controls setup-row and value layout styling.
+  - linked: [bf4a55cbb06f] styles.css
+  - linked: [e3c5d6c79fde] Acc/styles.css: Layout and styling for setup controls and corner value bars.
+  - linked: [626996c44876] Acc/styles.css: Layout and visual styling.
+- [8738581534ee] setup-data.js: Stores raw setup data.
+  - linked: [7dc71268c1a6] setup-data.js
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+  - linked: [be2b39000527] D:/Breeze/Acc/setup.js: Stores setup data and renders settings.
+- [2d7e8a4886df] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\d55232a0-2ce7-496e-96d6-1523e8bafa7f\image_20261128_012453.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [6386b0686072] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\5e1c74fe-eda9-4432-80a0-7b0b44932b03\image_20261128_012458.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [a7423c46aa15] ACC setup files store some values as car-specific slider steps.
+  - linked: [dd331f4ae93c] Acc/setup-car-data.js: Car-specific ACC conversion data.
+  - linked: [098482f6d18f] Use car-specific ACC data for conversions.
+- [89f624e45d36] Camber remains displayed as clicks when no conversion formula exists.
+- [564f5213de52] Developer prefers formula verification over guessed conversions.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [113e9f4cc621] Acc/setup.js: Converts and displays setup values.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [227b4bd0ecdb] Acc/setup.html: Setup Details page and explanatory note.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [dd331f4ae93c] Acc/setup-car-data.js: Car-specific ACC conversion data.
+  - linked: [2c55e56c427f] Acc/setup-car-data.js
+  - linked: [098482f6d18f] Use car-specific ACC data for conversions.
+  - linked: [a7423c46aa15] ACC setup files store some values as car-specific slider steps.
+- [83be0974c9e5] บางค่าเป็นตัวแปรเอาไปใส่ในเกมอีกที เช่น WheelRate Fl1 แต่ปกติเลขเป็นแสน
+- [7669f711e8e3] Project includes a setup detail page for racing car configurations.
+  - linked: [7af98dbc2e91] Project includes an ACC setup detail page.
+  - linked: [e61472d25a53] Project includes an ACC setup details page.
+  - linked: [01f4e7aab136] Project includes an ACC setup-details page.
+- [56b4521ee204] Setup categories are Tyres, Electronics, Fuel & Strategy, Mechanical Grip, Dampers, and Aero.
+  - linked: [8ffd252eab63] Include Tyres, Electronics, Fuel & Strategy, Mechanical Grip, Dampers, and Aero.
+  - linked: [9aec5913c67c] Setup Details uses Tyres, Electronics, and Fuel & Strategy categories.
+- [7c8cdb637ea9] Race, Qualifying, and Wet modes are selected near the car title.
+  - linked: [27fcd9799642] Notes are separated by Race, Qualifying, and Wet modes.
+  - linked: [266f6e8bb8f0] Snapshot includes 50 race, 11 qualifying, and 10 wet tags.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+- [42f2f3c27b57] Layout supports desktop and mobile screens.
+  - linked: [0923a97b5f49] Layout must remain responsive from mobile to wide screens.
+  - linked: [d42371ccb967] The layout reflows for smaller screens.
+  - linked: [095f66d30021] Mobile-friendly layout matters.
+- [4601271dd41e] Acc/setup.html: Setup detail page structure and category navigation.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+- [44fdb69b7699] Acc/setup.js: Setup data rendering, navigation, scrolling, and mode behavior.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [2fe46f7e63d8] Acc/styles.css: Setup page layout, sticky bar, responsive styling, and visual states.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_011053.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [d5989458d886] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\eddf0626-ed53-45a1-b321-542f1f175119\image_20261128_
+- [d5989458d886] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\eddf0626-ed53-45a1-b321-542f1f175119\image_20261128_011149.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [e720b39647a8] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\5dc776f8-dea5-41ff-a8de-0ed6bf0146c2\image_20261128_011154.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [33c4c6b19a3a] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8905c0a6-ab39-4143-960d-332c90922602\image_20261128_011158.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [a53ff2d5fa91] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\1353b285-1cc6-447b-a8b0-e27996ee945d\image_20261128_011202.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [c7a36511da45] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\b0a6ba1b-d8bd-40c4-b0f7-3efe08e6b6fa\image_20261128_011207.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+- [0a4c98981ebe] make the setup detail page somekinds like this and make the bar on the top for choose
+  - linked: [514c0e796a84] Acc/setup.html: Setup detail page and notes interface.
+  - linked: [4601271dd41e] Acc/setup.html: Setup detail page structure and category navigation.
+  - linked: [d8ef3237d99e] Acc/setup.html: Setup detail page structure and comparison controls.
+- [dbea1efadd34] Setup data supports Race, Qualifying, and Wet variants.
+  - linked: [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+  - linked: [2d0014fb2ece] D:\Breeze\Acc\setup-data.js: Extracted Race, Qualifying, and Wet setup values.
+- [398da9ffa029] Download files are generated from the currently selected car and track setup.
+  - linked: [48fecd041714] Setup media is selected by car and track.
+  - linked: [c341621679e0] Setup data is grouped by car and track.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+- [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [4601271dd41e] Acc/setup.html: Setup detail page structure and category navigation.
+- [0130d396a392] Acc/setup.js: Generates and downloads setup JSON files.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+- [147c1df71b94] Acc/styles.css: Styles the Setup Files section and download buttons.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [872fd333db20] เอาไฟล์.json หรืออย่างอื่น มาแปะไว้ด้านล่าง หน้า SetupDetails
+- [05625f47a1b2] Wheel values use FL, FR, RL, and RR positions.
+  - linked: [e33cf230b4d8] Display FL, FR, RL, and RR wheel values in separate fields.
+  - linked: [1688b9050944] Project includes wheel-corner values: FL, FR, RL, and RR.
+  - linked: [6dc77cb2afd5] Wheel values retain their real data and position labels.
+- [c66bf218a7ac] Long decimal values are rounded for readability.
+- [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [0130d396a392] Acc/setup.js: Generates and downloads setup JSON files.
+- [f9669a732ba8] Acc/styles.css: Styles the setup details page and value groups.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_010344.png]
+  - linked: [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+  - linked: [d5989458d886] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\eddf0626-ed53-45a1-b321-542f1f175119\image_20261128_
+- [3ceb5d4c8bed] ปรับหน้านี้ให้สวย และลบรายละเอียดที่ผิดออก
+- [3da640792954] Project is an ACC setup viewer.
+  - linked: [2f99e44c7ff7] Project includes an ACC setup viewer.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+- [7c01bb29ca15] Setup cards summarize configurations.
+  - linked: [87494227d99e] Setup cards are rendered from Acc/app.js.
+  - linked: [5cbe6f37c0d5] The app contains 50 setup cards.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [2282524d2e46] Developer prefers concise, separated detail pages.
+  - linked: [3d853c625fed] Developer prefers concise, scoped file operations.
+  - linked: [01b5665b9a26] Developer prefers concise, source-cited, instruction-following work.
+  - linked: [b1c299e342b9] The developer prefers concise About content with useful project details.
+- [a014521e06f2] Acc/app.js: Renders setup cards and navigation links.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [68373dedcdb4] Acc/setup.html
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [4601271dd41e] Acc/setup.html: Setup detail page structure and category navigation.
+- [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [cd8cdbf017f9] Acc/setup.js
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+  - linked: [0130d396a392] Acc/setup.js: Generates and downloads setup JSON files.
+- [60dd12d1be33] Acc/styles.css: Styles cards and setup detail pages.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+- [619936f38383] คือให้กดตรง Card แล้วลิงค์ไปหาถัดไป แล้วขึ้นลายละเอียดไม่ใช่มายัดในหน้าเดียว
+- [4a26a3c8f43a] Project is a GT3 car setup webpage.
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [205772a963e5] Project is an ACC GT3 setup website in D:\Breeze\Acc.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+- [c38bab1dcec5] Car setup cards can expand and collapse inline.
+  - linked: [ba79fa7d2078] Cards no longer expand inline.
+  - linked: [4b7ec54c1a05] Acc/app.js: Handles car-card setup expansion and collapse.
+  - linked: [18999c389886] Videos can play inline inside setup cards.
+- [4a9c5e6d348d] JavaScript syntax check passes.
+  - linked: [2ce98c125092] JavaScript files passed syntax checks.
+- [4b7ec54c1a05] Acc/app.js: Handles car-card setup expansion and collapse.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [13562516fdd7] Acc/index.html: Defines the GT3 setups page structure and text.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [60dd12d1be33] Acc/styles.css: Styles cards and setup detail pages.
+- [58f6cc45e233] Setup counts and dropdowns stayed blank because startup crashed at runtime.
+- [2ce98c125092] JavaScript files passed syntax checks.
+  - linked: [4a9c5e6d348d] JavaScript syntax check passes.
+- [8ed3bb3db781] A leftover carName() call remained after YouTube links were removed.
+- [e710a9df9192] Acc/app.js: Initializes the app, filters, dropdowns, and setup display.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [43b4d712d99d] Acc/index.html: Defines the setup page structure and script loading.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+- [8a96f3d86f6c] Acc/data.js: Provides application data.
+  - linked: [1f2bfbba942e] Acc/data.js
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+- [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [87ae9bb91434] Acc/setup-data.js
+  - linked: [b1c99ba00ee5] Acc/setup-data.js: Setup-related data definitions.
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+- [c4d3174434b9] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\dbbfa6bb-7cc5-47a5-88c8-ca014a23350b\image_20261128_005528.png]
+  - linked: [9f2973ac2642] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\8f622d5b-bbbb-4496-b194-95f0fe1418df\image_20261128_
+  - linked: [3e1dd32ce285] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\0bedf8c8-18ec-492e-9f59-aa86b4490403\image_20261128_
+  - linked: [d5989458d886] [Attached image: C:\Users\COM\AppData\Local\Temp\breeze-attachments\eddf0626-ed53-45a1-b321-542f1f175119\image_20261128_
+- [5df784be7628] i cant see the setup
+- [205772a963e5] Project is an ACC GT3 setup website in D:\Breeze\Acc.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [8e6bff4a83ae] Project is an ACC GT3 setup catalog and filter.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+- [edd83248ea6c] It contains 49 GT3 setup records.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+  - linked: [93852f6b7083] The sample contains 50 setup records.
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+- [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+  - linked: [dbea1efadd34] Setup data supports Race, Qualifying, and Wet variants.
+  - linked: [266f6e8bb8f0] Snapshot includes 50 race, 11 qualifying, and 10 wet tags.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+- [670b6f9c6a1b] Some saved values are raw ACC slider positions, not menu units.
+- [173f14ef9bf4] D:\Breeze\Acc\index.html: Page structure, filters, and setup controls.
+  - linked: [51ca106c460f] Acc/setup.html: Setup page structure.
+  - linked: [d8ef3237d99e] Acc/setup.html: Setup detail page structure and comparison controls.
+  - linked: [35b529765437] Acc/setup.html: Setup Details page structure.
+- [6a24d5ea7177] D:\Breeze\Acc\app.js: Setup card rendering and interactions.
+  - linked: [fdc898e841e0] Acc/app.js: Card rendering, media display, and video interactions.
+  - linked: [7687f2b291f8] D:/Breeze/Acc/setup.js: Handles category selection and setup card rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+- [bc3b7d02b101] D:\Breeze\Acc\styles.css: Setup table and selector styling.
+  - linked: [a20b93be06ac] Acc/styles.css: Setup hero-image styling.
+  - linked: [c3a5e152ea2b] Acc/styles.css: Control-panel and setup-control styling.
+  - linked: [b2cef80281ab] Acc/styles.css: Setup video fallback styling.
+- [0ce312d0701f] D:\Breeze\Acc\data.js: GT3 roster and setup entry metadata.
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+- [2d0014fb2ece] D:\Breeze\Acc\setup-data.js: Extracted Race, Qualifying, and Wet setup values.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+  - linked: [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+  - linked: [dbea1efadd34] Setup data supports Race, Qualifying, and Wet variants.
+- [a73f6cde9bbf] no you watch and put in the web not put the link or url for me just the pure setup
+  - linked: [719fc7aecea3] Link back to setup creators.
+  - linked: [1e10fb7b9eca] Add a “Watch setup here” button.
+- [8c887b07b9e3] Setup cards contain YouTube video URLs.
+  - linked: [e59f8e6e0f57] Video cards use YouTube thumbnails.
+  - linked: [0df96dddd5b2] change this pic to the youtube video of that each setup
+  - linked: [eace2b5fb7a2] Existing setup data includes YouTube video mappings.
+- [18999c389886] Videos can play inline inside setup cards.
+  - linked: [c38bab1dcec5] Car setup cards can expand and collapse inline.
+  - linked: [87494227d99e] Setup cards are rendered from Acc/app.js.
+  - linked: [5cbe6f37c0d5] The app contains 50 setup cards.
+- [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [e710a9df9192] Acc/app.js: Initializes the app, filters, dropdowns, and setup display.
+- [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [7cc7c8a1493d] Acc/styles.css
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+  - linked: [60dd12d1be33] Acc/styles.css: Styles cards and setup detail pages.
+- [076b2d2ffe28] Acc/index.html: Main page structure.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [43b4d712d99d] Acc/index.html: Defines the setup page structure and script loading.
+- [698ad4d1ddb7] Can you read the youtube file and make me see the setup in web when i click in
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [0df96dddd5b2] change this pic to the youtube video of that each setup
+  - linked: [8ce793043df4] Embed only YouTube links from setup data.
+- [8e6bff4a83ae] Project is an ACC GT3 setup catalog and filter.
+  - linked: [1e90c6244c33] Acc is a GT3 setup catalog.
+  - linked: [205772a963e5] Project is an ACC GT3 setup website in D:\Breeze\Acc.
+  - linked: [3da640792954] Project is an ACC setup viewer.
+- [8bfb87a41bf1] Stored car names had HTML escaping and incomplete model names.
+- [93852f6b7083] The sample contains 50 setup records.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+  - linked: [edd83248ea6c] It contains 49 GT3 setup records.
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+- [d7285597b6be] The official GT3 roster contains 31 cars.
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [edd83248ea6c] It contains 49 GT3 setup records.
+  - linked: [0ce312d0701f] D:\Breeze\Acc\data.js: GT3 roster and setup entry metadata.
+- [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [1f2bfbba942e] Acc/data.js
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+- [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [0d28e66b18e9] Acc/app.js
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+  - linked: [e710a9df9192] Acc/app.js: Initializes the app, filters, dropdowns, and setup display.
+- [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [0d6f7ea0c569] Acc/index.html
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+  - linked: [43b4d712d99d] Acc/index.html: Defines the setup page structure and script loading.
+- [a440b5306955] the car name is not true bentler and nissan
+  - linked: [f0a68398a265] the car name is not true and not have all car in gt3
+- [f0a68398a265] the car name is not true and not have all car in gt3
+  - linked: [a440b5306955] the car name is not true bentler and nissan
+  - linked: [2fcb264a6d03] Acc/assets/cars/bmw-m4-gt3.jpg: BMW M4 GT3 car asset.
+  - linked: [6ba2809e9def] Acc/assets/cars/ferrari-296-gt3.jpg: Ferrari 296 GT3 car asset.
+- [36952431da9e] D:\Breeze\Acc was empty before the transfer.
+  - linked: [5e9b00d134c0] Project is in D:/Breeze/Acc.
+  - linked: [0f687048b442] The project is in D:\Breeze\Acc.
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+- [3d853c625fed] Developer prefers concise, scoped file operations.
+  - linked: [2282524d2e46] Developer prefers concise, separated detail pages.
+  - linked: [01b5665b9a26] Developer prefers concise, source-cited, instruction-following work.
+  - linked: [b1c299e342b9] The developer prefers concise About content with useful project details.
+- [3002bf84076d] D:\Breeze\Acc\index.html: Main web page.
+  - linked: [12e3a06ad359] Acc/index.html: Main page.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+  - linked: [a65634a2d2c1] Acc/index.html: Main page markup.
+- [bedb9ff41d6b] D:\Breeze\Acc\app.js: Application logic.
+- [153c6eecc5a7] D:\Breeze\Acc\data.js: Application data.
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+  - linked: [27a53ae0e593] data.js: Main application data, including setup references.
+- [ce3663c13cbe] D:\Breeze\Acc\styles.css: Web page styling.
+  - linked: [3002bf84076d] D:\Breeze\Acc\index.html: Main web page.
+  - linked: [1f7a2afdc3b7] D:\Breeze\Acc\styles.css: Shared page styling and theme.
+  - linked: [3ec13b24b5c7] Acc/styles.css: Styling for the About section and related page elements.
+- [2d6db0e7550e] tranfer .html .js .css to Acc folder in breeze code
+  - linked: [d487b20fb879] Project folder is D:/Breeze/Acc.
+  - linked: [ac5f7eaec54f] Project folder is D:\Breeze\Acc.
+  - linked: [ff3ab56264d0] Project is a web app in the D:\Breeze\Acc folder.
+- [6393dafe0cb4] Prototype is a local static ACC setup finder.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [b6aa7dc1ab60] Build the ACC Setup Finder website.
+- [ec103b5ade4c] Snapshot contains 50 setup records.
+  - linked: [93852f6b7083] The sample contains 50 setup records.
+  - linked: [edd83248ea6c] It contains 49 GT3 setup records.
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+- [266f6e8bb8f0] Snapshot includes 50 race, 11 qualifying, and 10 wet tags.
+  - linked: [7880afdf2b19] Setup data includes 49 Race, 49 Qualifying, and 10 Wet variants.
+  - linked: [388136048243] Display Race, Qualifying, and Wet setup selectors.
+  - linked: [2d0014fb2ece] D:\Breeze\Acc\setup-data.js: Extracted Race, Qualifying, and Wet setup values.
+- [460cf622fa8f] Setup links point to creator sources, not hosted files.
+  - linked: [d7e42594a7e2] Existing sources provide filtering, sharing, downloads, or creator links.
+  - linked: [602086819134] Host setup files only with creator permission.
+  - linked: [dd1ba2dc38f7] “Setup links” wording was changed to “setups.”
+- [b8307942d4fd] Catalog coverage is partial and based on a saved snapshot.
+  - linked: [2982bdce0cfd] C:/DemoVault/Demovault/raw/sources/acc-setup-directory-accsetups.html: Saved source snapshot used for records.
+- [072f3f8ef0b3] No backend, uploads, live search, or tests exist yet.
+- [323e60940600] Developer wants explanations before coding.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [61c837535511] C:/DemoVault/acc-setup-finder/README.md: Prototype documentation and limitations.
+- [674a73e40fda] C:/DemoVault/acc-setup-finder/index.html: Main page structure and search controls.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+  - linked: [98f0004dc8e1] Acc/index.html: page structure and sorting controls.
+  - linked: [173f14ef9bf4] D:\Breeze\Acc\index.html: Page structure, filters, and setup controls.
+- [1c3b8b04fd72] C:/DemoVault/acc-setup-finder/styles.css: Phone-friendly visual styling.
+  - linked: [626996c44876] Acc/styles.css: Layout and visual styling.
+  - linked: [70025a76d687] Prioritize phone-friendly car and track filters.
+  - linked: [b71759ef8b3e] Developer requests targeted visual styling changes.
+- [b22d96b249d8] C:/DemoVault/acc-setup-finder/app.js: Search, filtering, and result rendering.
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [6377a2a17f88] Search supports filtering by car and circuit.
+  - linked: [ced6a03047f5] Acc/app.js: Setup data, rendering, favorites, and filtering logic.
+- [84701c9a6d0d] C:/DemoVault/acc-setup-finder/data.js: Local catalog of 50 setup records.
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+  - linked: [1e90c6244c33] Acc is a GT3 setup catalog.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+- [2982bdce0cfd] C:/DemoVault/Demovault/raw/sources/acc-setup-directory-accsetups.html: Saved source snapshot used for records.
+  - linked: [ec103b5ade4c] Snapshot contains 50 setup records.
+  - linked: [e53f362f517f] Demovault/raw/sources/*.html: Saved source-site pages for research.
+  - linked: [b8307942d4fd] Catalog coverage is partial and based on a saved snapshot.
+- [c6c6129db4d9] C:/DemoVault/Demovault/hotcache.md: Updated project notes.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+- [1756081c7a7a] C:/DemoVault/Demovault/index.md: Updated vault index.
+  - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+  - linked: [31e80d188b3d] C:/DemoVault/Demovault/index.md: Vault navigation and topic index.
+  - linked: [f769b24185c3] Read the cache and index before answering vault questions.
+- [dc5c076a6e83] C:/DemoVault/Demovault/log.md: Development activity log.
+  - linked: [14144b504456] Demovault/log.md: Activity and research log.
+  - linked: [31db2ee21bf2] Demovault/log.md: Research activity log.
+  - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
+- [ce67884de154] start coding the web explain me before doing everytime
+- [dd091047d28c] Project is an ACC Setup Finder website.
+  - linked: [6306722a075d] Project is an ACC Setup Finder.
+  - linked: [b6aa7dc1ab60] Build the ACC Setup Finder website.
+  - linked: [9009542c240c] Project is called ACC Setup Finder.
+- [93f10094b576] The workspace had no website code yet.
+- [096e2ff8ccdc] Skills came from Addy Osmani’s agent-skills repository.
+- [09151122b4fd] Installed skills were hash-verified against upstream.
+- [a07358e5e290] .agents/skills/frontend-ui-engineering/SKILL.md: Frontend implementation guidance.
+  - linked: [22a0f4f73762] .agents/skills/frontend-ui-engineering/SKILL.md
+  - linked: [55fcdba72e32] .agents/skills/security-and-hardening/SKILL.md: Security implementation guidance.
+- [ed7989a280e5] .agents/skills/api-and-interface-design/SKILL.md: API and interface design guidance.
+  - linked: [4569511e94d2] .agents/skills/api-and-interface-design/SKILL.md
+  - linked: [6edb336a22fd] Use frontend UI, API design, and security skills.
+- [55fcdba72e32] .agents/skills/security-and-hardening/SKILL.md: Security implementation guidance.
+  - linked: [48d66a9c976f] .agents/skills/security-and-hardening/SKILL.md
+  - linked: [a07358e5e290] .agents/skills/frontend-ui-engineering/SKILL.md: Frontend implementation guidance.
+  - linked: [a6ffa000d114] Apply accessibility and security guidance.
+- [cf49e6f1a469] .agents/references/accessibility-checklist.md: Accessibility checklist.
+  - linked: [3737d3acd39f] .agents/references/accessibility-checklist.md
+- [ab1bc62b0e7a] .agents/references/security-checklist.md: Security checklist.
+  - linked: [4816e0b8d649] .agents/references/security-checklist.md
+- [11ce38e3e90f] Demovault/hotcache.md: Current project context cache.
+  - linked: [e10b50b6efda] Demovault/hotcache.md
+  - linked: [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
+  - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+- [957da04e0a9a] Demovault/index.md: Project knowledge index.
+  - linked: [f63e36d5360c] Demovault/index.md
+  - linked: [5cec27129b31] Demovault/index.md: Research index.
+  - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+- [3f29a2255fd4] Demovault/log.md: Work and change log.
+  - linked: [834c37d3f026] Demovault/log.md
+  - linked: [14144b504456] Demovault/log.md: Activity and research log.
+  - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
+- [c21c6082c421] Demovault/wiki/analyses/Website Creation Skills for ACC Setup Finder.md: Skill analysis.
+  - linked: [814c31485720] Finder.md
+  - linked: [ca8b3b3ef40b] Demovault/wiki/sources/Agent Skills for ACC Setup Finder.md: Skill source notes.
+  - linked: [a83db2f2ef17] Demovault/wiki/analyses/ACC Setup Website Idea.md: ACC setup website concept.
+- [ca8b3b3ef40b] Demovault/wiki/sources/Agent Skills for ACC Setup Finder.md: Skill source notes.
+  - linked: [814c31485720] Finder.md
+  - linked: [c21c6082c421] Demovault/wiki/analyses/Website Creation Skills for ACC Setup Finder.md: Skill analysis.
+  - linked: [f84d5cd639c5] Demovault/wiki/sources/ACC Setup Discovery Websites.md: Documented setup websites.
+- [c7bb9cb759ec] find the skill you need to create this web and download all
+- [8a5088d387c1] Project helps ACC players find setups by car and track.
+  - linked: [375c246d2454] It helps users find setups by car, track, and session.
+  - linked: [f3c97dffd379] Project includes car and track search.
+  - linked: [2875cfb45674] Project manages car and track setup data.
+- [6354d51437f7] Public setup sources include accsetups.com, Bump Draft Racing, and Racing-Setups.com.
+  - linked: [1c4536fec3b5] Combine public setup sources into one searchable experience.
+- [d7e42594a7e2] Existing sources provide filtering, sharing, downloads, or creator links.
+  - linked: [460cf622fa8f] Setup links point to creator sources, not hosted files.
+- [672ad134311b] Demovault/wiki/analyses/ACC Setup Website Idea.md: Product direction and research.
+  - linked: [cc4c0323b482] Idea.md
+  - linked: [a83db2f2ef17] Demovault/wiki/analyses/ACC Setup Website Idea.md: ACC setup website concept.
+  - linked: [c21c6082c421] Demovault/wiki/analyses/Website Creation Skills for ACC Setup Finder.md: Skill analysis.
+- [f84d5cd639c5] Demovault/wiki/sources/ACC Setup Discovery Websites.md: Documented setup websites.
+  - linked: [1050f6149ea8] Websites.md
+  - linked: [ca8b3b3ef40b] Demovault/wiki/sources/Agent Skills for ACC Setup Finder.md: Skill source notes.
+  - linked: [a83db2f2ef17] Demovault/wiki/analyses/ACC Setup Website Idea.md: ACC setup website concept.
+- [e53f362f517f] Demovault/raw/sources/*.html: Saved source-site pages for research.
+  - linked: [2982bdce0cfd] C:/DemoVault/Demovault/raw/sources/acc-setup-directory-accsetups.html: Saved source snapshot used for records.
+  - linked: [03099f890535] Deploy the site to Cloudflare Pages.
+  - linked: [7bd3e68342e6] The site includes home and setup pages.
+- [3d397c798bf7] Demovault/index.md: Project index.
+  - linked: [f63e36d5360c] Demovault/index.md
+  - linked: [5cec27129b31] Demovault/index.md: Research index.
+  - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+- [c7b7062bc8b7] Demovault/hotcache.md: Working project context.
+  - linked: [e10b50b6efda] Demovault/hotcache.md
+  - linked: [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
+  - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+- [31db2ee21bf2] Demovault/log.md: Research activity log.
+  - linked: [834c37d3f026] Demovault/log.md
+  - linked: [14144b504456] Demovault/log.md: Activity and research log.
+  - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
+- [431ab5f1448e] the main point of this web is the people who play acc need to find each setup for each car and track so i need you to find the setup from any and put in the web so we can find setup more ez and well
+  - linked: [8a5088d387c1] Project helps ACC players find setups by car and track.
+- [31eebe987e70] Project is a DemoVault knowledge vault.
+  - linked: [c770b23f4af7] Project is a DemoVault research knowledge base.
+  - linked: [957da04e0a9a] Demovault/index.md: Project knowledge index.
+  - linked: [7815bd5f7a11] Demovault/wiki/: Organized knowledge base and index.
+- [faed71a656ac] ACC Setup Coach targets track-specific Assetto Corsa Competizione setups.
+  - linked: [16fe5f7ea85c] Project: ACC Setup Finder for finding and viewing Assetto Corsa Competizione setups.
+  - linked: [a7103c75b9b1] Project includes an Assetto Corsa Competizione setup browser under Acc.
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+- [acfb914bb518] Player need is currently unvalidated.
+- [085614d06677] Creative ideation uses the Jobs to Be Done method.
+- [a83db2f2ef17] Demovault/wiki/analyses/ACC Setup Website Idea.md: ACC setup website concept.
+  - linked: [cc4c0323b482] Idea.md
+  - linked: [672ad134311b] Demovault/wiki/analyses/ACC Setup Website Idea.md: Product direction and research.
+  - linked: [c21c6082c421] Demovault/wiki/analyses/Website Creation Skills for ACC Setup Finder.md: Skill analysis.
+- [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+  - linked: [f63e36d5360c] Demovault/index.md
+  - linked: [5cec27129b31] Demovault/index.md: Research index.
+  - linked: [3d397c798bf7] Demovault/index.md: Project index.
+- [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
+  - linked: [834c37d3f026] Demovault/log.md
+  - linked: [14144b504456] Demovault/log.md: Activity and research log.
+  - linked: [31db2ee21bf2] Demovault/log.md: Research activity log.
+- [4d9ab6b18a42] Demovault/hotcache.md: Recent concept cache.
+  - linked: [e10b50b6efda] Demovault/hotcache.md
+  - linked: [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
+  - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+- [7053a8d6432b] make me a markdown flie start with an idea for web assetto corsa competizone setup
+  - linked: [01fc90a46634] DeepReseach about assetto corsa competizone
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+- [c770b23f4af7] Project is a DemoVault research knowledge base.
+  - linked: [31eebe987e70] Project is a DemoVault knowledge vault.
+  - linked: [cc816118d317] Demovault/wiki/ is the organized knowledge base for study and research notes.
+  - linked: [7815bd5f7a11] Demovault/wiki/: Organized knowledge base and index.
+- [d22a365f63a2] Research uses official sources and records uncertainty.
+- [4b07945428f9] Assetto Corsa Competizione research is stored in the vault.
+  - linked: [3b7133083693] Demovault/wiki/analyses/Assetto Corsa Competizione Research.md: ACC research analysis.
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+  - linked: [38c6c6d87984] Replace superbikes with an Assetto Corsa Competizione GT3 car.
+- [7ea33036b164] Developer uses agents for research and repository changes.
+  - linked: [a606350cfbe4] Record research and changes in Demovault.
+- [5cec27129b31] Demovault/index.md: Research index.
+  - linked: [f63e36d5360c] Demovault/index.md
+  - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+  - linked: [3d397c798bf7] Demovault/index.md: Project index.
+- [14144b504456] Demovault/log.md: Activity and research log.
+  - linked: [834c37d3f026] Demovault/log.md
+  - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
+  - linked: [31db2ee21bf2] Demovault/log.md: Research activity log.
+- [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+  - linked: [e10b50b6efda] Demovault/hotcache.md
+  - linked: [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
+  - linked: [4d9ab6b18a42] Demovault/hotcache.md: Recent concept cache.
+- [3b7133083693] Demovault/wiki/analyses/Assetto Corsa Competizione Research.md: ACC research analysis.
+  - linked: [5a506b8daf6f] Research.md
+  - linked: [d133ee39a873] Demovault/wiki/sources/Assetto Corsa Competizione Updates and Support.md: ACC update and support sources.
+  - linked: [81317781ecd5] Demovault/wiki/sources/Assetto Corsa Competizione Official Game Pages.md: Official game sources.
+- [81317781ecd5] Demovault/wiki/sources/Assetto Corsa Competizione Official Game Pages.md: Official game sources.
+  - linked: [5b42c53bdce4] Pages.md
+  - linked: [d133ee39a873] Demovault/wiki/sources/Assetto Corsa Competizione Updates and Support.md: ACC update and support sources.
+  - linked: [3b7133083693] Demovault/wiki/analyses/Assetto Corsa Competizione Research.md: ACC research analysis.
+- [d133ee39a873] Demovault/wiki/sources/Assetto Corsa Competizione Updates and Support.md: ACC update and support sources.
+  - linked: [9e9889d615de] Support.md
+  - linked: [81317781ecd5] Demovault/wiki/sources/Assetto Corsa Competizione Official Game Pages.md: Official game sources.
+  - linked: [3b7133083693] Demovault/wiki/analyses/Assetto Corsa Competizione Research.md: ACC research analysis.
+- [a14e744cdbc3] Demovault/raw/sources/: Archived fetched webpages.
+  - linked: [87c6a76106a9] Save fetched webpages under raw/sources.
+  - linked: [c05b289785df] Leave files in Demovault/raw/ unchanged.
+- [01fc90a46634] DeepReseach about assetto corsa competizone
+  - linked: [7053a8d6432b] make me a markdown flie start with an idea for web assetto corsa competizone setup
+  - linked: [4b07945428f9] Assetto Corsa Competizione research is stored in the vault.
+  - linked: [b8a11464526f] Project is an Assetto Corsa Competizione setup browser.
+- [023b3d1a11ec] The project includes a “Vault” containing multiple skills.
+  - linked: [31eebe987e70] Project is a DemoVault knowledge vault.
+- [1604f2e11c97] Mentioned skills include caveman-explore, caveman-learn, wiki-ingest, book-study, and sigma.
+- [c2b3239c8973] what others
+- [92d769410bf3] Developer prefers brief, direct, technically accurate responses.
+- [aaf20fde1a29] Developer prefers matching their language and removing filler.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+- [216dd66ad759] Permanent files, code, and security warnings should use clear prose.
+- [a11ba53a6d15] Caveman style remains active until the developer requests normal mode.
+- [b90609ecb398] .agents/skills/caveman/SKILL.md: Defines the Caveman communication style.
+  - linked: [e4cdc3ed48b2] .agents/skills/caveman/SKILL.md
+  - linked: [6426c83177d7] .agents/skills/caveman/SKILL.md: Caveman-style explanation guidance.
+  - linked: [4147c749da4f] .agents/skills/caveman-explore/SKILL.md: Caveman-style exploration guidance.
+- [f75f5ac3db5e] tell me what skill you learn from this file
+- [cc816118d317] Demovault/wiki/ is the organized knowledge base for study and research notes.
+  - linked: [7815bd5f7a11] Demovault/wiki/: Organized knowledge base and index.
+  - linked: [c770b23f4af7] Project is a DemoVault research knowledge base.
+- [61e75237f27d] Demovault/raw/ contains original captures, including exam papers and OCR text.
+  - linked: [bccc158372f6] Demovault/raw/: Original source material.
+- [f911976dd5fa] OCR content may contain errors; verify against original PDFs.
+  - linked: [eac8ea52cc7f] Review OCR-derived content against original PDFs when needed.
+- [b1622e12bc98] The cache was last updated September 24, 2026.
+- [a32decc9a421] Demovault/CLAUDE.md: Vault rules and operating instructions.
+  - linked: [73806e9871c4] Demovault/CLAUDE.md
+  - linked: [061fde7b1425] C:/DemoVault/Demovault/CLAUDE.md: Vault-specific operating instructions.
+- [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
+  - linked: [e10b50b6efda] Demovault/hotcache.md
+  - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+  - linked: [4d9ab6b18a42] Demovault/hotcache.md: Recent concept cache.
+- [7815bd5f7a11] Demovault/wiki/: Organized knowledge base and index.
+  - linked: [cc816118d317] Demovault/wiki/ is the organized knowledge base for study and research notes.
+  - linked: [c770b23f4af7] Project is a DemoVault research knowledge base.
+  - linked: [957da04e0a9a] Demovault/index.md: Project knowledge index.
+- [bccc158372f6] Demovault/raw/: Original source material.
+  - linked: [fc683bb134d8] Keep original material unchanged in raw/.
+  - linked: [62c8682f71cf] Keep raw source files untouched.
+  - linked: [c05b289785df] Leave files in Demovault/raw/ unchanged.
+- [6426c83177d7] .agents/skills/caveman/SKILL.md: Caveman-style explanation guidance.
+  - linked: [e4cdc3ed48b2] .agents/skills/caveman/SKILL.md
+  - linked: [b90609ecb398] .agents/skills/caveman/SKILL.md: Defines the Caveman communication style.
+  - linked: [4147c749da4f] .agents/skills/caveman-explore/SKILL.md: Caveman-style exploration guidance.
+- [4147c749da4f] .agents/skills/caveman-explore/SKILL.md: Caveman-style exploration guidance.
+  - linked: [8c38c26ecce6] .agents/skills/caveman-explore/SKILL.md
+  - linked: [6426c83177d7] .agents/skills/caveman/SKILL.md: Caveman-style explanation guidance.
+  - linked: [b90609ecb398] .agents/skills/caveman/SKILL.md: Defines the Caveman communication style.
+- [a1d9915c17f4] Download all folder read all folder and file and explain me with caveman skill
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [1c4a15cc4561] Use the Caveman skill for concise replies.
+  - linked: [d0607bdea73e] Explain what each listed agent skill can do.
+- [d029fd355488] Project uses a large .agents/skills collection under C:/DemoVault.
+- [41a2fa8db02d] DeepSeek CLI (Harness) is the agent expected to make changes.
+  - linked: [e43564193eb8] Use one agent for implementation changes.
+- [11b3c53acb3f] Developer prefers understanding each agent’s capabilities.
+  - linked: [e872f352f1fa] Developer prefers explanations in Thai.
+  - linked: [3d853c625fed] Developer prefers concise, scoped file operations.
+  - linked: [864a7e65263f] Developer prefers incremental UX improvement ideas.
+- [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+  - linked: [377ac2494b4b] [Attached folder: C:/DemoVault/.agents/skills/sigma]
+- [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+  - linked: [aebdd9b237de] [Attached folder: C:/DemoVault/.agents/skills/caveman-discover]
+- [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+  - linked: [aebdd9b237de] [Attached folder: C:/DemoVault/.agents/skills/caveman-discover]
+- [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [aebdd9b237de] [Attached folder: C:/DemoVault/.agents/skills/caveman-discover]
+- [aebdd9b237de] [Attached folder: C:/DemoVault/.agents/skills/caveman-discover]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [1f84c8dd618c] [Attached folder: C:/DemoVault/.agents/skills/caveman-evidence-review]
+  - linked: [90d71adfbf70] [Attached folder: C:/DemoVault/.agents/skills/caveman-review]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+- [5e72496e4c3f] [Attached folder: C:/DemoVault/.agents/skills/caveman-explore]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [e0dd8525db23] [Attached folder: C:/DemoVault/.agents/skills/caveman-help]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [330be2b064a8] [Attached folder: C:/DemoVault/.agents/skills/caveman-learn]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [b73a7823ac46] [Attached folder: C:/DemoVault/.agents/skills/caveman-manage]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [c4d88c4c8874] [Attached folder: C:/DemoVault/.agents/skills/caveman-optimize]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [90d71adfbf70] [Attached folder: C:/DemoVault/.agents/skills/caveman-review]
+  - linked: [1f84c8dd618c] [Attached folder: C:/DemoVault/.agents/skills/caveman-evidence-review]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+- [683737c944bd] [Attached folder: C:/DemoVault/.agents/skills/caveman-setup]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [705f783824fd] [Attached folder: C:/DemoVault/.agents/skills/caveman-stats]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [068101f17f11] [Attached folder: C:/DemoVault/.agents/skills/caveman-commit]
+  - linked: [076fdabc1dbc] [Attached folder: C:/DemoVault/.agents/skills/caveman-compress]
+- [bb46d7887f1d] [Attached folder: C:/DemoVault/.agents/skills/code-review-expert]
+  - linked: [90d71adfbf70] [Attached folder: C:/DemoVault/.agents/skills/caveman-review]
+  - linked: [f18a249a9a7b] [Attached folder: C:/DemoVault/.agents/skills/skill-review]
+  - linked: [1f84c8dd618c] [Attached folder: C:/DemoVault/.agents/skills/caveman-evidence-review]
+- [b3707de49612] [Attached folder: C:/DemoVault/.agents/skills/data-routing]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [12496df46f72] [Attached folder: C:/DemoVault/.agents/skills/execution-model]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [13b24a4884a3] [Attached folder: C:/DemoVault/.agents/skills/factor-research]
+  - linked: [bd05bc8899c9] [Attached folder: C:/DemoVault/.agents/skills/research-discipline]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+- [98450d10d560] [Attached folder: C:/DemoVault/.agents/skills/investigate-first]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [646235ac96d0] [Attached folder: C:/DemoVault/.agents/skills/investor-lenses]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [025e28d542da] [Attached folder: C:/DemoVault/.agents/skills/lean-build]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [377ac2494b4b] [Attached folder: C:/DemoVault/.agents/skills/sigma]
+- [5439b259db15] [Attached folder: C:/DemoVault/.agents/skills/minute-analysis]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [bd05bc8899c9] [Attached folder: C:/DemoVault/.agents/skills/research-discipline]
+  - linked: [13b24a4884a3] [Attached folder: C:/DemoVault/.agents/skills/factor-research]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+- [d310320f656f] [Attached folder: C:/DemoVault/.agents/skills/safe-refactor]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [377ac2494b4b] [Attached folder: C:/DemoVault/.agents/skills/sigma]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [84d1f86c1087] [Attached folder: C:/DemoVault/.agents/skills/skill-forge]
+  - linked: [f18a249a9a7b] [Attached folder: C:/DemoVault/.agents/skills/skill-review]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+- [f18a249a9a7b] [Attached folder: C:/DemoVault/.agents/skills/skill-review]
+  - linked: [90d71adfbf70] [Attached folder: C:/DemoVault/.agents/skills/caveman-review]
+  - linked: [bb46d7887f1d] [Attached folder: C:/DemoVault/.agents/skills/code-review-expert]
+  - linked: [84d1f86c1087] [Attached folder: C:/DemoVault/.agents/skills/skill-forge]
+- [144d529d5580] [Attached folder: C:/DemoVault/.agents/skills/strategy-generate]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [e5ea254d4396] [Attached folder: C:/DemoVault/.agents/skills/surgical-patch]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [bd6c57b83cf2] [Attached folder: C:/DemoVault/.agents/skills/verify-and-stop]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [fff761d60647] [Attached folder: C:/DemoVault/.agents/skills/vibe-trading]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [77b9f1c9af79] [Attached folder: C:/DemoVault/.agents/skills/wiki-ingest]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [5bc29a5539ef] [Attached folder: C:/DemoVault/.agents/skills/yfinance]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [ad58970a46b1] [Attached folder: C:/DemoVault/.agents/skills/agent-reach]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [e47f949c8ef7] [Attached folder: C:/DemoVault/.agents/skills/backtest-diagnose]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [0ffb1b867022] [Attached folder: C:/DemoVault/.agents/skills/book-study]
+  - linked: [28b47b2ccd95] [Attached folder: C:/DemoVault/.agents/skills/cavecrew]
+  - linked: [ebc4ed995613] [Attached folder: C:/DemoVault/.agents/skills/caveman]
+  - linked: [f7ba88adb336] [Attached folder: C:/DemoVault/.agents/skills/migration]
+- [a27e1bed18ad] Learn all this agent and explain me what each can do
+  - linked: [d0607bdea73e] Explain what each listed agent skill can do.
+- [cf29cb35e6fd] The project is a source-grounded second brain.
+  - linked: [1992f87574e0] Project is a source-grounded study wiki named LearnThis Vault.
+- [c4e4c28bf070] It contains study notes and stock-market learning.
+  - linked: [31c9d2ad981e] It covers school subjects, A-Level preparation, and stock-market learning.
+- [69914974b562] What you learn from this
+- [1992f87574e0] Project is a source-grounded study wiki named LearnThis Vault.
+  - linked: [cf29cb35e6fd] The project is a source-grounded second brain.
+  - linked: [7ddbcbfcdfbb] LearnThis Vault
+- [31c9d2ad981e] It covers school subjects, A-Level preparation, and stock-market learning.
+  - linked: [c4e4c28bf070] It contains study notes and stock-market learning.
+- [01b5665b9a26] Developer prefers concise, source-cited, instruction-following work.
+  - linked: [3d853c625fed] Developer prefers concise, scoped file operations.
+  - linked: [2282524d2e46] Developer prefers concise, separated detail pages.
+  - linked: [b1c299e342b9] The developer prefers concise About content with useful project details.
+- [96db67999891] C:/DemoVault/Demovault/hotcache.md: Cached project context.
+  - linked: [c7b7062bc8b7] Demovault/hotcache.md: Working project context.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [11ce38e3e90f] Demovault/hotcache.md: Current project context cache.
+- [31e80d188b3d] C:/DemoVault/Demovault/index.md: Vault navigation and topic index.
+  - linked: [1756081c7a7a] C:/DemoVault/Demovault/index.md: Updated vault index.
+  - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+  - linked: [f769b24185c3] Read the cache and index before answering vault questions.
+- [061fde7b1425] C:/DemoVault/Demovault/CLAUDE.md: Vault-specific operating instructions.
+  - linked: [a32decc9a421] Demovault/CLAUDE.md: Vault rules and operating instructions.
+- [7d7a6ef7ab59] C:/DemoVault/Demovault/raw/alevel-exams/tcas66/: Original A-Level answer images.
+  - linked: [bccc158372f6] Demovault/raw/: Original source material.
+- [7ddbcbfcdfbb] LearnThis Vault
+  - linked: [1992f87574e0] Project is a source-grounded study wiki named LearnThis Vault.
+
+## Files
+
+- [7cc7c8a1493d] Acc/styles.css
+  - linked: [9dc929859eb7] Acc/styles.css: Styling for cards, buttons, and video panels.
+  - linked: [9c07db0053b5] Acc/styles.css: Styles the setup cards and page layout.
+  - linked: [60dd12d1be33] Acc/styles.css: Styles cards and setup detail pages.
+- [0d6f7ea0c569] Acc/index.html
+  - linked: [8cd2731405b5] Acc/index.html: Catalog layout and coverage-count markup.
+  - linked: [076b2d2ffe28] Acc/index.html: Main page structure.
+  - linked: [43b4d712d99d] Acc/index.html: Defines the setup page structure and script loading.
+- [cd8cdbf017f9] Acc/setup.js
+  - linked: [a1794e129dd7] Acc/setup.js: Loads and switches setup data views.
+  - linked: [05d674373ae9] Acc/setup.js: Renders setup details and formats setup values.
+  - linked: [0130d396a392] Acc/setup.js: Generates and downloads setup JSON files.
+- [68373dedcdb4] Acc/setup.html
+  - linked: [ddaa1f6299db] Acc/setup.html: Displays one setup’s detailed page.
+  - linked: [c793bd0e8240] Acc/setup.html: Setup Details layout and Setup Files section.
+  - linked: [4601271dd41e] Acc/setup.html: Setup detail page structure and category navigation.
+- [0d28e66b18e9] Acc/app.js
+  - linked: [71aadd4b1fe6] Acc/app.js: Filtering, car aliases, counts, and result rendering.
+  - linked: [adac6e8f6943] Acc/app.js: Setup card rendering and inline video player behavior.
+  - linked: [e710a9df9192] Acc/app.js: Initializes the app, filters, dropdowns, and setup display.
+- [e10b50b6efda] Demovault/hotcache.md
+  - linked: [442d1c2d565d] Demovault/hotcache.md: Cached vault status and metadata.
+  - linked: [6a642ca7f937] Demovault/hotcache.md: Current high-value notes.
+  - linked: [4d9ab6b18a42] Demovault/hotcache.md: Recent concept cache.
+- [1f2bfbba942e] Acc/data.js
+  - linked: [81e1ec4cc635] Acc/data.js: Setup records and the official GT3 car roster.
+  - linked: [8a96f3d86f6c] Acc/data.js: Provides application data.
+  - linked: [5b28f465854e] Acc/data.js: Setup entry data.
+- [f63e36d5360c] Demovault/index.md
+  - linked: [5cec27129b31] Demovault/index.md: Research index.
+  - linked: [cfb80571a5d7] Demovault/index.md: Vault index, updated with the idea.
+  - linked: [3d397c798bf7] Demovault/index.md: Project index.
+- [834c37d3f026] Demovault/log.md
+  - linked: [14144b504456] Demovault/log.md: Activity and research log.
+  - linked: [edc65c37bd3e] Demovault/log.md: Activity log entry for the idea.
+  - linked: [31db2ee21bf2] Demovault/log.md: Research activity log.
+- [27397f484c36] Acc/setup-media-data.js
+  - linked: [29ccac754049] Acc/setup-media-data.js: Setup-to-video ID mappings.
+  - linked: [691b091def05] Acc/setup-media-data.js: Setup metadata and YouTube dates.
+  - linked: [c699914fdf80] Acc/setup-media-data.js: setup videos, dates, and view snapshots.
+- [17ef2d38a5de] app.js
+  - linked: [fa3bac5eb94e] Remove the stale carName() call from app.js.
+  - linked: [a780046e0177] The setup-loss fix remains in app.js.
+  - linked: [1e39c6e6f449] app.js: Main app navigation and setup links.
+- [07efc78f4710] Acc/ASSET-CREDITS.md
+  - linked: [a5fe00c17cfc] Acc/ASSET-CREDITS.md: Image sources, licenses, and attribution.
+  - linked: [346e154e079d] Acc/ASSET-CREDITS.md: Asset and video attribution.
+  - linked: [c41d5c1e5392] Acc/ASSET-CREDITS.md: Image sources, creators, and licenses.
+- [0664bb5ffb17] setup.html
+  - linked: [db190477520b] setup.html: Setup details page markup.
+  - linked: [f5503c6a4d3e] Test setup.html with the provided query string.
+- [e75b3ff6e53d] .breezecode/brain.md
+  - linked: [40ea201e0a9b] Relevant context is checked in .breezecode/brain.md.
+  - linked: [219db50be5d9] .breezecode/brain.md: Project notes and context.
+  - linked: [33fd1daccdd3] .breezecode/brain.md: Project notes about corner controls.
+- [87ae9bb91434] Acc/setup-data.js
+  - linked: [a825d65b8a92] Acc/setup-data.js: Provides setup data.
+  - linked: [b1c99ba00ee5] Acc/setup-data.js: Setup-related data definitions.
+- [7dc71268c1a6] setup-data.js
+  - linked: [8738581534ee] setup-data.js: Stores raw setup data.
+  - linked: [8cbfe00e41d8] setup-data.js: Setup detail records.
+- [cc4c0323b482] Idea.md
+  - linked: [a83db2f2ef17] Demovault/wiki/analyses/ACC Setup Website Idea.md: ACC setup website concept.
+  - linked: [672ad134311b] Demovault/wiki/analyses/ACC Setup Website Idea.md: Product direction and research.
+- [e4cdc3ed48b2] .agents/skills/caveman/SKILL.md
+  - linked: [6426c83177d7] .agents/skills/caveman/SKILL.md: Caveman-style explanation guidance.
+  - linked: [b90609ecb398] .agents/skills/caveman/SKILL.md: Defines the Caveman communication style.
+- [e13948d55dad] Node.js
+  - linked: [4d7e57e8f447] Browser automation and Node.js checks are available for debugging.
+- [62e3236b132e] data.js
+  - linked: [27a53ae0e593] data.js: Main application data, including setup references.
+- [c3980881079d] setup-car-data.js
+  - linked: [7a90e8131650] setup-car-data.js: Car data used by setup details.
+- [a9e303fc525f] setup-photo-data.js
+  - linked: [8a22352a809a] setup-photo-data.js: Setup/car photo data.
+- [092cce7fd209] setup.js
+  - linked: [d6b4d3310299] setup.js: Setup details page logic and rendering.
+- [450d5df1155f] Acc/setup-photo-data.js
+  - linked: [4ae9c75cc97f] Acc/setup-photo-data.js: Car photo mappings.
+- [83dde7aa94f8] ASSET-CREDITS.md
+  - linked: [96f351fac3f3] Document media attribution in ASSET-CREDITS.md.
+- [bf4a55cbb06f] styles.css
+  - linked: [09a2cf677a15] styles.css: Controls setup-row and value layout styling.
+- [2c55e56c427f] Acc/setup-car-data.js
+  - linked: [dd331f4ae93c] Acc/setup-car-data.js: Car-specific ACC conversion data.
+- [22a0f4f73762] .agents/skills/frontend-ui-engineering/SKILL.md
+  - linked: [a07358e5e290] .agents/skills/frontend-ui-engineering/SKILL.md: Frontend implementation guidance.
+- [4569511e94d2] .agents/skills/api-and-interface-design/SKILL.md
+  - linked: [ed7989a280e5] .agents/skills/api-and-interface-design/SKILL.md: API and interface design guidance.
+- [48d66a9c976f] .agents/skills/security-and-hardening/SKILL.md
+  - linked: [55fcdba72e32] .agents/skills/security-and-hardening/SKILL.md: Security implementation guidance.
+- [3737d3acd39f] .agents/references/accessibility-checklist.md
+  - linked: [cf49e6f1a469] .agents/references/accessibility-checklist.md: Accessibility checklist.
+- [4816e0b8d649] .agents/references/security-checklist.md
+  - linked: [ab1bc62b0e7a] .agents/references/security-checklist.md: Security checklist.
+- [814c31485720] Finder.md
+  - linked: [c21c6082c421] Demovault/wiki/analyses/Website Creation Skills for ACC Setup Finder.md: Skill analysis.
+  - linked: [ca8b3b3ef40b] Demovault/wiki/sources/Agent Skills for ACC Setup Finder.md: Skill source notes.
+- [1050f6149ea8] Websites.md
+  - linked: [f84d5cd639c5] Demovault/wiki/sources/ACC Setup Discovery Websites.md: Documented setup websites.
+- [759656a59ed6] index.md
+  - linked: [3b0ca245d385] Update index.md, log.md, and hotcache.md after research.
+- [8d2d92877c97] log.md
+  - linked: [3b0ca245d385] Update index.md, log.md, and hotcache.md after research.
+- [8652255007db] hotcache.md
+  - linked: [3b0ca245d385] Update index.md, log.md, and hotcache.md after research.
+- [5a506b8daf6f] Research.md
+  - linked: [3b7133083693] Demovault/wiki/analyses/Assetto Corsa Competizione Research.md: ACC research analysis.
+- [5b42c53bdce4] Pages.md
+  - linked: [81317781ecd5] Demovault/wiki/sources/Assetto Corsa Competizione Official Game Pages.md: Official game sources.
+- [9e9889d615de] Support.md
+  - linked: [d133ee39a873] Demovault/wiki/sources/Assetto Corsa Competizione Updates and Support.md: ACC update and support sources.
+- [73806e9871c4] Demovault/CLAUDE.md
+  - linked: [a32decc9a421] Demovault/CLAUDE.md: Vault rules and operating instructions.
+- [8c38c26ecce6] .agents/skills/caveman-explore/SKILL.md
+  - linked: [4147c749da4f] .agents/skills/caveman-explore/SKILL.md: Caveman-style exploration guidance.
