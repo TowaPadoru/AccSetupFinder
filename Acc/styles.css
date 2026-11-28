@@ -675,6 +675,7 @@ h2 {
   .setup-page .setup-category-nav { margin-right: -0.15rem; margin-left: -0.15rem; }
   .setup-page .setup-category-link { padding: 0.58rem 0.75rem; }
   .setup-page .setup-category-section { padding: 0.8rem; }
+  .setup-page .setup-control-panel .corner-values { grid-template-columns: repeat(4, minmax(0, 1fr)); justify-content: stretch; }
   .setup-page .setup-row { grid-template-columns: 1fr; gap: 0.35rem; }
   .setup-page .setup-row-value { text-align: left; }
   .setup-page .corner-value { flex-direction: column; align-items: start; }
@@ -843,7 +844,11 @@ h2 {
 }
 .setup-page .setup-control-panel .setup-control-meter-fill { display: block; height: 100%; border-radius: inherit; background: #1764ed; }
 .setup-page .setup-control-panel .setup-control-value { color: #102d36; font-size: 0.8rem; font-weight: 750; text-align: left; }
-.setup-page .setup-control-panel .corner-values { gap: 0.38rem; }
+.setup-page .setup-control-panel .corner-values {
+  grid-template-columns: repeat(4, minmax(0, 10rem));
+  justify-content: end;
+  gap: 0.38rem;
+}
 .setup-page .setup-control-panel .corner-value {
   display: grid;
   min-width: 0;
